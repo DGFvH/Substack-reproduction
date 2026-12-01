@@ -1,0 +1,6 @@
+state,page,served,answer,county_list_links
+WI,https://elections.wi.gov/,FALSE,the host refused the script in an earlier run; not asked again,""
+MI,https://www.michigan.gov/sos/elections/election-results-and-data,TRUE,served,""
+MI,https://mvic.sos.state.mi.us/,FALSE,the host refused the script in an earlier run; not asked again,""
+NY,https://elections.ny.gov/,FALSE,the host refused the script in an earlier run; not asked again,""
+OK,https://oklahoma.gov/elections/support.html,TRUE,served,https://oklahoma.gov/elections/about-us/county-election-boards.html ; https://oklahoma.gov/content/dam/ok/en/elections/ceb-physical-addresses/cebinfo2.pdf ; https://www.ok.gov/elections/support/cebinfo.pdf ; https://www.ok.gov/elections/support/ceb_email.html
