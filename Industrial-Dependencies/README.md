@@ -1,4 +1,4 @@
-# Industrial Dependencies: reproduction
+# Chips, Cars, and Steel: reproduction
 
 Reproduces the locally computable analysis behind the Marginal Review post "Industrial Dependencies" (October 2026).
 
