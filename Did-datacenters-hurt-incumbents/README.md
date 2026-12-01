@@ -7,7 +7,7 @@ seats that did not, in the election of 3 November 2026. The design was pre-regis
 
 ## Run
 
-Run both scripts from this folder, in this order. In RStudio, open `Datacenter-Incumbency.Rproj` (it sets the working
+Run both scripts from this folder, in this order. In RStudio, open `Did-datacenters-hurt-incumbents.Rproj` (it sets the working
 directory to this folder) and run them from the Terminal tab.
 
 ```
