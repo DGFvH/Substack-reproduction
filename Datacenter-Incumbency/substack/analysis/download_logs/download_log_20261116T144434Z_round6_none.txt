@@ -1,0 +1,35 @@
+run 20261116T144434Z | started 2026-11-16 14:44:34 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: none 
+14:44:36 | R27 hosts whose robots.txt names Claude-User, Claude-Web or anthropic-ai: 9 | closed for every path: www.montgomerycountypa.gov | closed for some paths: www.sullivancountypa.gov | open (training list only): ccclerknj.com, cumberlandcountyclerknj.gov, data.capitol.texas.gov, electionarchive.washtenaw.org, goelect.txelections.civixapps.com, www.salemcountynj.gov, www.washingtoncopa.gov 
+14:44:38 | R27 terms scan rows resting on an address closed under the settled limit: 1 | PA Montgomery County 
+14:44:38 | R27 record written: output/second_limit_2026.csv | 9 hosts | cached pages set aside: 0 | moved back: 0 | county files set aside: 0 | returned: 0 
+                                host             agents_named
+1:                     ccclerknj.com                         
+2:       cumberlandcountyclerknj.gov                         
+3:            data.capitol.texas.gov                         
+4:     electionarchive.washtenaw.org                         
+5: goelect.txelections.civixapps.com                         
+6:        www.montgomerycountypa.gov anthropic-ai, claude-web
+7:             www.salemcountynj.gov                         
+8:          www.sullivancountypa.gov             anthropic-ai
+9:            www.washingtoncopa.gov                         
+    agents_in_training_list
+1: anthropic-ai, claude-web
+2: anthropic-ai, claude-web
+3: anthropic-ai, claude-web
+4:             anthropic-ai
+5: anthropic-ai, claude-web
+6:                         
+7: anthropic-ai, claude-web
+8:                         
+9: anthropic-ai, claude-web
+                                                              status
+1: open: named only in a list the file presents as training crawlers
+2: open: named only in a list the file presents as training crawlers
+3: open: named only in a list the file presents as training crawlers
+4: open: named only in a list the file presents as training crawlers
+5: open: named only in a list the file presents as training crawlers
+6:                                             closed for every path
+7: open: named only in a list the file presents as training crawlers
+8:                           closed for the paths its list disallows
+9: open: named only in a list the file presents as training crawlers
+14:44:38 | done (R6_ONLY) in 0.1 minutes 

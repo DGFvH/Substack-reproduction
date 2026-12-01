@@ -1,0 +1,63 @@
+unit_id,st,raw_contest,raw_name,votes,pseudo
+AL:lower:68,AL,"STATE REPRESENTATIVE, DISTRICT 68",Write-In,28,TRUE
+AL:lower:69,AL,"STATE REPRESENTATIVE, DISTRICT 69",Write-In,62,TRUE
+AL:lower:76,AL,"STATE REPRESENTATIVE, DISTRICT 76",Write-In,89,TRUE
+AL:lower:82,AL,"STATE REPRESENTATIVE, DISTRICT 82",Write-In,22,TRUE
+AL:upper:24,AL,"STATE SENATOR, DISTRICT 24",Write-In,651,TRUE
+AL:upper:26,AL,"STATE SENATOR, DISTRICT 26",Write-In,361,TRUE
+AL:upper:28,AL,"STATE SENATOR, DISTRICT 28",Write-In,26,TRUE
+AL:upper:33,AL,"STATE SENATOR, DISTRICT 33",Write-In,707,TRUE
+AZ:lower:7,AZ,State Representative - District No.  7,Unassigned Write-in,101,TRUE
+AZ:lower:7,AZ,State Representative - District No.  7,Unofficial Write-in,54,TRUE
+AZ:lower:16,AZ,State Representative - District No. 16,Unofficial Write-in,432,TRUE
+AZ:lower:16,AZ,State Representative - District No. 16,Unassigned Write-in,87,TRUE
+AZ:lower:25,AZ,State Representative - District No. 25,Unassigned Write-in,95,TRUE
+AZ:lower:25,AZ,State Representative - District No. 25,Unofficial Write-in,311,TRUE
+AZ:upper:1,AZ,State Senator - District No.  1,Unassigned Write-in,2,TRUE
+AZ:upper:1,AZ,State Senator - District No.  1,Unofficial Write-in,132,TRUE
+AZ:upper:15,AZ,State Senator - District No. 15,Unofficial Write-in,110,TRUE
+AZ:upper:16,AZ,State Senator - District No. 16,Unofficial Write-in,101,TRUE
+AZ:upper:16,AZ,State Senator - District No. 16,Unassigned Write-in,17,TRUE
+AZ:upper:17,AZ,State Senator - District No. 17,Unofficial Write-in,3,TRUE
+AZ:upper:17,AZ,State Senator - District No. 17,Unassigned Write-in,135,TRUE
+AZ:ushouse:2,AZ,U.S. Representative in Congress - District No. 2,Unassigned Write-in,139,TRUE
+AZ:ushouse:2,AZ,U.S. Representative in Congress - District No. 2,Unofficial Write-in,62,TRUE
+AZ:ushouse:6,AZ,U.S. Representative in Congress - District No. 6,Unassigned Write-in,1,TRUE
+AZ:ushouse:6,AZ,U.S. Representative in Congress - District No. 6,Unofficial Write-in,325,TRUE
+IA:lower:15,IA,State Representative District 15 (Vote For 1),Write-in,7,TRUE
+IA:lower:61,IA,State Representative District 61 (Vote For 1),Write-in,68,TRUE
+IA:lower:62,IA,State Representative District 62 (Vote For 1),Write-in,173,TRUE
+IA:lower:68,IA,State Representative District 68 (Vote For 1),Write-in,10,TRUE
+IA:lower:75,IA,State Representative District 75 (Vote For 1),Write-in,242,TRUE
+IA:lower:77,IA,State Representative District 77 (Vote For 1),Write-in,313,TRUE
+IA:lower:84,IA,State Representative District 84 (Vote For 1),Write-in,16,TRUE
+IA:lower:100,IA,State Representative District 100 (Vote For 1),Write-in,26,TRUE
+IA:upper:25,IA,State Senator District 25 (Vote For 1),Write-in,37,TRUE
+IA:upper:31,IA,State Senator District 31 (Vote For 1),Write-in,351,TRUE
+IA:upper:37,IA,State Senator District 37 (Vote For 1),Write-in,18,TRUE
+IA:upper:39,IA,State Senator District 39 (Vote For 1),Write-in,36,TRUE
+IA:ushouse:1,IA,United States Representative District 1 (Vote For 1),Write-in,287,TRUE
+IA:ushouse:2,IA,United States Representative District 2 (Vote For 1),Write-in,226,TRUE
+IA:ushouse:3,IA,United States Representative District 3 (Vote For 1),Write-in,869,TRUE
+MI:lower:41,MI,41ST DISTRICT REPRESENTATIVE IN STATE LEGISLATURE 2 YEAR TERM (1) POSITION,MARCUS IRVINE (WRITE-IN),1,TRUE
+MI:upper:15,MI,15TH DISTRICT STATE SENATOR 4 YEAR TERM (1) POSITION,KRYSTEN MERE (WRITE-IN),1,TRUE
+MI:ushouse:6,MI,6TH DISTRICT REPRESENTATIVE IN CONGRESS 2 YEAR TERM (1) POSITION,BREE TAYLOR (WRITE-IN),11,TRUE
+MN:upper:19,MN,State Senator District 19,WRITE-IN,31,TRUE
+MN:upper:33,MN,State Senator District 33,WRITE-IN,39,TRUE
+MN:upper:54,MN,State Senator District 54,WRITE-IN,40,TRUE
+MN:upper:58,MN,State Senator District 58,WRITE-IN,23,TRUE
+NC:county:EDGECOMBE COUNTY BOARD OF COMMISSIONERS DISTRICT 06,NC,EDGECOMBE COUNTY BOARD OF COMMISSIONERS DISTRICT 06,Write-In (Miscellaneous),33,TRUE
+NC:county:EDGECOMBE COUNTY BOARD OF COMMISSIONERS DISTRICT 06,NC,EDGECOMBE COUNTY BOARD OF COMMISSIONERS DISTRICT 06,Amy Harris Robinette (Write-In),437,TRUE
+OH:lower:89,OH,State Representative - District 89,Steve  Kraus (WI)*,192,TRUE
+SC:lower:16,SC,"State  House of Representatives, District  16 (Vote For 1)",Write-In,13,TRUE
+SC:lower:83,SC,"State  House of Representatives, District  83 (Vote For 1)",Write-In,18,TRUE
+SC:lower:84,SC,"State  House of Representatives, District  84 (Vote For 1)",Write-In,18,TRUE
+SC:lower:108,SC,"State  House of Representatives, District  108 (Vote For 1)",Write-In,8,TRUE
+SC:ushouse:1,SC,"U.S.  House of Representatives, District  1 (Vote For 1)",Write-In,218,TRUE
+SC:ushouse:2,SC,"U.S.  House of Representatives, District  2 (Vote For 1)",Write-In,334,TRUE
+SC:ushouse:5,SC,"U.S.  House of Representatives, District  5 (Vote For 1)",Write-In,158,TRUE
+SC:ushouse:7,SC,"U.S.  House of Representatives, District  7 (Vote For 1)",Write-In,204,TRUE
+VA:ushouse:3,VA,"Member, House of Representatives (3rd District)",Write-In,532,TRUE
+VA:ushouse:7,VA,"Member, House of Representatives (7th District)",Write-In,556,TRUE
+VA:ushouse:8,VA,"Member, House of Representatives (8th District)",Write-In,899,TRUE
+VA:ushouse:10,VA,"Member, House of Representatives (10th District)",Write-In,657,TRUE

@@ -1,0 +1,6 @@
+run 20261110T132059Z | started 2026-11-10 13:20:59 UTC | client string: open-data-research/1.0 (R; open-data research) | R5_ONLY steps: pa 
+13:20:59 | R16 PA: the Report Center with the plain client string; an incident page or a refusal ends the attempt for the run 
+13:21:00 | D57 PA terms: robots.txt | REFUSED: Imperva incident page (no further request to www.electionreturns.pa.gov in this run) | status 403 | bytes 967 | type text/html | server NA  |  Request unsuccessful. Incapsula incident ID: 1023000140941635699-670485218636792752  | https://www.electionreturns.pa.gov/robots.txt 
+13:21:00 | D57 PA TERMS www.electionreturns.pa.gov | the host answered the robots.txt request with a refusal: Imperva incident page | STOP 
+13:21:00 | ROUND5 requests of this run: 1 | made 1 | refused 1 | withheld 0 | hosts stopped: www.electionreturns.pa.gov 
+13:21:00 | done (R5_ONLY) in 0 minutes 

@@ -1,0 +1,8 @@
+id,state,what,url,status,bytes,ok,skipped,fetched_utc,last_modified,file
+D26,"",terms: robots.txt,https://enr.indianavoters.in.gov/robots.txt,400,226,FALSE,FALSE,2026-11-28 13:07:06 UTC,,substack/data/cache/feeds_2026/terms_2026/enr.indianavoters.in.gov_robots.txt
+D26,IN,"settings feed (version, election, certified flag)",https://enr.indianavoters.in.gov/site/data/settings.json,200,3578,TRUE,FALSE,2026-11-28 13:07:07 UTC,"Thu, 19 Nov 2026 15:03:48 GMT",substack/data/cache/feeds_2026/in_settings.json
+D26,IN,office-category list feed (precincts reporting),https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json,200,21591,TRUE,FALSE,2026-11-28 13:07:08 UTC,"Thu, 19 Nov 2026 15:03:48 GMT",substack/data/cache/feeds_2026/in_statewideElectionsC_B.json
+D26,IN,office-category feed: US Representative,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_B.json,200,116491,TRUE,FALSE,2026-11-28 13:07:09 UTC,"Thu, 19 Nov 2026 15:02:57 GMT",substack/data/cache/feeds_2026/in_OffCatC_1005_B.json
+D26,IN,office-category feed: State Senator,https://enr.indianavoters.in.gov/site/data/OffCatC_1018_B.json,200,92174,TRUE,FALSE,2026-11-28 13:07:10 UTC,"Thu, 19 Nov 2026 15:02:57 GMT",substack/data/cache/feeds_2026/in_OffCatC_1018_B.json
+D26,IN,office-category feed: State Representative,https://enr.indianavoters.in.gov/site/data/OffCatC_1040_B.json,200,301937,TRUE,FALSE,2026-11-28 13:07:11 UTC,"Thu, 19 Nov 2026 15:02:59 GMT",substack/data/cache/feeds_2026/in_OffCatC_1040_B.json
+D39,AZ,Media Export JSON (the page's download link),https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,200,72196127,TRUE,TRUE,2026-11-24 18:11:38 UTC,,substack/data/cache/feeds_2026/az_export-110326GeneralElection.json

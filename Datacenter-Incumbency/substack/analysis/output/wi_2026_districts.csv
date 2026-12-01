@@ -1,0 +1,11 @@
+unit_id,needed,treated,chamber,dist,n_expected,n_present,missing,outside_tiger,all_counties_present,units_reporting,units_total,all_finite,all_reporting,complete,detail
+WI:lower:22,TRUE,TRUE,lower,22,2,2,"","",TRUE,37,37,TRUE,TRUE,TRUE,Ozaukee 33 of 33; Washington 4 of 4
+WI:ushouse:6,TRUE,TRUE,ushouse,6,11,1,Calumet; Columbia; Dodge; Fond du Lac; Green Lake; Manitowoc; Marquette; Sheboygan; Waushara; Winnebago,"",FALSE,51,51,TRUE,TRUE,FALSE,Ozaukee 51 of 51
+WI:lower:23,FALSE,,lower,23,2,1,Milwaukee,"",FALSE,10,10,TRUE,TRUE,FALSE,Ozaukee 10 of 10
+WI:lower:24,FALSE,,lower,24,2,1,Waukesha,"",FALSE,5,5,TRUE,TRUE,FALSE,Washington 5 of 5
+WI:lower:58,FALSE,,lower,58,1,1,"",Ozaukee,TRUE,17,17,TRUE,TRUE,TRUE,Ozaukee 1 of 1; Washington 16 of 16
+WI:lower:59,FALSE,,lower,59,5,2,Dodge; Fond du Lac; Sheboygan,"",FALSE,16,16,TRUE,TRUE,FALSE,Ozaukee 7 of 7; Washington 9 of 9
+WI:lower:98,FALSE,,lower,98,2,1,Waukesha,"",FALSE,9,9,TRUE,TRUE,FALSE,Washington 9 of 9
+WI:lower:99,FALSE,,lower,99,3,0,Dodge; Jefferson; Waukesha,Washington,FALSE,1,1,TRUE,TRUE,FALSE,Washington 1 of 1
+WI:upper:33,FALSE,,upper,33,2,0,Jefferson; Waukesha,Washington,FALSE,10,10,TRUE,TRUE,FALSE,Washington 10 of 10
+WI:ushouse:5,FALSE,,ushouse,5,6,1,Dodge; Jefferson; Milwaukee; Walworth; Waukesha,"",FALSE,44,44,TRUE,TRUE,FALSE,Washington 44 of 44

@@ -1,0 +1,73 @@
+run 20261110T163817Z | started 2026-11-10 16:38:17 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map 
+16:38:18 | R24 hosts whose robots.txt closes them to the code under the second limit: 7 | ccclerknj.com, cumberlandcountyclerknj.gov, electionarchive.washtenaw.org, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:38:18 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:38:18 | R24 record written: output/second_limit_2026.csv | 7 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 9 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                            host             agents_named robots_requests_sent
+1:                 ccclerknj.com anthropic-ai, claude-web                    1
+2:   cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3: electionarchive.washtenaw.org             anthropic-ai                    1
+4:    www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+5:         www.salemcountynj.gov anthropic-ai, claude-web                    1
+6:      www.sullivancountypa.gov             anthropic-ai                    1
+7:        www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  0                 0
+4:                  3                 2
+5:                  1                 0
+6:                  1                 0
+7:                  2                 0
+16:38:18 | R20 WI counties needed: 66 | in the state list with a site: 9 | not in the list: Columbia, Dane, Jefferson, Waukesha, Green Lake, Marquette, Waushara, Winnebago, Dunn, Pierce, St. Croix, Brown, Oconto, Door, Kewaunee, Outagamie, Chippewa, Clark, Eau Claire, Jackson, Marathon, Wood, Adams, Buffalo, Crawford, Grant, Juneau, La Crosse, Monroe, Pepin, Portage, Richland, Sauk, Trempealeau, Vernon, Ashland, Barron, Bayfield, Burnett, Douglas, Florence, Forest, Iron, Langlade, Lincoln, Oneida, Polk, Price, Rusk, Sawyer, Taylor, Vilas, Washburn, Marinette, Menominee, Shawano, Waupaca 
+16:38:20 | R20 WI terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server NA   | https://www.co.ozaukee.wi.us/robots.txt 
+16:38:20 | R20 WI TERMS www.co.ozaukee.wi.us | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:38:29 | R20 WI Ozaukee County election office page (depth 0; read for its results source) | OK | status 200 | bytes 110724 | type text/html; charset=utf-8 | server NA   | https://www.co.ozaukee.wi.us/162/Election-Information 
+16:38:30 | R20 WI terms: robots.txt | OK | status 200 | bytes 339 | type text/plain; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/robots.txt 
+16:38:30 | R20 WI TERMS www.washcowisco.gov | robots.txt read (339 bytes, 1 groups): for every client Disallow /Search/ , /WebApi/ , /WebServices/ , /portal/svc/ , /Common/controls/StaffDirectory/ws/StaffDirectoryWS.asmx/ , /Common/controls/WorkspaceCalendar/ws/WorkspaceCalendarWS.asmx/ , /common/controls/General/CalendarPicker/CalendarPickerWS.asmx/ | proceed 
+16:38:31 | R20 WI Washington County election office page (depth 0; read for its results source) | OK | status 200 | bytes 133497 | type text/html; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/ 
+16:38:33 | R20 WI terms: robots.txt | OK | status 200 | bytes 20358 | type text/plain; charset=utf-8 | server cloudflare   | https://co.dodge.wi.gov/robots.txt 
+16:38:33 | R20 WI TERMS co.dodge.wi.gov | robots.txt read (20358 bytes, 7 groups): for every client Disallow /page.cfm , /cf_calendar/printpdf.cfm , /*?const_page= , /*&const_page= , /fs/ , /*?const_page= , /*&const_page= , /government/county-administrator/county-budget/2027-budget$ , /government/county-administrator/county-budget/2027-budget? , /government/county-administrator/county-budget/2027-budget/~ , /vendor$ , /vendor? (and 460 more); Allow /fs/login$ , /fs/pages/1 , /fs/pages/2 , /fs/pages/3 , /fs/pages/4 , /fs/pages/5; Crawl-delay 5 (kept) | proceed 
+16:38:37 | R20 WI Dodge County election office page (depth 0; read for its results source) | OK | status 200 | bytes 94092 | type text/html; charset=utf-8 | server cloudflare   | https://co.dodge.wi.gov/ 
+16:38:38 | R20 WI terms: robots.txt | OK | status 200 | bytes 71 | type text/plain | server NA | Last-Modified Fri, 02 May 2014 22:07:24 GMT  | https://www.fdlco.wi.gov/robots.txt 
+16:38:38 | R20 WI TERMS www.fdlco.wi.gov | robots.txt read (71 bytes, 1 groups): for every client Disallow /Scripts , /Admin , /*.asmx* | proceed 
+16:38:38 | R20 WI Fond du Lac County election office page (depth 0; read for its results source) | REFUSED: HTTP 403 refusal (no further request to www.fdlco.wi.gov in this run) | status 403 | bytes 495 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;fdlco&#46;wi&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;departmen | https://www.fdlco.wi.gov/departments/departments-a-e/county-clerk/election-results 
+16:38:38 | R20 WI terms: robots.txt | REFUSED: Cloudflare challenge page (no further request to www.kenoshacountywi.gov in this run) | status 403 | bytes 4547 | type text/html; charset=UTF-8 | server cloudflare  |  Attention Required! | Cloudflare body{margin:0;padding:0} if (!navigator.cookieEnabled) { window.addEventListener('DOMContentLoaded', function () { var cookieE | https://www.kenoshacountywi.gov/robots.txt 
+16:38:38 | R20 WI TERMS www.kenoshacountywi.gov | the host answered the robots.txt request with a refusal: Cloudflare challenge page | STOP 
+16:38:39 | R20 WI terms: robots.txt | OK | status 200 | bytes 6641 | type text/plain | server NA | Last-Modified Wed, 26 Aug 2020 16:32:29 GMT  | https://www.racinecounty.gov/robots.txt 
+16:38:39 | R20 WI TERMS www.racinecounty.gov | robots.txt read (6641 bytes, 4 groups): for every client Disallow /scripts , /Scripts , /sCripts , /SCripts , /scRipts , /ScRipts , /sCRipts , /SCRipts , /scrIpts , /ScrIpts , /sCrIpts , /SCrIpts (and 164 more) | proceed 
+16:38:39 | R20 WI Racine County election office page (depth 0; read for its results source) | REFUSED: HTTP 403 refusal (no further request to www.racinecounty.gov in this run) | status 403 | bytes 374 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;racinecounty&#46;gov&#47;" on this server. Reference&#32;&#35;18&#4 | https://www.racinecounty.gov/ 
+16:38:40 | R20 WI terms: robots.txt | OK | status 200 | bytes 192 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:51:36 GMT  | https://www.manitowoccountywi.gov/robots.txt 
+16:38:40 | R20 WI TERMS www.manitowoccountywi.gov | robots.txt read (192 bytes, 1 groups): for every client Disallow /wp-admin/; Allow /wp-admin/admin-ajax.php; Crawl-delay 10 (kept) | proceed 
+16:38:50 | R20 WI Manitowoc County election office page (depth 0; read for its results source) | OK | status 200 | bytes 114737 | type text/html; charset=UTF-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 16:38:50 GMT  | https://www.manitowoccountywi.gov/ 
+16:38:50 | R20 WI terms: robots.txt | OK | status 200 | bytes 6706 | type text/plain | server NA | Last-Modified Wed, 11 Sep 2019 22:07:21 GMT  | https://www.sheboygancounty.com/robots.txt 
+16:38:50 | R20 WI TERMS www.sheboygancounty.com | robots.txt read (6706 bytes, 4 groups): for every client Disallow /scripts , /Scripts , /sCripts , /SCripts , /scRipts , /ScRipts , /sCRipts , /SCRipts , /scrIpts , /ScrIpts , /sCrIpts , /SCrIpts (and 166 more) | proceed 
+16:38:51 | R20 WI Sheboygan County election office page (depth 0; read for its results source) | REFUSED: HTTP 403 refusal (no further request to www.sheboygancounty.com in this run) | status 403 | bytes 415 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;sheboygancounty&#46;com&#47;&#36;&#40;SERVE&#95;403&#41;&#47;&#63;" | https://www.sheboygancounty.com/ 
+16:38:51 | R20 WI terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.calumetcounty.org/robots.txt 
+16:38:51 | R20 WI TERMS www.calumetcounty.org | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:39:02 | R20 WI Calumet County election office page (depth 0; read for its results source) | OK | status 200 | bytes 126039 | type text/html; charset=utf-8 | server NA   | https://www.calumetcounty.org/ 
+16:39:02 | R20 WI Ozaukee County election office page (depth 1; read for its results source) | NOT REQUESTED: robots.txt of www.co.ozaukee.wi.us disallows this path for every client | https://www.co.ozaukee.wi.us/Search/Results 
+16:39:03 | R20 WI Washington County election office page (depth 1; read for its results source) | OK | status 200 | bytes 322071 | type text/html; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/election_results 
+16:39:03 | R20 WI Calumet County election office page (depth 1; read for its results source) | NOT REQUESTED: robots.txt of www.calumetcounty.org disallows this path for every client | https://www.calumetcounty.org/Search/Results 
+16:39:04 | R20 WI Ozaukee County terms or policy page: Legal | OK | status 200 | bytes 12827 | type application/pdf | server NA   | http://www.co.ozaukee.wi.us/DocumentCenter/View/8464 
+16:39:05 | R20 WI Washington County terms or policy page: Privacy Practice | OK | status 200 | bytes 158356 | type text/html; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/departments/county_attorney/privacy_practice 
+16:39:07 | R20 WI Dodge County terms or policy page: Policies | OK | status 200 | bytes 50321 | type text/html; charset=utf-8 | server cloudflare   | https://co.dodge.wi.gov/government/human-resources/policies 
+16:39:08 | R20 WI Manitowoc County terms or policy page: Privacy Disclaimer (PDF) | OK | status 200 | bytes 81872 | type application/pdf | server cloudflare | Last-Modified Thu, 13 Mar 2025 09:12:17 GMT  | https://www.manitowoccountywi.gov/wp-content/uploads/2021/01/2016-is-6b-privacy-disclaimer.pdf 
+16:39:13 | R20 WI Calumet County terms or policy page: Copyright Notices | OK | status 200 | bytes 85555 | type text/html; charset=utf-8 | server NA   | https://www.calumetcounty.org/copyright 
+16:39:13 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 75 counties 
+    state                                           kind  N
+ 1:    MI           county site not served to the script  1
+ 2:    MI no results source recognised on the pages read  1
+ 3:    PA            another results application or page  9
+ 4:    PA         results file linked on the county page 15
+ 5:    PA no results source recognised on the pages read 14
+ 6:    PA           LiveVoterTurnout results application  3
+ 7:    PA           county site not served to the script 14
+ 8:    PA                    Clarity results application  6
+ 9:    PA                  closed under the second limit  3
+10:    WI no results source recognised on the pages read  2
+11:    WI           county site not served to the script  4
+12:    WI            another results application or page  1
+13:    WI         results file linked on the county page  2
+16:39:13 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 68 sites | 10 with a passage that matches the search 
+16:39:13 | ROUND6 requests of this run: 25 | made 23 | refused 4 | withheld 2 | hosts stopped: www.fdlco.wi.gov, www.kenoshacountywi.gov, www.racinecounty.gov, www.sheboygancounty.com 
+16:39:13 | done (R6_ONLY) in 0.9 minutes 

@@ -1,0 +1,51 @@
+run 20261110T163937Z | started 2026-11-10 16:39:37 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map,files 
+16:39:37 | R24 hosts whose robots.txt closes them to the code under the second limit: 7 | ccclerknj.com, cumberlandcountyclerknj.gov, electionarchive.washtenaw.org, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:39:37 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:39:37 | R24 record written: output/second_limit_2026.csv | 7 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 9 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                            host             agents_named robots_requests_sent
+1:                 ccclerknj.com anthropic-ai, claude-web                    1
+2:   cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3: electionarchive.washtenaw.org             anthropic-ai                    1
+4:    www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+5:         www.salemcountynj.gov anthropic-ai, claude-web                    1
+6:      www.sullivancountypa.gov             anthropic-ai                    1
+7:        www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  0                 0
+4:                  3                 2
+5:                  1                 0
+6:                  1                 0
+7:                  2                 0
+16:39:38 | R20 WI counties needed: 66 | in the state list with a site: 2 | not in the list: Ozaukee, Washington, Dodge, Fond du Lac, Columbia, Dane, Jefferson, Waukesha, Kenosha, Racine, Calumet, Green Lake, Manitowoc, Marquette, Sheboygan, Waushara, Winnebago, Dunn, Brown, Oconto, Door, Kewaunee, Outagamie, Chippewa, Clark, Eau Claire, Jackson, Marathon, Wood, Adams, Buffalo, Crawford, Grant, Juneau, La Crosse, Monroe, Pepin, Portage, Richland, Sauk, Trempealeau, Vernon, Ashland, Barron, Bayfield, Burnett, Douglas, Florence, Forest, Iron, Langlade, Lincoln, Oneida, Polk, Price, Rusk, Sawyer, Taylor, Vilas, Washburn, Marinette, Menominee, Shawano, Waupaca 
+16:39:39 | R20 WI terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.co.pierce.wi.us/robots.txt 
+16:39:39 | R20 WI TERMS www.co.pierce.wi.us | no robots.txt (HTTP 404) | proceed 
+16:39:39 | R20 WI Pierce County election office page (depth 0; read for its results source) | OK | status 200 | bytes 73106 | type text/html; charset=UTF-8 | server NA   | https://www.co.pierce.wi.us/ 
+16:39:49 | R20 WI terms: robots.txt | REFUSED: no response (connection error) (no further request to www.sccwi.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://www.sccwi.gov/robots.txt 
+16:39:49 | R20 WI TERMS www.sccwi.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+16:39:50 | R20 WI Pierce County election office page (depth 1; read for its results source) | OK | status 200 | bytes 63818 | type text/html; charset=UTF-8 | server NA   | https://www.co.pierce.wi.us/government/public_notices/voting_elections.php 
+16:39:50 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 77 counties 
+    state                                           kind  N
+ 1:    MI           county site not served to the script  1
+ 2:    MI no results source recognised on the pages read  1
+ 3:    PA            another results application or page  9
+ 4:    PA         results file linked on the county page 15
+ 5:    PA no results source recognised on the pages read 14
+ 6:    PA           LiveVoterTurnout results application  3
+ 7:    PA           county site not served to the script 14
+ 8:    PA                    Clarity results application  6
+ 9:    PA                  closed under the second limit  3
+10:    WI no results source recognised on the pages read  2
+11:    WI           county site not served to the script  5
+12:    WI            another results application or page  1
+13:    WI         results file linked on the county page  3
+16:39:50 | D80 WI TERMS www.co.ozaukee.wi.us | (read earlier today) robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:39:51 | D80 WI Ozaukee County results file (the county page's own link: November 3, 2026 - Summary) | OK | status 200 | bytes 196425 | type application/pdf | server NA   | https://www.co.ozaukee.wi.us/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary 
+16:39:51 | D80 WI Ozaukee stored WI_Ozaukee_summary.pdf 196425 bytes | sha256 bfc5021b2c2e826a2774b7756802b732fecd559b007d8bd1934871738d0c5182 
+16:39:52 | D81 WI TERMS www.washcowisco.gov | (read earlier today) robots.txt read (339 bytes, 1 groups): for every client Disallow /Search/ , /WebApi/ , /WebServices/ , /portal/svc/ , /Common/controls/StaffDirectory/ws/StaffDirectoryWS.asmx/ , /Common/controls/WorkspaceCalendar/ws/WorkspaceCalendarWS.asmx/ , /common/controls/General/CalendarPicker/CalendarPickerWS.asmx/ | proceed 
+16:39:52 | D81 WI Washington County results file (the county page's own link: November 3, 2026 (Summary)) | OK | status 200 | bytes 185277 | type application/pdf | server cloudflare | Last-Modified Wed, 04 Nov 2026 04:46:11 GMT  | https://www.washcowisco.gov/UserFiles/Servers/Server_16227954/File/7-11326ElectionSummaryReportRPT.pdf 
+16:39:52 | D81 WI Washington stored WI_Washington_summary.pdf 185277 bytes | sha256 2cbb690261ff240822d704c2b31e6465462a3abff15abc94311f67129867ed79 
+16:39:53 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 69 sites | 10 with a passage that matches the search 
+16:39:53 | ROUND6 requests of this run: 6 | made 6 | refused 1 | withheld 0 | hosts stopped: www.sccwi.gov 
+16:39:53 | done (R6_ONLY) in 0.3 minutes 

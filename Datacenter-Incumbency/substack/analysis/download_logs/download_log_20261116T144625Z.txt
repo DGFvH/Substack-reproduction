@@ -1,0 +1,1257 @@
+run 20261116T144625Z | started 2026-11-16 14:46:25 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+14:46:26 | D01 epoch_data_centers.csv present, skipped 72026 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 72026
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:26 | D02 epoch_data_center_timelines.csv present, skipped 195555 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 195555
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:26 | D05 MSD-LIVE record file list in the cache; no request 
+14:46:26 | D05 MSD-LIVE record p147s-4h760 files endpoint status 200 | files: dummy.txt 12 
+14:46:26 | D05 official MSD-LIVE record offers no data file (only dummy.txt); using the mirror (control variable only) 
+14:46:26 | D05 mirror CSV present, skipped 189067 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 189067
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:26 | D06 MANUAL STEP (NEEDED_DATASETS N10): not fetched; the Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02). US House 2024 baselines come from D21 (House Clerk statistics) until the file is placed. 
+14:46:26 | D21 House Clerk 2024 statistics PDF present, skipped 608100 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 608100
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:26 | D22 House Clerk MemberData.xml present, skipped 557203 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 557203
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:26 | D07 2024 TX present, skipped 86387683 bytes  
+14:46:26 | D07 2024 GA present, skipped 13814945 bytes  
+14:46:26 | D07 2024 AZ present, skipped 207195876 bytes  
+14:46:27 | D07 2024 OH present, skipped 495319621 bytes  
+14:46:27 | D07 2024 PA present, skipped 53257706 bytes  
+14:46:27 | D07 2024 IN present, skipped 74492175 bytes  
+14:46:27 | D07 2024 WI present, skipped 24612589 bytes  
+14:46:27 | D07 2024 NC present, skipped 168793387 bytes  
+14:46:27 | D07 2024 MI present, skipped 74989264 bytes  
+14:46:28 | D07 2024 NY present, skipped 172737512 bytes  
+14:46:28 | D07 2024 OK present, skipped 63867188 bytes  
+14:46:28 | D07 2024 IA present, skipped 40652777 bytes  
+14:46:28 | D07 2024 NM present, skipped 46693836 bytes  
+14:46:28 | D07 2024 TN present, skipped 6830419 bytes  
+14:46:28 | D07 2024 MN present, skipped 55331260 bytes  
+14:46:28 | D07 2024 AL present, skipped 48114039 bytes  
+14:46:28 | D07 2024 SC present, skipped 70692835 bytes  
+14:46:28 | D07 2024 VA present, skipped 10036691 bytes  
+14:46:29 | D07 2024 NJ present, skipped 135017263 bytes  
+14:46:29 | D08 2022 TX present, skipped 118569402 bytes  
+14:46:29 | D08 2022 GA present, skipped 124528977 bytes  
+14:46:29 | D08a 2022 AZ present, skipped 98501432 bytes  
+14:46:29 | D08 2022 OH present, skipped 74270580 bytes  
+14:46:29 | D08 2022 PA present, skipped 25515552 bytes  
+14:46:30 | D08 2022 IN present, skipped 16651055 bytes  
+14:46:30 | D08 2022 WI present, skipped 22003007 bytes  
+14:46:30 | D08 2022 NC present, skipped 150197577 bytes  
+14:46:30 | D08 2022 MI present, skipped 2385390 bytes  
+14:46:30 | D08 2022 NY present, skipped 110130129 bytes  
+14:46:30 | D08 2022 OK present, skipped 59839644 bytes  
+14:46:30 | D08 2022 IA present, skipped 10291377 bytes  
+14:46:30 | D08 2022 NM present, skipped 47177572 bytes  
+14:46:30 | D08 2022 TN present, skipped 5166838 bytes  
+14:46:30 | D08 2022 MN present, skipped 66771927 bytes  
+14:46:30 | D08 2022 AL present, skipped 68562832 bytes  
+14:46:31 | D08a 2022 SC present, skipped 114939633 bytes  
+14:46:31 | D08b 2022 STATE_precinct_general.csv (863 MB) present, skipped 863168912 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 863168912
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:31 | D08c 2022 HOUSE_precinct_general.tab (159 MB) present, skipped 159345370 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 159345370
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:31 | D09 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); not needed by the frozen specification 
+14:46:31 | D10 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); replaced by D07 (2024), D10b (2020) and D10a (2016) 
+14:46:31 | D10a 2016 president precinct (497 MB) present, skipped 497349163 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 497349163
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:31 | D10b VEST 2020 TX present, skipped 41108941 bytes  
+14:46:31 | D10b VEST 2020 GA present, skipped 19142749 bytes  
+14:46:32 | D10b VEST 2020 AZ present, skipped 7693676 bytes  
+14:46:32 | D10b VEST 2020 OH present, skipped 16415278 bytes  
+14:46:32 | D10b VEST 2020 PA present, skipped 20417412 bytes  
+14:46:32 | D10b VEST 2020 IN present, skipped 10993048 bytes  
+14:46:32 | D10b VEST 2020 WI present, skipped 24080515 bytes  
+14:46:33 | D10b VEST 2020 NC present, skipped 25034760 bytes  
+14:46:33 | D10b VEST 2020 MI present, skipped 7857460 bytes  
+14:46:33 | D10b VEST 2020 NY present, skipped 25178770 bytes  
+14:46:33 | D10b VEST 2020 OK present, skipped 13369918 bytes  
+14:46:33 | D10b VEST 2020 IA present, skipped 5208188 bytes  
+14:46:33 | D10b VEST 2020 NM present, skipped 13756243 bytes  
+14:46:33 | D10b VEST 2020 TN present, skipped 24734110 bytes  
+14:46:34 | D10b VEST 2020 MN present, skipped 5603399 bytes  
+14:46:34 | D10b VEST 2020 AL present, skipped 18816472 bytes  
+14:46:34 | D10b VEST 2020 SC present, skipped 11219722 bytes  
+14:46:34 | D10b VEST 2020 VA present, skipped 22509314 bytes  
+14:46:35 | D10b VEST 2020 NJ present, skipped 7996311 bytes  
+14:46:35 | HEAD  terms: robots.txt | no robots.txt (object-store error document) | status 403 | bytes 263 | type application/xml | server AmazonS3  |  AccessDenied Access Denied D1MV23F2J05K8DJC ELSDMkcnjdGlCcuGmf+honn8LtQQZ/L3O5GPxy2ROfQkdE9YgF0qZE3oFaw0Nh+mQm4GJVzZ/pzGC+HsgyFtmo0v8fkLAXGS  | https://s3.amazonaws.com/robots.txt  
+14:46:35 | HEAD  TERMS s3.amazonaws.com | no robots.txt (object-store error document, HTTP 403; ruling W58) | proceed 
+14:46:36 | HEAD  HEAD request (Last-Modified of the remote file) | OK | status 200 | bytes 0 | type application/x-zip-compressed | server AmazonS3 | Last-Modified Sat, 14 Nov 2026 00:05:43 GMT  | https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip  
+14:46:37 | D11 NC 2026 precinct zip server Last-Modified: Sat, 14 Nov 2026 00:05:43 GMT | local file: 2026-11-12 15:58:01 UTC | server copy is newer: re-fetching 
+14:46:37 | D11  NC 2026 precinct zip | OK | status 200 | bytes 2240941 | type application/x-zip-compressed | server AmazonS3 | Last-Modified Sat, 14 Nov 2026 00:05:43 GMT  | https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip  
+14:46:37 | D11 NC 2026 precinct zip Last-Modified: Sat, 14 Nov 2026 00:05:43 GMT 
+14:46:37 | D11 NC 2026 precinct zip OK status 200 bytes 2240941  
+14:46:37 | D11 NC 2026 zip now 2240941 bytes; full-size file 
+14:46:37 | D12 nc_results_pct_20241105.zip present, skipped 3741131 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 3741131
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:37 | D12 nc_results_pct_20221108.zip present, skipped 2848921 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 2848921
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:46:37 | D19 no 2026 URL in substack/data/uploads/ D19 /README.txt; analysis.R reads the operator's file under uploads/ D19 / if present (NEEDED_DATASETS N09a) 
+14:46:37 | D20 operator file present in substack/data/uploads/ D20 / ( AL_statewide_export.xlsx ); read by analysis.R; the README.txt URL is its source page and is not fetched 
+14:46:38 | HEAD  terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server NA  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://electionresultsfiles.sos.mn.gov/robots.txt  
+14:46:38 | HEAD  TERMS electionresultsfiles.sos.mn.gov | no robots.txt (HTTP 404) | proceed 
+14:46:38 | HEAD  HEAD request (Last-Modified of the remote file) | OK | status 200 | bytes 0 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:20 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/LegislativeByDistrict.txt  
+14:46:39 | D24 MN 2026 media file LegislativeByDistrict server Last-Modified: Fri, 13 Nov 2026 19:38:20 GMT | local file: 2026-11-12 15:58:03 UTC | server copy is newer: re-fetching 
+14:46:39 | D24  MN 2026 media file LegislativeByDistrict | OK | status 200 | bytes 36156 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:20 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/LegislativeByDistrict.txt  
+14:46:39 | D24 MN 2026 media file LegislativeByDistrict Last-Modified: Fri, 13 Nov 2026 19:38:20 GMT 
+14:46:39 | D24 MN 2026 media file LegislativeByDistrict OK status 200 bytes 36156  
+14:46:41 | HEAD  HEAD request (Last-Modified of the remote file) | OK | status 200 | bytes 0 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:20 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/stsenate.txt  
+14:46:42 | D24 MN 2026 media file stsenate server Last-Modified: Fri, 13 Nov 2026 19:38:20 GMT | local file: 2026-11-12 15:58:05 UTC | server copy is newer: re-fetching 
+14:46:42 | D24  MN 2026 media file stsenate | OK | status 200 | bytes 17160 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:20 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/stsenate.txt  
+14:46:42 | D24 MN 2026 media file stsenate Last-Modified: Fri, 13 Nov 2026 19:38:20 GMT 
+14:46:42 | D24 MN 2026 media file stsenate OK status 200 bytes 17160  
+14:46:43 | HEAD  HEAD request (Last-Modified of the remote file) | OK | status 200 | bytes 0 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:19 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/ushouse.txt  
+14:46:44 | D24 MN 2026 media file ushouse server Last-Modified: Fri, 13 Nov 2026 19:38:19 GMT | local file: 2026-11-12 15:58:07 UTC | server copy is newer: re-fetching 
+14:46:44 | D24  MN 2026 media file ushouse | OK | status 200 | bytes 2318 | type text/plain | server NA | Last-Modified Fri, 13 Nov 2026 19:38:19 GMT  | https://electionresultsfiles.sos.mn.gov/20261103/ushouse.txt  
+14:46:44 | D24 MN 2026 media file ushouse Last-Modified: Fri, 13 Nov 2026 19:38:19 GMT 
+14:46:44 | D24 MN 2026 media file ushouse OK status 200 bytes 2318  
+14:46:45 | D25 GA jurisdiction feed (election list) present, skipped 88239 bytes  
+14:46:45 | D25 GA election of 2026-11-03 in the jurisdiction feed: 11032026GeneralAndSpecialElection | November 3, 2026 - General & Special Elections | elections listed: 118 
+14:46:45 | D25  terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://results.sos.ga.gov/robots.txt  
+14:46:45 | D25  TERMS results.sos.ga.gov | no robots.txt (HTTP 404) | proceed 
+14:46:46 | D25  GA election feed (status, report list) | OK | status 200 | bytes 3654 | type application/json; charset=utf-8 | server cloudflare   | https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection  
+14:46:46 | D25 GA election feed (status, report list) OK status 200 bytes 3654  
+14:46:46 | D25 GA election feed lastUpdated of the cached copy: 2026-11-12T14:50:52.6822484Z | now: 2026-11-12T16:10:10.5987917Z | count moved (or no cached copy): data feed and report files RE-FETCHED 
+14:46:47 | D25  GA data feed (ballot items with summary results) | OK | status 200 | bytes 1304035 | type application/json; charset=utf-8 | server cloudflare   | https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data  
+14:46:47 | D25 GA data feed (ballot items with summary results) OK status 200 bytes 1304035  
+14:46:47 | D25 GA election feed: isOfficialResults FALSE | asOf 2026-11-12T16:11:02.0542604Z | lastUpdated 2026-11-12T16:10:10.5987917Z | ballotItemCount 1 
+14:46:48 | D25  GA report file listed by the election feed: Total Votes Excel | uploadedAt NA | OK | status 200 | bytes 490081 | type application/octet-stream | server cloudflare | Last-Modified Fri, 13 Nov 2026 13:29:03 GMT  | https://results.sos.ga.gov/cdn/results/09378a07-e6cf-4f66-be7c-ca4aa534f99a/Total%20Votes%20Results_6844208f-71e3-4401-b647-8c33cc45de00.xlsx  
+14:46:48 | D25 GA report file listed by the election feed: Total Votes Excel | uploadedAt NA Last-Modified: Fri, 13 Nov 2026 13:29:03 GMT 
+14:46:48 | D25 GA report file listed by the election feed: Total Votes Excel | uploadedAt NA OK status 200 bytes 490081  
+14:46:48 | D27 VA jurisdiction feed (election list) present, skipped 122523 bytes  
+14:46:48 | D27 VA election of 2026-11-03 in the jurisdiction feed: 2026-November-General | 2026 November General | elections listed: 32 
+14:46:49 | D27  terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server NA  |   | https://enr.elections.virginia.gov/robots.txt  
+14:46:49 | D27  TERMS enr.elections.virginia.gov | no robots.txt (HTTP 404) | proceed 
+14:46:49 | D27  VA election feed (status, report list) | OK | status 200 | bytes 10636 | type application/json; charset=utf-8 | server NA   | https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General  
+14:46:49 | D27 VA election feed (status, report list) OK status 200 bytes 10636  
+14:46:49 | D27 VA election feed lastUpdated of the cached copy: 2026-11-12T15:57:00.1785029Z | now: 2026-11-16T14:45:08.2432939Z | count moved (or no cached copy): data feed and report files RE-FETCHED 
+14:46:50 | D27  VA data feed (ballot items with summary results) | OK | status 200 | bytes 1959533 | type application/json; charset=utf-8 | server NA   | https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data  
+14:46:50 | D27 VA data feed (ballot items with summary results) OK status 200 bytes 1959533  
+14:46:50 | D27 VA election feed: isOfficialResults FALSE | asOf 2026-11-16T14:45:20.1887437Z | lastUpdated 2026-11-16T14:45:08.2432939Z | ballotItemCount 1 
+14:46:50 | D27 VA report listed but not a results file, not fetched: EnrAbsenteeRawCSV EnrAbsenteeRawCSV_2aa48b3d-dbae-4c04-ace2-710611b9cf8c.csv 
+14:46:50 | D27 VA report listed but not a results file, not fetched: Election Turnout Election Turnout_0909aaec-bfc2-403f-b3f3-369a7265be22.csv 
+14:46:52 | D27  VA report file listed by the election feed: Election Results | uploadedAt NA | OK | status 200 | bytes 12194750 | type application/octet-stream | server NA | Last-Modified Mon, 16 Nov 2026 14:45:51 GMT  | https://enr.elections.virginia.gov/cdn/results/d2c804ee-4ec2-46bb-91d7-5b41526eab03/Election%20Results_5630fe69-fc42-4d79-993e-529a99c3bc61.csv  
+14:46:52 | D27 VA report file listed by the election feed: Election Results | uploadedAt NA Last-Modified: Mon, 16 Nov 2026 14:45:51 GMT 
+14:46:52 | D27 VA report file listed by the election feed: Election Results | uploadedAt NA OK status 200 bytes 12194750  
+14:46:53 | D26  terms: robots.txt | FAILED | status 400 | bytes 226 | type application/xml | server cloudflare  |  OutOfRangeInput One of the request inputs is out of range. RequestId:2e8f5cbf-601e-00f3-2bd9-755852000000 Time:2026-11-16T14:46:53.1854229Z  | https://enr.indianavoters.in.gov/robots.txt  
+14:46:53 | D26  TERMS enr.indianavoters.in.gov | no robots.txt (HTTP 400) | proceed 
+14:46:53 | D26  IN settings feed (version, election, certified flag) | OK | status 200 | bytes 3578 | type application/json | server cloudflare | Last-Modified Mon, 16 Nov 2026 13:07:47 GMT  | https://enr.indianavoters.in.gov/site/data/settings.json  
+14:46:53 | D26 IN settings feed (version, election, certified flag) Last-Modified: Mon, 16 Nov 2026 13:07:47 GMT 
+14:46:53 | D26 IN settings feed (version, election, certified flag) OK status 200 bytes 3578  
+$status
+[1] 200
+
+$bytes
+[1] 3578
+
+$ok
+[1] TRUE
+
+$skipped
+[1] FALSE
+
+$err
+[1] ""
+
+$html
+[1] FALSE
+
+$lm
+[1] "Mon, 16 Nov 2026 13:07:47 GMT"
+
+$refused
+[1] FALSE
+
+$requested
+[1] TRUE
+
+14:46:53 | D26 IN settings: VersionType A | VersionCode 20261116_080416 | WriteTime 2026-11-16T08:07:47.783 | Certified F 
+14:46:54 | D26  IN office-category list feed (precincts reporting) | OK | status 200 | bytes 21591 | type application/json | server cloudflare | Last-Modified Mon, 16 Nov 2026 13:07:47 GMT  | https://enr.indianavoters.in.gov/site/data/statewideElectionsC_A.json  
+14:46:54 | D26 IN office-category list feed (precincts reporting) Last-Modified: Mon, 16 Nov 2026 13:07:47 GMT 
+14:46:54 | D26 IN office-category list feed (precincts reporting) OK status 200 bytes 21591  
+14:46:54 | D26 IN precincts reporting: 4959 of 5067 | WriteTime 2026-11-16T08:06:28.64 
+14:46:54 | D26 IN re-fetch rule (W20): Certified F | count short: TRUE | VersionCode of the last fetch: 20261112_100108 | office feeds RE-FETCHED 
+14:46:55 | D26  IN office-category feed: US Representative | OK | status 200 | bytes 116488 | type application/json | server cloudflare | Last-Modified Mon, 16 Nov 2026 13:07:00 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json  
+14:46:55 | D26 IN office-category feed: US Representative Last-Modified: Mon, 16 Nov 2026 13:07:00 GMT 
+14:46:55 | D26 IN office-category feed: US Representative OK status 200 bytes 116488  
+14:46:56 | D26  IN office-category feed: State Senator | OK | status 200 | bytes 92173 | type application/json | server cloudflare | Last-Modified Mon, 16 Nov 2026 13:07:01 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1018_A.json  
+14:46:56 | D26 IN office-category feed: State Senator Last-Modified: Mon, 16 Nov 2026 13:07:01 GMT 
+14:46:56 | D26 IN office-category feed: State Senator OK status 200 bytes 92173  
+14:46:57 | D26  IN office-category feed: State Representative | OK | status 200 | bytes 301932 | type application/json | server cloudflare | Last-Modified Mon, 16 Nov 2026 13:07:04 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1040_A.json  
+14:46:57 | D26 IN office-category feed: State Representative Last-Modified: Mon, 16 Nov 2026 13:07:04 GMT 
+14:46:57 | D26 IN office-category feed: State Representative OK status 200 bytes 301932  
+14:46:57 | D28 SC election list feed (elections.json) present, skipped 2 bytes  
+14:46:57 | D28 SC election list feed empty or unreadable 
+14:46:57 | D28 SC election id taken from the official results page link: 127300 (https://scvotes.gov/2026-general-election-results/ links election 127300) 
+14:46:58 | D28  terms: robots.txt | FAILED | status 404 | bytes 2616 | type text/html; charset=utf-8 | server CloudFront  |  Election Night Reporting #navTop { margin: 0; background:#FFFFFF; height:24px; text-align:right; color:#690949; } #navTop h1 { font-family: Arial, Helvetica, s | https://www.enr-scvotes.org/robots.txt  
+14:46:58 | D28  TERMS www.enr-scvotes.org | no robots.txt (HTTP 404) | proceed 
+14:46:58 | D28  SC current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Tue, 10 Nov 2026 22:22:14 GMT  | https://www.enr-scvotes.org/SC/127300/current_ver.txt  
+14:46:58 | D28 SC current_ver.txt (export version) Last-Modified: Tue, 10 Nov 2026 22:22:14 GMT 
+14:46:58 | D28 SC current_ver.txt (export version) OK status 200 bytes 6  
+14:46:58 | D28 SC election 127300 current_ver.txt = 386661 
+14:46:59 | D28  SC Summary CSV export reports/summary.zip (election 127300, version 386661) | OK | status 200 | bytes 13179 | type application/zip | server CloudFront | Last-Modified Tue, 10 Nov 2026 22:20:32 GMT  | https://www.enr-scvotes.org/SC/127300/386661/reports/summary.zip  
+14:46:59 | D28 SC Summary CSV export reports/summary.zip (election 127300, version 386661) Last-Modified: Tue, 10 Nov 2026 22:20:32 GMT 
+14:46:59 | D28 SC Summary CSV export reports/summary.zip (election 127300, version 386661) OK status 200 bytes 13179  
+14:46:59 | D29 IA election list feed (elections.json) present, skipped 143 bytes  
+14:46:59 | D29 IA election list feed: 1 elections; 2026 general: 127077 2026 General Election 
+14:47:00 | D29  terms: robots.txt | FAILED | status 404 | bytes 2616 | type text/html; charset=utf-8 | server CloudFront  |  Election Night Reporting #navTop { margin: 0; background:#FFFFFF; height:24px; text-align:right; color:#690949; } #navTop h1 { font-family: Arial, Helvetica, s | https://electionresults.iowa.gov/robots.txt  
+14:47:00 | D29  TERMS electionresults.iowa.gov | no robots.txt (HTTP 404) | proceed 
+14:47:00 | D29  IA current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 13 Nov 2026 22:22:57 GMT  | https://electionresults.iowa.gov/IA/127077/current_ver.txt  
+14:47:00 | D29 IA current_ver.txt (export version) Last-Modified: Fri, 13 Nov 2026 22:22:57 GMT 
+14:47:00 | D29 IA current_ver.txt (export version) OK status 200 bytes 6  
+14:47:00 | D29 IA election 127077 current_ver.txt = 387026 
+14:47:01 | D29  IA Summary CSV export reports/summary.zip (election 127077, version 387026) | OK | status 200 | bytes 14383 | type application/zip | server CloudFront | Last-Modified Fri, 13 Nov 2026 22:21:33 GMT  | https://electionresults.iowa.gov/IA/127077/387026/reports/summary.zip  
+14:47:01 | D29 IA Summary CSV export reports/summary.zip (election 127077, version 387026) Last-Modified: Fri, 13 Nov 2026 22:21:33 GMT 
+14:47:01 | D29 IA Summary CSV export reports/summary.zip (election 127077, version 387026) OK status 200 bytes 14383  
+14:47:02 | D38  terms: robots.txt | OK | status 200 | bytes 2676 | type text/plain; charset=utf-8 | server cloudflare   | https://goelect.txelections.civixapps.com/robots.txt  
+14:47:02 | D38  TERMS goelect.txelections.civixapps.com | robots.txt read (2676 bytes, 32 groups): for every client nothing is disallowed; Allow / | anthropic-ai, claude-web named only in a list the file presents as training crawlers (heading: "Training crawlers"): closes nothing | proceed 
+14:47:03 | D38  TX ENR data file of election 53815 (the file the results page loads) | OK | status 200 | bytes 1648956 | type application/json | server cloudflare   | https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815  
+14:47:03 | D38 TX ENR data file of election 53815 (the file the results page loads) OK status 200 bytes 1648956  
+14:47:03 | D38 TX ENR data file stored as substack/data/cache/feeds_2026/tx_enr_53815.json 
+14:47:03 | D38 TX ENR data version enr/53815/117/ | counties reporting 254 of 254 | polling locations reporting 5303 of 5303 | last updated (file) Nov 04, 2026 22:48:37 
+14:47:03 | D39 AZ election status feed: not requested (W32; outside the 2026-11-04 authorisation) 
+14:47:04 | HEAD  terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server NA  |   | https://app.enhancedvoting.com/robots.txt  
+14:47:04 | HEAD  TERMS app.enhancedvoting.com | no robots.txt (HTTP 404) | proceed 
+14:47:04 | HEAD  HEAD request (Last-Modified of the remote file) | OK | status 200 | bytes 0 | type application/octet-stream | server NA | Last-Modified Sat, 14 Nov 2026 01:49:23 GMT  | https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json  
+14:47:04 | D39 AZ Media Export Last-Modified: Sat, 14 Nov 2026 01:49:23 GMT | cached copy: 2026-11-12 15:58:32 UTC | fetching 
+14:47:07 | D39  AZ Media Export JSON (the page's download link) | OK | status 200 | bytes 72679596 | type application/octet-stream | server NA | Last-Modified Sat, 14 Nov 2026 01:49:23 GMT  | https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json  
+14:47:07 | D39 AZ Media Export JSON (the page's download link) Last-Modified: Sat, 14 Nov 2026 01:49:23 GMT 
+14:47:07 | D39 AZ Media Export JSON (the page's download link) OK status 200 bytes 72679596  
+$status
+[1] 200
+
+$bytes
+[1] 72679596
+
+$ok
+[1] TRUE
+
+$skipped
+[1] FALSE
+
+$err
+[1] ""
+
+$html
+[1] FALSE
+
+$lm
+[1] "Sat, 14 Nov 2026 01:49:23 GMT"
+
+$refused
+[1] FALSE
+
+$requested
+[1] TRUE
+
+14:47:07 | D39 AZ Media Export on disk: 72679596 bytes | "createdAt":"2026-11-14T01:49:21.5272972Z" | the status and completeness are read from the export's own fields by analysis.R (no feed) 
+14:47:07 | D40  terms: robots.txt | FAILED | status 404 | bytes 103 | type text/html | server volt-adc  |  The resource you are looking for has been removed, had its name changed, or is temporarily unavailable. | https://electionresults.sos.nm.gov/robots.txt  
+14:47:07 | D40  TERMS electionresults.sos.nm.gov | no robots.txt (HTTP 404) | proceed 
+14:47:08 | D40  NM All Results CSV export (ResultsMedia.aspx link; Media.csv) | OK | status 200 | bytes 129370 | type application/text | server volt-adc   | https://electionresults.sos.nm.gov/resultsCSV.aspx?text=All&type=STATE&map=CTY  
+14:47:08 | D40 NM All Results CSV export (ResultsMedia.aspx link; Media.csv) OK status 200 bytes 129370  
+14:47:08 | D40 NM All Results CSV stored as substack/data/open/nm_2026_media_all_results.csv | 648 rows, 428 races | statewide PrecinctsReporting (first row): 2204/2204 | fetched 2026-11-16 14:47:08 UTC 
+14:47:10 | R27 hosts whose robots.txt names Claude-User, Claude-Web or anthropic-ai: 9 | closed for every path: www.montgomerycountypa.gov | closed for some paths: www.sullivancountypa.gov | open (training list only): ccclerknj.com, cumberlandcountyclerknj.gov, data.capitol.texas.gov, electionarchive.washtenaw.org, goelect.txelections.civixapps.com, www.salemcountynj.gov, www.washingtoncopa.gov 
+14:47:12 | R27 terms scan rows resting on an address closed under the settled limit: 1 | PA Montgomery County 
+14:47:12 | R27 record written: output/second_limit_2026.csv | 9 hosts | cached pages set aside: 0 | moved back: 0 | county files set aside: 0 | returned: 0 
+                                host             agents_named
+1:                     ccclerknj.com                         
+2:       cumberlandcountyclerknj.gov                         
+3:            data.capitol.texas.gov                         
+4:     electionarchive.washtenaw.org                         
+5: goelect.txelections.civixapps.com                         
+6:        www.montgomerycountypa.gov anthropic-ai, claude-web
+7:             www.salemcountynj.gov                         
+8:          www.sullivancountypa.gov             anthropic-ai
+9:            www.washingtoncopa.gov                         
+    agents_in_training_list
+1: anthropic-ai, claude-web
+2: anthropic-ai, claude-web
+3: anthropic-ai, claude-web
+4:             anthropic-ai
+5: anthropic-ai, claude-web
+6:                         
+7: anthropic-ai, claude-web
+8:                         
+9: anthropic-ai, claude-web
+                                                              status
+1: open: named only in a list the file presents as training crawlers
+2: open: named only in a list the file presents as training crawlers
+3: open: named only in a list the file presents as training crawlers
+4: open: named only in a list the file presents as training crawlers
+5: open: named only in a list the file presents as training crawlers
+6:                                             closed for every path
+7: open: named only in a list the file presents as training crawlers
+8:                           closed for the paths its list disallows
+9: open: named only in a list the file presents as training crawlers
+14:47:13 | R25 PA terms: robots.txt | REDIRECT: HTTP 301 | http://vr.lancastercountypa.gov/robots.txt -> https://vr.lancastercountypa.gov/robots.txt  
+14:47:14 | R25 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server cloudflare  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://vr.lancastercountypa.gov/robots.txt | asked as http://vr.lancastercountypa.gov/robots.txt 
+14:47:14 | R25 PA TERMS vr.lancastercountypa.gov | no robots.txt (HTTP 404) | proceed 
+14:47:15 | R25 PA Lancaster County results page (the county page's own link: Election Results) | REDIRECT: HTTP 301 | http://vr.lancastercountypa.gov/ElectionReturns/current.html -> https://vr.lancastercountypa.gov/ElectionReturns/current.html  
+14:47:16 | R25 PA Lancaster County results page (the county page's own link: Election Results) | OK | status 200 | bytes 555 | type text/html | server cloudflare | Last-Modified Wed, 22 Nov 2023 16:47:51 GMT  | https://vr.lancastercountypa.gov/ElectionReturns/current.html | asked as http://vr.lancastercountypa.gov/ElectionReturns/current.html 
+14:47:16 | R25 PA Lancaster follow http://vr.lancastercountypa.gov/ElectionReturns/current.html | served 555 bytes 
+14:47:16 | R25 PA York follow https://yorkcountypa.gov/963/Election-Results | not served: the host refused the script in an earlier run; not asked again 
+14:47:17 | R25 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server cloudflare   | https://www.lancastercountypa.gov/robots.txt  
+14:47:17 | R25 PA TERMS www.lancastercountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:47:26 | R25 PA Lancaster County results page (the county page's own link: ) | REDIRECT: HTTP 301 | https://www.lancastercountypa.gov/1022/Current-Election-Results -> https://www.lancastercountypa.gov/1022/Election-Results  
+14:47:37 | R25 PA Lancaster County results page (the county page's own link: ) | OK | status 200 | bytes 112745 | type text/html; charset=utf-8 | server cloudflare   | https://www.lancastercountypa.gov/1022/Election-Results | asked as https://www.lancastercountypa.gov/1022/Current-Election-Results 
+14:47:37 | R25 PA Lancaster follow https://www.lancastercountypa.gov/1022/Current-Election-Results | served 112745 bytes 
+14:47:38 | R25 MI terms: robots.txt | OK | status 200 | bytes 693 | type text/plain | server NA | Last-Modified Sun, 08 Nov 2026 04:48:03 GMT  | https://electionarchive.washtenaw.org/robots.txt  
+14:47:38 | R25 MI TERMS electionarchive.washtenaw.org | robots.txt read (693 bytes, 2 groups): for every client nothing is disallowed | anthropic-ai named only in a list the file presents as training crawlers (heading: "Robots.txt Instructions to crawlers Production (customer domains): search engines and AI s"): closes nothing | proceed 
+14:47:39 | R25 MI Washtenaw County results page (the county page's own link: ) | OK | status 200 | bytes 530939 | type text/html; charset=UTF-8 | server NA   | https://electionarchive.washtenaw.org/eng/  
+14:47:39 | R25 MI Washtenaw follow https://electionarchive.washtenaw.org/eng/ | served 530939 bytes 
+14:47:40 | D59 PA terms: robots.txt | OK | status 200 | bytes 48 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/robots.txt  
+14:47:40 | D59 PA TERMS www.berkspa.gov | robots.txt read (48 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:47:40 | D59 PA Berks county summary PDF (the results page's file link: Grand Totals) | OK | status 200 | bytes 13109 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 22:04:43 GMT  | https://www.berkspa.gov/getmedia/6bb0e1c8-2c33-4e9a-acaf-d51693ad0f43/GE2026-Summary-Report.pdf  
+14:47:40 | D59 PA Berks stored PA_Berks_summary.pdf 13109 bytes | sha256 aa3f6e30f7980ba9a3bc132099cb6979e7f4fc29116656623f20d2829cb7e151 
+14:47:41 | D57 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt  
+14:47:41 | D57 PA TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+14:47:42 | D57 PA Bucks LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 4416227 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Fri, 13 Nov 2026 20:26:39 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/en/cyu3o_Index_24.html  
+14:47:42 | D57 PA Bucks LiveVoterTurnout page: 4416227 bytes | terms or policy links on the page: 0  
+14:47:43 | D57 PA Bucks page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261113152619  
+14:47:43 | D57 PA Bucks LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4941 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Fri, 13 Nov 2026 20:26:39 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/summary_24.csv  
+14:47:43 | D57 PA Bucks stored PA_Bucks_summary.csv 4941 bytes | sha256 947225dfb7d8b29c410861eadd214ec72546621ad70c3b326e5aa9d88383f702 
+14:47:45 | D58 PA Chester LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 2985032 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 11 Nov 2026 18:13:00 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/en/Index_4.html  
+14:47:45 | D58 PA Chester LiveVoterTurnout page: 2985032 bytes | terms or policy links on the page: 0  
+14:47:46 | D58 PA Chester page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261111131218  
+14:47:46 | D58 PA Chester LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4747 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Wed, 11 Nov 2026 18:13:00 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/summary_4.csv  
+14:47:46 | D58 PA Chester stored PA_Chester_summary.csv 4747 bytes | sha256 0e93040b58d8c67565feb3872d4e5b712d33b521f82cbfa0b6b1788db7b6838b 
+14:47:47 | D82 PA terms: robots.txt | FAILED | status 404 | bytes 2616 | type text/html; charset=utf-8 | server CloudFront  |  Election Night Reporting #navTop { margin: 0; background:#FFFFFF; height:24px; text-align:right; color:#690949; } #navTop h1 { font-family: Arial, Helvetica, s | https://results.enr.clarityelections.com/robots.txt  
+14:47:47 | D82 PA TERMS results.enr.clarityelections.com | no robots.txt (HTTP 404) | proceed 
+14:47:48 | D82 PA Delaware current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Wed, 11 Nov 2026 20:24:24 GMT  | https://results.enr.clarityelections.com/PA/Delaware/127482/current_ver.txt  
+14:47:49 | D82 PA Delaware Summary CSV export reports/summary.zip (election 127482, version 386736) | OK | status 200 | bytes 1739 | type application/zip | server CloudFront | Last-Modified Wed, 11 Nov 2026 20:22:50 GMT  | https://results.enr.clarityelections.com/PA/Delaware/127482/386736/reports/summary.zip  
+14:47:49 | D82 PA Delaware stored PA_Delaware_summary.zip 1739 bytes | version 386736 
+14:47:50 | D83 PA Erie current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Tue, 10 Nov 2026 22:07:29 GMT  | https://results.enr.clarityelections.com/PA/Erie/127361/current_ver.txt  
+14:47:51 | D83 PA Erie Summary CSV export reports/summary.zip (election 127361, version 386637) | OK | status 200 | bytes 11783 | type application/zip | server CloudFront | Last-Modified Tue, 10 Nov 2026 21:19:30 GMT  | https://results.enr.clarityelections.com/PA/Erie/127361/386637/reports/summary.zip  
+14:47:51 | D83 PA Erie stored PA_Erie_summary.zip 11783 bytes | version 386637 
+14:47:52 | D84 PA Fayette current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Thu, 12 Nov 2026 20:11:29 GMT  | https://results.enr.clarityelections.com/PA/Fayette/127583/current_ver.txt  
+14:47:53 | D84 PA Fayette Summary CSV export reports/summary.zip (election 127583, version 386797) | OK | status 200 | bytes 741 | type application/zip | server CloudFront | Last-Modified Thu, 12 Nov 2026 19:58:41 GMT  | https://results.enr.clarityelections.com/PA/Fayette/127583/386797/reports/summary.zip  
+14:47:53 | D84 PA Fayette stored PA_Fayette_summary.zip 741 bytes | version 386797 
+14:47:54 | D85 PA Luzerne current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Tue, 10 Nov 2026 19:27:17 GMT  | https://results.enr.clarityelections.com/PA/Luzerne/127566/current_ver.txt  
+14:47:55 | D85 PA Luzerne Summary CSV export reports/summary.zip (election 127566, version 386604) | OK | status 200 | bytes 1786 | type application/zip | server CloudFront | Last-Modified Tue, 10 Nov 2026 19:25:18 GMT  | https://results.enr.clarityelections.com/PA/Luzerne/127566/386604/reports/summary.zip  
+14:47:55 | D85 PA Luzerne stored PA_Luzerne_summary.zip 1786 bytes | version 386604 
+14:47:55 | R21 PA Northampton not requested (D19): the county's results page is known to offer no summary CSV 
+14:47:56 | D86 PA Pike current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 13 Nov 2026 18:16:59 GMT  | https://results.enr.clarityelections.com/PA/Pike/127581/current_ver.txt  
+14:47:57 | D86 PA Pike Summary CSV export reports/summary.zip (election 127581, version 386913) | OK | status 200 | bytes 830 | type application/zip | server CloudFront | Last-Modified Fri, 13 Nov 2026 18:14:03 GMT  | https://results.enr.clarityelections.com/PA/Pike/127581/386913/reports/summary.zip  
+14:47:57 | D86 PA Pike stored PA_Pike_summary.zip 830 bytes | version 386913 
+14:47:57 | R21 PA Susquehanna skipped: the county site's terms forbid automated access (output/terms_scan_2026.csv) 
+14:47:58 | D88 PA Washington current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Thu, 12 Nov 2026 16:36:20 GMT  | https://results.enr.clarityelections.com/PA/Washington/127563/current_ver.txt  
+14:47:59 | D88 PA Washington Summary CSV export reports/summary.zip (election 127563, version 386760) | OK | status 200 | bytes 1112 | type application/zip | server CloudFront | Last-Modified Thu, 12 Nov 2026 16:35:51 GMT  | https://results.enr.clarityelections.com/PA/Washington/127563/386760/reports/summary.zip  
+14:47:59 | D88 PA Washington stored PA_Washington_summary.zip 1112 bytes | version 386760 
+14:48:00 | D87 PA York current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Thu, 12 Nov 2026 19:24:48 GMT  | https://results.enr.clarityelections.com/PA/York/127397/current_ver.txt  
+14:48:01 | D87 PA York Summary CSV export reports/summary.zip (election 127397, version 386792) | OK | status 200 | bytes 9810 | type application/zip | server CloudFront | Last-Modified Thu, 12 Nov 2026 19:20:38 GMT  | https://results.enr.clarityelections.com/PA/York/127397/386792/reports/summary.zip  
+14:48:01 | D87 PA York stored PA_York_summary.zip 9810 bytes | version 386792 
+14:48:01 | R21 PA county files on disk: 28 
+        county  id                         kind             fetched_utc
+ 1:      Adams D61                   county PDF 2026-11-12 15:59:26 UTC
+ 2:  Armstrong D62                   county PDF 2026-11-12 15:59:28 UTC
+ 3:      Berks D59                   county PDF 2026-11-16 14:47:40 UTC
+ 4:      Bucks D57 LiveVoterTurnout summary CSV 2026-11-16 14:47:43 UTC
+ 5:    Cameron D64                   county PDF 2026-11-10 16:31:43 UTC
+ 6:     Carbon D65                   county PDF 2026-11-10 16:31:44 UTC
+ 7:    Chester D58 LiveVoterTurnout summary CSV 2026-11-16 14:47:46 UTC
+ 8:   Columbia D66                   county PDF 2026-11-12 15:59:31 UTC
+ 9:   Delaware D82          Clarity summary.zip 2026-11-16 14:47:49 UTC
+10:        Elk D67                   county PDF 2026-11-12 15:59:34 UTC
+11:       Erie D83          Clarity summary.zip 2026-11-16 14:47:51 UTC
+12:    Fayette D84          Clarity summary.zip 2026-11-16 14:47:53 UTC
+13:     Forest D68                   county PDF 2026-11-10 16:31:49 UTC
+14:  Lancaster D78    Enhanced Voting data feed 2026-11-12 16:03:00 UTC
+15:   Lawrence D69                   county PDF 2026-11-12 15:59:36 UTC
+16:    Lebanon D70                   county PDF 2026-11-12 15:59:38 UTC
+17:    Luzerne D85          Clarity summary.zip 2026-11-16 14:47:55 UTC
+18:     Mercer D71                   county PDF 2026-11-12 15:59:39 UTC
+19: Montgomery D60                   county PDF 2026-11-12 15:59:25 UTC
+20:    Montour D72                   county PDF 2026-11-10 16:31:54 UTC
+21:       Pike D86          Clarity summary.zip 2026-11-16 14:47:57 UTC
+22:     Potter D73                   county PDF 2026-11-12 15:59:41 UTC
+23:     Snyder D74                   county PDF 2026-11-12 15:59:42 UTC
+24:      Tioga D75                   county PDF 2026-11-12 15:59:44 UTC
+25:     Warren D76                   county PDF 2026-11-12 15:59:54 UTC
+26: Washington D88          Clarity summary.zip 2026-11-16 14:47:59 UTC
+27:    Wyoming D77                   county PDF 2026-11-12 15:59:56 UTC
+28:       York D87          Clarity summary.zip 2026-11-16 14:48:01 UTC
+        county  id                         kind             fetched_utc
+                    last_modified  bytes
+ 1: Tue, 10 Nov 2026 21:31:04 GMT   7904
+ 2: Mon, 09 Nov 2026 21:13:10 GMT 177268
+ 3: Thu, 12 Nov 2026 22:04:43 GMT  13109
+ 4: Fri, 13 Nov 2026 20:26:39 GMT   4941
+ 5: Wed, 04 Nov 2026 03:34:37 GMT  25301
+ 6: Wed, 04 Nov 2026 03:42:22 GMT 176060
+ 7: Wed, 11 Nov 2026 18:13:00 GMT   4747
+ 8: Wed, 04 Nov 2026 03:35:52 GMT  77278
+ 9: Wed, 11 Nov 2026 20:22:50 GMT   1739
+10: Thu, 12 Nov 2026 15:07:57 GMT  41200
+11: Tue, 10 Nov 2026 21:19:30 GMT  11783
+12: Thu, 12 Nov 2026 19:58:41 GMT    741
+13: Fri, 06 Nov 2026 17:33:38 GMT  33595
+14:                               159012
+15: Wed, 04 Nov 2026 02:32:18 GMT  40858
+16: Thu, 05 Nov 2026 16:51:26 GMT  24110
+17: Tue, 10 Nov 2026 19:25:18 GMT   1786
+18: Thu, 05 Nov 2026 16:06:34 GMT  23614
+19: Fri, 06 Nov 2026 20:33:22 GMT 230990
+20: Fri, 06 Nov 2026 16:14:02 GMT  10600
+21: Fri, 13 Nov 2026 18:14:03 GMT    830
+22: Fri, 06 Nov 2026 19:24:42 GMT  23533
+23: Tue, 10 Nov 2026 17:28:34 GMT  20884
+24: Tue, 10 Nov 2026 16:46:41 GMT 397327
+25:                               193227
+26: Thu, 12 Nov 2026 16:35:51 GMT   1112
+27: Fri, 06 Nov 2026 17:24:39 GMT 257897
+28: Thu, 12 Nov 2026 19:20:38 GMT   9810
+                    last_modified  bytes
+14:48:01 | D60 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://webapp07.montcopa.org/robots.txt  
+14:48:01 | D60 PA TERMS webapp07.montcopa.org | no robots.txt (HTTP 404) | proceed 
+14:48:02 | D60 PA Montgomery County results file, read again by its recorded address (MANIFEST D60 ) | OK | status 200 | bytes 231253 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Fri, 13 Nov 2026 22:49:22 GMT  | https://webapp07.montcopa.org/election/2026UnofficialGeneralElectionSummaryReport.pdf  
+14:48:02 | D60 PA Montgomery stored PA_Montgomery_summary.pdf 231253 bytes | sha256 08ffbca6734346e622ac44bc7d94752479edd6cef45446b83af4f9f48e1e0e56 | CHANGED since the copy of 2026-11-10 | Last-Modified Fri, 13 Nov 2026 22:49:22 GMT 
+14:48:02 | D61 PA terms: robots.txt | OK | status 200 | bytes 50 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/robots.txt  
+14:48:02 | D61 PA TERMS adamscountypa.gov | robots.txt read (50 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:48:03 | D61 PA Adams County results file (the county page's own link: 2026 General Election Summary Results (opens in a new window) | OK | status 200 | bytes 7904 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Tue, 10 Nov 2026 21:31:04 GMT  | https://adamscountypa.gov/getmedia/369dc41b-5483-43fc-82c1-8bbb7b187ad0/ElectionSummary2026General.pdf  
+14:48:03 | D61 PA Adams stored PA_Adams_summary.pdf 7904 bytes | sha256 c97c956f742aa8a0e2b63b8bf0909168571e5628b44d87516583efa729cde28f 
+14:48:05 | D62 PA terms: robots.txt | FAILED | status 404 | bytes 3619 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Mon, 16 Nov 2026 14:48:05 GMT |  404 - Page not found $.noConflict(); .ttr_vmenu_items li.ttr_vmenu_items_parent {display:inline;} .ttr_menu_items {height:auto !important;} An error has occurr | https://www.co.armstrong.pa.us/robots.txt  
+14:48:05 | D62 PA TERMS www.co.armstrong.pa.us | no robots.txt (HTTP 404) | proceed 
+14:48:05 | D62 PA Armstrong County results file (the county page's own link: Total Precinct Results) | OK | status 200 | bytes 177268 | type application/pdf | server LiteSpeed | Last-Modified Mon, 09 Nov 2026 21:13:10 GMT  | https://www.co.armstrong.pa.us/images/resources/electionresults/unofficial/totals.pdf  
+14:48:05 | D62 PA Armstrong stored PA_Armstrong_summary.pdf 177268 bytes | sha256 f2873db211c7ab749e50d851e83a1389dd779c7dbadfd0a0c66c8e2b5fe1ea7b 
+14:48:07 | D63 PA Butler County results file (the county page's own link: Election Summary (PDF)) | NOT REQUESTED: the host's last answer (2026-11-10 16:42:49 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://www.butlercountypa.gov/DocumentCenter/View/14552/Election-Summary-PDF 
+14:48:07 | D64 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.cameroncountypa.com/robots.txt -> https://cms8.revize.com/revize/cameronpa/robots.txt | another host: guarded before it is asked 
+14:48:08 | D64 PA terms: robots.txt | OK | status 200 | bytes 312 | type text/plain | server cloudflare | Last-Modified Fri, 20 Jan 2023 20:59:06 GMT  | https://cms8.revize.com/robots.txt  
+14:48:08 | D64 PA TERMS cms8.revize.com | robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+14:48:08 | D64 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | https://cms8.revize.com/revize/cameronpa/robots.txt 
+14:48:08 | D64 PA TERMS www.cameroncountypa.com | robots.txt not requested: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | STOP 
+14:48:08 | D64 PA Cameron County results file (the county page's own link: Unofficial Results 2026 General Election) | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | https://www.cameroncountypa.com/CAMERON_ENR%20REPORT.pdf?t=202611032234420 
+14:48:08 | D65 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.carboncountypa.gov/robots.txt -> https://cms5.revize.com/revize/carboncounty/robots.txt | another host: guarded before it is asked 
+14:48:09 | D65 PA terms: robots.txt | OK | status 200 | bytes 312 | type text/plain | server cloudflare | Last-Modified Mon, 23 Jan 2023 18:42:18 GMT  | https://cms5.revize.com/robots.txt  
+14:48:09 | D65 PA TERMS cms5.revize.com | robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+14:48:09 | D65 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | https://cms5.revize.com/revize/carboncounty/robots.txt 
+14:48:09 | D65 PA TERMS www.carboncountypa.gov | robots.txt not requested: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | STOP 
+14:48:09 | D65 PA Carbon County results file (the county page's own link: View Here) | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/ElectionSummaryReportRPT.pdf?t=202611032219040 
+14:48:09 | D66 PA terms: robots.txt | FAILED | status 404 | bytes 1699 | type text/html | server Apache  |  File Not Found body { background-color: #eee; } body, h1, p { font-family: "Helvetica Neue", "Segoe UI", Segoe, Helvetica, Arial, "Lucida Grande", sans-serif;  | http://www.columbiapa.org/robots.txt  
+14:48:09 | D66 PA TERMS www.columbiapa.org | no robots.txt (HTTP 404) | proceed 
+14:48:10 | D66 PA Columbia County results file (the county page's own link: 2026 General Election Unofficial Results) | OK | status 200 | bytes 77189 | type application/pdf | server Apache | Last-Modified Fri, 13 Nov 2026 15:38:37 GMT  | http://www.columbiapa.org/voter/2026/1132026.pdf  
+14:48:10 | D66 PA Columbia stored PA_Columbia_summary.pdf 77189 bytes | sha256 7e14041fa37d431b38542118c881f7515002e677d39151b144425b5f7a913f7d 
+14:48:14 | D67 PA terms: robots.txt | OK | status 200 | bytes 175 | type text/plain; charset=utf-8 | server nginx/1.29.8   | https://countyofelkpa.gov/robots.txt  
+14:48:14 | D67 PA TERMS countyofelkpa.gov | robots.txt read (175 bytes, 1 groups): for every client nothing is disallowed | proceed 
+14:48:14 | D67 PA Elk County results file (the county page's own link: Official General Election Results (Media Report): November 3) | OK | status 200 | bytes 41200 | type application/pdf | server Apache | Last-Modified Thu, 12 Nov 2026 15:07:57 GMT  | https://countyofelkpa.gov/wp-content/uploads/2026M_Media.pdf  
+14:48:14 | D67 PA Elk stored PA_Elk_summary.pdf 41200 bytes | sha256 779bcf5bb168a1d35c45830788d87148e93761fc931d8c1859157b94db5ffe2e 
+14:48:15 | D68 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.co.forest.pa.us/robots.txt -> https://cms6.revize.com/revize/forestcounty/robots.txt | another host: guarded before it is asked 
+14:48:15 | D68 PA terms: robots.txt | OK | status 200 | bytes 312 | type text/plain | server cloudflare | Last-Modified Thu, 19 Jan 2023 18:48:48 GMT  | https://cms6.revize.com/robots.txt  
+14:48:15 | D68 PA TERMS cms6.revize.com | robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+14:48:15 | D68 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | https://cms6.revize.com/revize/forestcounty/robots.txt 
+14:48:15 | D68 PA TERMS www.co.forest.pa.us | robots.txt not requested: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | STOP 
+14:48:15 | D68 PA Forest County results file (the county page's own link: 2026 November Summary report) | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | https://www.co.forest.pa.us/departments/docs/NEW%20DOS%20SUMMARY.pdf?t=202611061233410 
+14:48:16 | D69 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lawrencecountypa.gov/robots.txt  
+14:48:16 | D69 PA TERMS lawrencecountypa.gov | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:48:16 | D69 PA Lawrence County results file (the county page's own link: 2026 General Election Unofficial Results) | OK | status 200 | bytes 43235 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 19:07:23 GMT  | https://lawrencecountypa.gov/getmedia/4e14f6c4-9bae-435d-af0b-a7fb38adec3c/2026-General-Election-Unofficial-First-Drop.pdf  
+14:48:16 | D69 PA Lawrence stored PA_Lawrence_summary.pdf 43235 bytes | sha256 a3f020452fb6c219238827fc5e9b3695b52af03362259224d0e392b530cbcd8b 
+14:48:17 | D70 PA terms: robots.txt | OK | status 200 | bytes 52 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lebanoncountypa.gov/robots.txt  
+14:48:17 | D70 PA TERMS lebanoncountypa.gov | robots.txt read (52 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:48:18 | D70 PA Lebanon County results file (the county page's own link: General County Summary Results Report) | OK | status 200 | bytes 24110 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 05 Nov 2026 16:51:26 GMT  | https://lebanoncountypa.gov/getmedia/5b982a5b-faae-4cf5-bb06-d39f5aef102c/SUMMARY-WITH-WRITE-INS.pdf  
+14:48:18 | D70 PA Lebanon stored PA_Lebanon_summary.pdf 24110 bytes | sha256 90805818f97075c2771786fbe291a9c5fe52fbad1ee1c6ffeec1ecf7698c5e41 
+14:48:18 | D71 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.mercercountypa.gov/robots.txt  
+14:48:18 | D71 PA TERMS www.mercercountypa.gov | no robots.txt (HTTP 404) | proceed 
+14:48:19 | D71 PA Mercer County results file (the county page's own link: here) | OK | status 200 | bytes 23659 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 19:38:14 GMT  | https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/SUMMARY.pdf  
+14:48:19 | D71 PA Mercer stored PA_Mercer_summary.pdf 23659 bytes | sha256 ac84d5b68244ece7dd766f8e4fd5d59b33c520e1115e9d81a4795d1e5ed27e0f 
+14:48:19 | D72 PA terms: robots.txt | OK | status 200 | bytes 54 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.montourcounty.gov/robots.txt  
+14:48:19 | D72 PA TERMS www.montourcounty.gov | robots.txt read (54 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:48:20 | D72 PA Montour County results file (the county page's own link: Unofficial Election Summary (opens in a new window)) | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.montourcounty.gov/getmedia/8fab59c7-7dc9-4879-8e3c-adb2c26d07dd/Unofficial-Election-Summary.pdf  
+14:48:20 | D73 PA terms: robots.txt | FAILED | status 404 | bytes 41827 | type text/html; charset=UTF-8 | server NA  |  &quot;404. The requested page/URL wasn't found on this site.&quot; var defaultCalendarColor = "#3788d8"; var ImportCals = []; var calendarProps = {'1' : { 'col | https://pottercountypa.gov/robots.txt  
+14:48:20 | D73 PA TERMS pottercountypa.gov | no robots.txt (HTTP 404) | proceed 
+14:48:21 | D73 PA Potter County results file (the county page's own link: CLICK HERE TO ACCESS) | FAILED | status 404 | bytes 42247 | type text/html; charset=UTF-8 | server NA  |  &quot;404. The requested page/URL wasn't found on this site.&quot; var defaultCalendarColor = "#3788d8"; var ImportCals = []; var calendarProps = {'1' : { 'col | https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Summary_Results7_11032026.pdf?t=202611061424330  
+14:48:22 | D74 PA terms: robots.txt | OK | status 200 | bytes 244 | type text/plain | server nginx/1.29.8 | Last-Modified Thu, 21 Jan 2021 23:15:05 GMT  | https://www.snydercounty.org/robots.txt  
+14:48:22 | D74 PA TERMS www.snydercounty.org | robots.txt read (244 bytes, 1 groups): for every client Disallow /wp-content/plugins/ , /wp-admin/ , /readme.html , /refer/; Allow /wp-content/uploads/ | proceed 
+14:48:22 | D74 PA Snyder County results file (the county page's own link: Unofficial Elections Summary) | OK | status 200 | bytes 20876 | type application/pdf | server Apache | Last-Modified Mon, 16 Nov 2026 13:59:15 GMT  | https://www.snydercounty.org/wp-content/uploads/Elections/Election-Summary.pdf  
+14:48:22 | D74 PA Snyder stored PA_Snyder_summary.pdf 20876 bytes | sha256 fd57312042c06b747b90c2292492f28afc808a0db0cdad006bc1ea387b5dce77 
+14:48:23 | D75 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.tiogacountypa.us/robots.txt  
+14:48:23 | D75 PA TERMS www.tiogacountypa.us | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+14:48:24 | D75 PA Tioga County results file (the county page's own link: Unofficial General Nov 3 2026 (opens in a new window)) | OK | status 200 | bytes 397327 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Tue, 10 Nov 2026 16:46:41 GMT  | https://www.tiogacountypa.us/getmedia/89deb223-31ad-4a42-a464-e27b6b77eef0/Unofficial-General-Nov-3-2026.pdf  
+14:48:24 | D75 PA Tioga stored PA_Tioga_summary.pdf 397327 bytes | sha256 cfa97d773ec83490932d2694c314df39eeb4c0147e9f18a72bf651721fda608f 
+14:48:24 | D76 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://warrencountypa.gov/robots.txt  
+14:48:24 | D76 PA TERMS warrencountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:48:34 | D76 PA Warren County results file (the county page's own link: UNOFFICIAL RESULTS 2026 GENERAL ELECTION Post Adjudication) | OK | status 200 | bytes 193227 | type application/pdf | server NA   | https://warrencountypa.gov/DocumentCenter/View/4040/UNOFFICIAL-RESULTS-2026-GENERAL-ELECTION-Post-Adjudication  
+14:48:34 | D76 PA Warren stored PA_Warren_summary.pdf 193227 bytes | sha256 426beb543ebf3682c9e3cb292c3e1956d26f46817249531f974f68e95d29e162 
+14:48:36 | D77 PA terms: robots.txt | OK | status 200 | bytes 333 | type text/plain; charset=utf-8 | server Apache   | https://wyomingcountypa.gov/robots.txt  
+14:48:36 | D77 PA TERMS wyomingcountypa.gov | robots.txt read (333 bytes, 2 groups): for every client Disallow /wp-content/uploads/wpforms/ | proceed 
+14:48:37 | D77 PA Wyoming County results file (the county page's own link: Wyoming-County-PA-Unofficial-General-Election-Results Novemb) | OK | status 200 | bytes 257897 | type application/pdf | server Apache | Last-Modified Fri, 06 Nov 2026 17:24:39 GMT  | https://wyomingcountypa.gov/wp-content/uploads/Wyoming-County-PA-Unofficial-General-Election-Results-November-3-2026.pdf  
+14:48:37 | D77 PA Wyoming stored PA_Wyoming_summary.pdf 257897 bytes | sha256 37a98318288b3f264c3354cff9798cb7baf3dc3e897a86d0d4f6968cb0721c1c 
+14:48:38 | D80 WI terms: robots.txt | REDIRECT: HTTP 301 | https://www.co.ozaukee.wi.us/robots.txt -> http://www.ozaukeecounty.gov/robots.txt | another host: guarded before it is asked 
+14:48:38 | D80 WI terms: robots.txt | REDIRECT: HTTP 302 | http://www.ozaukeecounty.gov/robots.txt -> https://www.ozaukeecounty.gov/robots.txt  
+14:48:39 | D80 WI terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server NA   | https://www.ozaukeecounty.gov/robots.txt | asked as http://www.ozaukeecounty.gov/robots.txt 
+14:48:39 | D80 WI TERMS www.ozaukeecounty.gov | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:48:39 | D80 WI terms: robots.txt | the robots.txt request was redirected to http://www.ozaukeecounty.gov/robots.txt : that host's own reading is used | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) 
+14:48:39 | D80 WI TERMS www.co.ozaukee.wi.us | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:48:47 | D80 WI Ozaukee County results file (the county page's own link: November 3, 2026 - Summary) | REDIRECT: HTTP 301 | https://www.co.ozaukee.wi.us/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary -> http://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary | another host: guarded before it is asked 
+14:48:49 | D80 WI Ozaukee County results file (the county page's own link: November 3, 2026 - Summary) | REDIRECT: HTTP 302 | http://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary -> https://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary  
+14:48:59 | D80 WI Ozaukee County results file (the county page's own link: November 3, 2026 - Summary) | REDIRECT: HTTP 301 | https://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary -> https://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary?bidId=  
+14:49:09 | D80 WI Ozaukee County results file (the county page's own link: November 3, 2026 - Summary) | OK | status 200 | bytes 196425 | type application/pdf | server NA   | https://www.ozaukeecounty.gov/DocumentCenter/View/27768/November-3-2026---Summary?bidId= | asked as https://www.co.ozaukee.wi.us/DocumentCenter/View/27768/November-3-2026---Summary-11-2026---Summary 
+14:49:09 | D80 WI Ozaukee stored WI_Ozaukee_summary.pdf 196425 bytes | sha256 bfc5021b2c2e826a2774b7756802b732fecd559b007d8bd1934871738d0c5182 
+14:49:10 | D81 WI terms: robots.txt | REDIRECT: HTTP 301 | https://www.washcowisco.gov/robots.txt -> http://www.washcowisco.gov/robots.txt/  
+14:49:10 | D81 WI terms: robots.txt | REDIRECT: HTTP 301 | http://www.washcowisco.gov/robots.txt/ -> https://www.washcowisco.gov/robots.txt/  
+14:49:11 | D81 WI terms: robots.txt | REDIRECT: HTTP 301 | https://www.washcowisco.gov/robots.txt/ -> https://www.washcowisco.gov/robots.txt/Default.aspx  
+14:49:12 | D81 WI terms: robots.txt | OK | status 200 | bytes 339 | type text/plain; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/robots.txt/Default.aspx | asked as https://www.washcowisco.gov/robots.txt 
+14:49:12 | D81 WI TERMS www.washcowisco.gov | robots.txt read (339 bytes, 1 groups): for every client Disallow /Search/ , /WebApi/ , /WebServices/ , /portal/svc/ , /Common/controls/StaffDirectory/ws/StaffDirectoryWS.asmx/ , /Common/controls/WorkspaceCalendar/ws/WorkspaceCalendarWS.asmx/ , /common/controls/General/CalendarPicker/CalendarPickerWS.asmx/ | proceed 
+14:49:13 | D81 WI Washington County results file (the county page's own link: November 3, 2026 (Summary)) | REDIRECT: HTTP 301 | https://www.washcowisco.gov/UserFiles/Servers/Server_16227954/File/7-11326ElectionSummaryReportRPT.pdf -> https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16227954/File/7-11326ElectionSummaryReportRPT.pdf | another host: guarded before it is asked 
+14:49:14 | D81 WI terms: robots.txt | REDIRECT: HTTP 301 | https://cdnsm5-hosted.civiclive.com/robots.txt -> http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt/ | another host: guarded before it is asked 
+14:49:14 | D81 WI terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to app-smpresence-Hosted-A-cace.azurewebsites.net in this run) | status 403 | bytes 1892 | type text/html | server NA  |  Web App - Unavailable html { height: 100%; width: 100%; } #feature { width: 960px; margin: 95px auto 0 auto; overflow: auto; } #content { font-family: "Segoe U | http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt  
+14:49:14 | D81 WI TERMS app-smpresence-Hosted-A-cace.azurewebsites.net | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+14:49:14 | D81 WI terms: robots.txt | NOT REQUESTED: the address asked redirects to http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt/, which is not requested: the host refused or challenged an earlier request of this run | http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt/ 
+14:49:14 | D81 WI TERMS cdnsm5-hosted.civiclive.com | robots.txt not requested: the address asked redirects to http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt/, which is not requested: the host refused or challenged an earlier request of this run | STOP 
+14:49:14 | D81 WI Washington County results file (the county page's own link: November 3, 2026 (Summary)) | NOT REQUESTED: the address asked redirects to https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16227954/File/7-11326ElectionSummaryReportRPT.pdf, which is not requested: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to http://app-smpresence-Hosted-A-cace.azurewebsites.net/robots.txt/, which is not requested: the host refused or challenged an earlier request of this run | https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_16227954/File/7-11326ElectionSummaryReportRPT.pdf 
+14:49:15 | D78 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://electionresults.lancastercountypa.gov/robots.txt  
+14:49:15 | D78 PA TERMS electionresults.lancastercountypa.gov | no robots.txt (HTTP 404) | proceed 
+14:49:15 | D78 PA Lancaster County results application page (read for a terms or policy link) | REDIRECT: HTTP 302 | https://electionresults.lancastercountypa.gov/ -> https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection  
+14:49:16 | D78 PA Lancaster County results application page (read for a terms or policy link) | OK | status 200 | bytes 9684 | type text/html | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/lancaster-county-pa/elections/2026GeneralElection | asked as https://electionresults.lancastercountypa.gov/ 
+14:49:16 | D78 PA Lancaster application page: 9684 bytes | terms or policy links: 0  | passages on automated access in the page text: 0 
+14:49:18 | D78 PA Lancaster County jurisdiction feed (election list) | OK | status 200 | bytes 20366 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/jurisdictions/lancaster-county-pa  
+14:49:18 | D78 PA Lancaster election of 2026-11-03 in the jurisdiction feed: 2026GeneralElection 
+14:49:18 | D78 PA Lancaster County election feed (status) | OK | status 200 | bytes 4679 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/elections/lancaster-county-pa/2026GeneralElection  
+14:49:19 | D78 PA Lancaster County data feed (ballot items with summary results) | OK | status 200 | bytes 159012 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/elections/lancaster-county-pa/2026GeneralElection/data  
+14:49:19 | D78 PA Lancaster stored PA_Lancaster_summary.json 159012 bytes | 14 ballot items | lastUpdated 2026-11-10T21:13:35.0905395Z; isOfficialResults FALSE 
+14:49:20 | D79 MI Washtenaw the 2026 tab of https://www.washtenaw.org/election-results names one content item ( pdf ): fdc949df-cbad-43a6-82ef-4bf4564c44a9 | asset address as the page's own asset links are built: https://mi-washtenawcounty2.civicplus.pro/asset/fdc949df-cbad-43a6-82ef-4bf4564c44a9 
+14:49:20 | D79 MI terms: robots.txt | OK | status 200 | bytes 85 | type text/plain; charset=utf-8 | server evolve   | https://mi-washtenawcounty2.civicplus.pro/robots.txt  
+14:49:21 | D79 MI TERMS mi-washtenawcounty2.civicplus.pro | robots.txt read (85 bytes, 1 groups): for every client Disallow / | EVERY path is disallowed for every client: the site is skipped | STOP 
+14:49:21 | D79 MI Washtenaw County: the document of the 2026 tab of the county's Election Results page | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt read (85 bytes, 1 groups): for every client Disallow / | EVERY path is disallowed for every client: the site is skipped | https://mi-washtenawcounty2.civicplus.pro/asset/fdc949df-cbad-43a6-82ef-4bf4564c44a9 
+14:49:21 | ROUND6 requests of this run: 135 | made 125 | refused 1 | withheld 10 | hosts stopped: app-smpresence-Hosted-A-cace.azurewebsites.net 
+14:49:21 | R15 NJ: the county exports by code (the eleven Clarity sites share one host: one request per second across them) 
+14:49:21 | D41 NJ Atlantic current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Thu, 12 Nov 2026 21:16:46 GMT  | https://results.enr.clarityelections.com/NJ/Atlantic/127487/current_ver.txt  
+14:49:22 | D41 NJ Atlantic Summary CSV export reports/summary.zip (election 127487, version 386802) | OK | status 200 | bytes 4422 | type application/zip | server CloudFront | Last-Modified Thu, 12 Nov 2026 21:16:06 GMT  | https://results.enr.clarityelections.com/NJ/Atlantic/127487/386802/reports/summary.zip  
+14:49:22 | D41 NJ Atlantic stored NJ_Atlantic_summary.zip 4422 bytes | version 386802 | sha256 aa635fdcd4fa0800f7ea978edd63cfc5e2b23588841001063c6d3642c1abdc01 
+14:49:22 | D42 NJ Burlington not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:23 | D43 NJ Cape_May current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Wed, 04 Nov 2026 03:47:56 GMT  | https://results.enr.clarityelections.com/NJ/Cape_May/127585/current_ver.txt  
+14:49:24 | D43 NJ Cape_May Summary CSV export reports/summary.zip (election 127585, version 384905) | OK | status 200 | bytes 3315 | type application/zip | server CloudFront | Last-Modified Wed, 04 Nov 2026 03:46:55 GMT  | https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/reports/summary.zip  
+14:49:24 | D43 NJ Cape_May stored NJ_Cape_May_summary.zip 3315 bytes | version 384905 | sha256 bb6f00df93a89f9bbb4d0adad90c71cad6c7f127998079ae9f3b5ea7ae449fb4 
+14:49:25 | D44 NJ Cumberland current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 06 Nov 2026 16:06:03 GMT  | https://results.enr.clarityelections.com/NJ/Cumberland/127562/current_ver.txt  
+14:49:26 | D44 NJ Cumberland Summary CSV export reports/summary.zip (election 127562, version 385873) | OK | status 200 | bytes 11201 | type application/zip | server CloudFront | Last-Modified Fri, 06 Nov 2026 15:54:41 GMT  | https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/reports/summary.zip  
+14:49:26 | D44 NJ Cumberland stored NJ_Cumberland_summary.zip 11201 bytes | version 385873 | sha256 9f0c79620e59ceb32f644dc0c7ee84444c348f7743fc599047219845b245558b 
+14:49:26 | D45 NJ Gloucester not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:26 | D47 NJ Mercer not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:26 | D48 NJ Monmouth not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:26 | D49 NJ Morris not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:27 | D50 NJ Ocean current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Mon, 16 Nov 2026 14:35:43 GMT  | https://results.enr.clarityelections.com/NJ/Ocean/127556/current_ver.txt  
+14:49:28 | D50 NJ Ocean Summary CSV export reports/summary.zip (election 127556, version 387073) | OK | status 200 | bytes 7227 | type application/zip | server CloudFront | Last-Modified Mon, 16 Nov 2026 14:34:39 GMT  | https://results.enr.clarityelections.com/NJ/Ocean/127556/387073/reports/summary.zip  
+14:49:28 | D50 NJ Ocean stored NJ_Ocean_summary.zip 7227 bytes | version 387073 | sha256 ac710d48196ad41f7a13be4c85c6017f6b6270c529599f45d22775a6c522e896 
+14:49:28 | D52 NJ Somerset not requested (D10, W47): the County Clerk's site refused or challenged the script, or its terms forbid automated access; the operator's file is read 
+14:49:29 | D54 NJ Union current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Sat, 14 Nov 2026 19:02:51 GMT  | https://results.enr.clarityelections.com/NJ/Union/127567/current_ver.txt  
+14:49:30 | D54 NJ Union Summary CSV export reports/summary.zip (election 127567, version 387064) | OK | status 200 | bytes 6542 | type application/zip | server CloudFront | Last-Modified Sat, 14 Nov 2026 19:02:11 GMT  | https://results.enr.clarityelections.com/NJ/Union/127567/387064/reports/summary.zip  
+14:49:30 | D54 NJ Union stored NJ_Union_summary.zip 6542 bytes | version 387064 | sha256 ba05dd15261d53c629f299f8e8f1cea5710735d686cff74d54bf1baee3aa6922 
+14:49:30 | D51 NJ Salem results page (read for its file link) | OK | status 200 | bytes 12694671 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 20:36:47 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html  
+14:49:31 | D51 NJ Salem page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261112153538  
+14:49:31 | D51 NJ Salem DownloadReport as the page's script defines it: function DownloadReport(report, format) { if (typeof format === 'undefined') { format = 'csv'; } var iframe = $('#ifrmDownloadReport'); var electionID = $('#electid').val(); var url = ''; switch (report) { case 'contest': url = '../contests_' + electionID + '.' + format; break; case 'precinct': url = '../' + pluralPrecinctLabel +'_' + electionID + '.' + format; break; case 'contestbydistrict': url = '../contestbydistrict_' + electionID + '.' + format; break; case 'contestbyprecinct': url = '../contestby' + precinctLabel + '_' + electionID + '.' + format; break; case 'precinct_detail': url = '../' + precinctLabel + '_detail_' + electionID + '.' + format; break; case 'contestant':  
+14:49:31 | D51 NJ Salem file link chosen: https://www.livevoterturnout.com/ENR/salemnjenr/13/summary_13.csv | link text: Download summary CSV (button; DownloadReport('summary', 'csv')) | rule: the address the page's own DownloadReport function builds for the summary CSV 
+14:49:32 | D51 NJ Salem LiveVoterTurnout summary CSV (the page's file link) | OK | status 200 | bytes 201991 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 20:36:48 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/summary_13.csv  
+14:49:32 | D51 NJ Salem stored NJ_Salem_summary.csv 201991 bytes | sha256 2c8635c7e003877bff9e8b00f49b2acc705cc02f5ef2dc7002172128c5a2aa71 
+14:49:33 | D46 NJ terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/robots.txt  
+14:49:33 | D46 NJ TERMS www.co.hunterdon.nj.us | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:49:43 | D46 NJ Hunterdon results page (read for its file link) | OK | status 200 | bytes 167527 | type text/html; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/236/County-Clerk  
+14:49:43 | R15 NJ Hunterdon page anchors: 94 | candidates naming 2026, general, result or summary: 11 
+                                                                             text
+ 1: HUNTERDON COUNTY SURROGATE<U+2019>S OFFICE WILL BE CLOSED MONDAY, NOVEMBER 23
+ 2:                                                                              
+ 3:                                                2026 General Ballot Candidates
+ 4:                                                        2026 Voter Information
+ 5:                                                        2026 VOTER INFORMATION
+ 6:                                 2026 UNOFFICAL GENERAL ELECTION RESULTS (PDF)
+ 7:                 2026 UNOFFICAL GENERAL ELECTION RESULTS BY MUNICIPALITY (PDF)
+ 8:                                         2026 GENERAL ELECTION PERIODIC REPORT
+ 9:                    2026 LOCAL &amp; VOCAL- School Board Candidate Information
+10:                         <U+200B>4th Quarter 2026 Passport Hours (PDF)<U+200B>
+11:                                            Voter History 2000 through Present
+                                                                                               href
+ 1: https://www.co.hunterdon.nj.us/AlertCenter.aspx?AID=HUNTERDON-COUNTY-SURROGATES-OFFICE-WILL--84
+ 2:                                                   https://www.co.hunterdon.nj.us/Search/Results
+ 3:                              https://www.co.hunterdon.nj.us/2949/2026-General-Ballot-Candidates
+ 4:                                   https://www.co.hunterdon.nj.us/970/Election-Voter-Information
+ 5:                                      https://www.co.hunterdon.nj.us/1409/2025-Voter-Information
+ 6:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21158
+ 7:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21159
+ 8:                                        https://www.co.hunterdon.nj.us/DocumentCenter/Index/1339
+ 9:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20837
+10:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20659
+11:                                     https://www.co.hunterdon.nj.us/994/Election-History-Results
+14:49:43 | D46 NJ Hunterdon file link chosen: https://www.co.hunterdon.nj.us/DocumentCenter/View/21158 | link text: 2026 UNOFFICAL GENERAL ELECTION RESULTS (PDF) | rule: link text '2026 ... GENERAL ELECTION RESULTS' that is not the by-municipality report; the official one when both are listed, else the highest document number 
+14:49:53 | D46 NJ Hunterdon county PDF (the page's file link) | REDIRECT: HTTP 301 | https://www.co.hunterdon.nj.us/DocumentCenter/View/21158 -> https://www.co.hunterdon.nj.us/DocumentCenter/View/21158/G26-UNOFFICIAL-SOV?bidId=  
+14:50:03 | D46 NJ Hunterdon county PDF (the page's file link) | OK | status 200 | bytes 80303 | type application/pdf | server NA   | https://www.co.hunterdon.nj.us/DocumentCenter/View/21158/G26-UNOFFICIAL-SOV?bidId= | asked as https://www.co.hunterdon.nj.us/DocumentCenter/View/21158 
+14:50:03 | D46 NJ Hunterdon stored NJ_Hunterdon_unofficial_results.pdf 80303 bytes | sha256 67ec1190bb882d905e083ce6f29e058272141167f78f8afb366760e0e741940f 
+14:50:03 | D53 NJ terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Mon, 16 Nov 2026 14:50:03 GMT  | https://www.sussexcountyclerk.org/robots.txt  
+14:50:03 | D53 NJ TERMS www.sussexcountyclerk.org | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+14:50:14 | D53 NJ Sussex results page (read for its file link) | OK | status 200 | bytes 84846 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Mon, 16 Nov 2026 14:50:14 GMT  | https://www.sussexcountyclerk.org/939/General-Election  
+14:50:14 | R15 NJ Sussex page anchors: 56 | candidates naming 2026, general, result or summary: 15 
+                                       text
+ 1:                                        
+ 2:                        General Election
+ 3:                        Election Results
+ 4:                   2026 Election Results
+ 5:         Periodic Report for November 13
+ 6:                      UNOFFICIAL Results
+ 7:    UNOFFICIAL Results - District Report
+ 8: View UNOFFICIAL Write-In Results Report
+ 9:          Periodic Report for November 4
+10:          Periodic Report for November 5
+11:          Periodic Report for November 6
+12:         Periodic Report for November 10
+13:         Periodic Report for November 12
+14:                                        
+15:            EARLY VOTING TURNOUT SUMMARY
+                                                                                                    href
+ 1:                                                     https://www.sussexcountyclerk.org/Search/Results
+ 2:                                               https://www.sussexcountyclerk.org/939/General-Election
+ 3:                                               https://www.sussexcountyclerk.org/222/Election-Results
+ 4:                                          https://www.sussexcountyclerk.org/930/2026-Election-Results
+ 5:         https://www.sussexcountyclerk.org/DocumentCenter/View/4850/Sussex-Periodic-Report-11-13-2026
+ 6:          https://www.sussexcountyclerk.org/DocumentCenter/View/4834/Gen-26-Unofficial-Summary-111026
+ 7:         https://www.sussexcountyclerk.org/DocumentCenter/View/4835/Gen-26-Unofficial-District-111026
+ 8: https://www.sussexcountyclerk.org/DocumentCenter/View/4840/11-03-2026-GE-Write-In-Names-Rpt-11-10-26
+ 9:          https://www.sussexcountyclerk.org/DocumentCenter/View/4815/Periodice-Report-November-4-2026
+10:       https://www.sussexcountyclerk.org/DocumentCenter/View/4820/Sussex---Periodic-Report-11-05-2026
+11:       https://www.sussexcountyclerk.org/DocumentCenter/View/4826/Sussex---Periodic-Report-11-06-2026
+12:       https://www.sussexcountyclerk.org/DocumentCenter/View/4839/Sussex-Periodic-Report---11-10-2026
+13:          https://www.sussexcountyclerk.org/DocumentCenter/View/4846/Sussex-Periodic-Rpt---11-12-2026
+14:         https://www.sussexcountyclerk.org/DocumentCenter/View/4850/Sussex-Periodic-Report-11-13-2026
+15:        https://www.sussexcountyclerk.org/DocumentCenter/View/4801/EV-history-summary-GE-2026---FINAL
+14:50:14 | D53 NJ Sussex file link chosen: https://www.sussexcountyclerk.org/DocumentCenter/View/4834/Gen-26-Unofficial-Summary-111026 | link text: UNOFFICIAL Results | rule: link text 'UNOFFICIAL Results' or 'OFFICIAL Results' (the countywide summary report, not the district, write-in or periodic reports); the official one when both are listed, else the highest document number 
+14:50:23 | D53 NJ Sussex county PDF (the page's file link) | OK | status 200 | bytes 37627 | type application/pdf | server cloudflare | Last-Modified Mon, 16 Nov 2026 14:50:23 GMT  | https://www.sussexcountyclerk.org/DocumentCenter/View/4834/Gen-26-Unofficial-Summary-111026  
+14:50:23 | D53 NJ Sussex stored NJ_Sussex_countywide_summary.pdf 37627 bytes | sha256 c8ca78511a19809777ac5a7f9f18263fa060b2f22225512fbd5397b948ac8857 
+14:50:23 | D55 NJ terms: robots.txt | NOT REQUESTED: the host's last answer (2026-11-10 13:13:26 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://www.warrencountyvotes.com/robots.txt 
+14:50:23 | D55 NJ TERMS www.warrencountyvotes.com | robots.txt not requested: the host's last answer (2026-11-10 13:13:26 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | STOP 
+14:50:23 | R15 NJ code fetches on disk: 14 of 15 counties 
+        county  id                                  version
+ 1:   Atlantic D41                                   386802
+ 2: Burlington D42                                   386302
+ 3:   Cape May D43                                   384905
+ 4: Cumberland D44                                   385873
+ 5: Gloucester D45                                   385861
+ 6:  Hunterdon D46 2026 UNOFFICAL GENERAL ELECTION RESULTS 
+ 7:     Mercer D47                                   386470
+ 8:   Monmouth D48                                   386411
+ 9:     Morris D49                                   385735
+10:      Ocean D50                                   387073
+11:      Salem D51 Download summary CSV (button; DownloadRe
+12:   Somerset D52                                   386046
+13:     Sussex D53                       UNOFFICIAL Results
+14:      Union D54                                   387064
+                fetched_utc                 last_modified  bytes
+ 1: 2026-11-16 14:49:22 UTC Thu, 12 Nov 2026 21:16:06 GMT   4422
+ 2: 2026-11-10 13:35:55 UTC Mon, 09 Nov 2026 21:17:01 GMT  79721
+ 3: 2026-11-16 14:49:24 UTC Wed, 04 Nov 2026 03:46:55 GMT   3315
+ 4: 2026-11-16 14:49:26 UTC Fri, 06 Nov 2026 15:54:41 GMT  11201
+ 5: 2026-11-10 13:36:01 UTC Fri, 06 Nov 2026 15:22:10 GMT   6536
+ 6: 2026-11-16 14:50:03 UTC                                80303
+ 7: 2026-11-10 13:36:03 UTC Tue, 10 Nov 2026 01:50:49 GMT   4326
+ 8: 2026-11-10 13:36:05 UTC Mon, 09 Nov 2026 22:38:58 GMT  11987
+ 9: 2026-11-10 13:36:07 UTC Thu, 05 Nov 2026 17:21:48 GMT   8921
+10: 2026-11-16 14:49:28 UTC Mon, 16 Nov 2026 14:34:39 GMT   7227
+11: 2026-11-16 14:49:32 UTC Thu, 12 Nov 2026 20:36:48 GMT 201991
+12: 2026-11-10 13:36:11 UTC Sat, 07 Nov 2026 15:08:57 GMT   5721
+13: 2026-11-16 14:50:23 UTC Mon, 16 Nov 2026 14:50:23 GMT  37627
+14: 2026-11-16 14:49:30 UTC Sat, 14 Nov 2026 19:02:11 GMT   6542
+14:50:23 | ROUND5 requests of this run: 156 | made 145 | refused 1 | withheld 11 | hosts stopped: app-smpresence-Hosted-A-cace.azurewebsites.net 
+14:50:23 | D41-D55 NJ operator county files present in substack/data/uploads/N09/NJ ( 15 files: NJ_Atlantic_summary.zip, NJ_Burlington_summary.zip, NJ_Cape_May_summary.zip, NJ_Cumberland_summary.zip, NJ_Gloucester_summary.zip, NJ_Hunterdon_unofficial_results.pdf, NJ_Mercer_summary.zip, NJ_Monmouth_summary.zip, NJ_Morris_summary.zip, NJ_Ocean_summary.zip, NJ_Salem_summary.csv, NJ_Somerset_summary.zip, NJ_Sussex_countywide_summary.pdf, NJ_Union_summary.zip, NJ_Warren_unofficial_summary.pdf ); read by analysis.R as the fallback for a county whose code fetch of round 5 is absent or unreadable 
+14:50:23 | N06 OH round 2 re-download (operator_drop/OH2_all_results.xlsx, 2026-11-06 20:13:02 UTC) against uploads/N06/OH_all_results.xlsx (2026-11-04 22:26:06 UTC): SHA-256 IDENTICAL 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 | the download URL itself still answers the Cloudflare maintenance page (TEST2026 row) 
+14:50:23 | FEEDS request log written to substack/analysis/output/feeds_2026_log.csv | 122 requests, 101 ok 
+       id state status  bytes skipped             fetched_utc
+  1: HEAD          403    263   FALSE 2026-11-16 14:46:35 UTC
+  2: HEAD          404   1245   FALSE 2026-11-16 14:46:37 UTC
+  3:  D25    GA    200  88239    TRUE 2026-11-04 17:25:51 UTC
+  4:  D25          404      0   FALSE 2026-11-16 14:46:45 UTC
+  5:  D25    GA    200   3654   FALSE 2026-11-16 14:46:46 UTC
+ ---                                                         
+118:  D46    NJ    200 167527   FALSE 2026-11-16 14:49:42 UTC
+119:  D46    NJ    200  80303   FALSE 2026-11-16 14:50:02 UTC
+120:  D53    NJ    200   2901   FALSE 2026-11-16 14:50:03 UTC
+121:  D53    NJ    200  84846   FALSE 2026-11-16 14:50:13 UTC
+122:  D53    NJ    200  37627   FALSE 2026-11-16 14:50:23 UTC
+                     last_modified
+  1:                          <NA>
+  2:                          <NA>
+  3:                          <NA>
+  4:                          <NA>
+  5:                          <NA>
+ ---                              
+118:                          <NA>
+119:                          <NA>
+120: Mon, 16 Nov 2026 14:50:03 GMT
+121: Mon, 16 Nov 2026 14:50:14 GMT
+122: Mon, 16 Nov 2026 14:50:23 GMT
+14:50:23 | D23 SC 2024 Clarity fixture present; current_ver.txt not requested 
+14:50:23 | D13 PA 2024 present, skipped 42907408 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 42907408
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:50:23 | D13 PA 2022 present, skipped 21148147 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 21148147
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:50:24 | D13 PA 2018 present, skipped 18192888 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 18192888
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:50:24 | D15 package_show is not requested (D20: /api/ is disallowed for every client by the host's robots.txt); cached list: 178339 bytes, fetched 2026-11-02 
+14:50:24 | D15 Texas VTD per-office CSVs fetched: 204 of 204 
+14:50:24 | D16 counties present, skipped 83913260 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 83913260
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:50:24 | D16 CD119 TX present, skipped 4206499 bytes  
+14:50:24 | D16 SLDU TX present, skipped 4054985 bytes  
+14:50:24 | D16 SLDL TX present, skipped 6381619 bytes  
+14:50:24 | D16 CD119 GA present, skipped 1726911 bytes  
+14:50:24 | D16 SLDU GA present, skipped 3241250 bytes  
+14:50:24 | D16 SLDL GA present, skipped 5651555 bytes  
+14:50:25 | D16 CD119 AZ present, skipped 768937 bytes  
+14:50:25 | D16 SLDU AZ present, skipped 1410917 bytes  
+14:50:25 | D16 SLDL AZ present, skipped 1406767 bytes  
+14:50:25 | D16 CD119 OH present, skipped 851238 bytes  
+14:50:25 | D16 SLDU OH present, skipped 1202114 bytes  
+14:50:25 | D16 SLDL OH present, skipped 2034425 bytes  
+14:50:25 | D16 CD119 PA present, skipped 1222134 bytes  
+14:50:26 | D16 SLDU PA present, skipped 1852646 bytes  
+14:50:26 | D16 SLDL PA present, skipped 3867877 bytes  
+14:50:26 | D16 CD119 IN present, skipped 488813 bytes  
+14:50:26 | D16 SLDU IN present, skipped 1175643 bytes  
+14:50:26 | D16 SLDL IN present, skipped 1681173 bytes  
+14:50:26 | D16 CD119 WI present, skipped 570604 bytes  
+14:50:26 | D16 SLDU WI present, skipped 3065595 bytes  
+14:50:26 | D16 SLDL WI present, skipped 3611153 bytes  
+14:50:26 | D16 CD119 NC present, skipped 2182738 bytes  
+14:50:26 | D16 SLDU NC present, skipped 3713612 bytes  
+14:50:26 | D16 SLDL NC present, skipped 5120593 bytes  
+14:50:26 | D16 CD119 MI present, skipped 413902 bytes  
+14:50:26 | D16 SLDU MI present, skipped 657102 bytes  
+14:50:27 | D16 SLDL MI present, skipped 979246 bytes  
+14:50:27 | D16 CD119 NY present, skipped 785895 bytes  
+14:50:27 | D16 SLDU NY present, skipped 1097185 bytes  
+14:50:27 | D16 SLDL NY present, skipped 1805794 bytes  
+14:50:27 | D16 CD119 OK present, skipped 621936 bytes  
+14:50:27 | D16 SLDU OK present, skipped 1442798 bytes  
+14:50:27 | D16 SLDL OK present, skipped 1971596 bytes  
+14:50:27 | D16 CD119 IA present, skipped 458081 bytes  
+14:50:27 | D16 SLDU IA present, skipped 1209173 bytes  
+14:50:27 | D16 SLDL IA present, skipped 1586497 bytes  
+14:50:27 | D16 CD119 NM present, skipped 353500 bytes  
+14:50:27 | D16 SLDU NM present, skipped 2332538 bytes  
+14:50:27 | D16 SLDL NM present, skipped 2721645 bytes  
+14:50:27 | D16 CD119 TN present, skipped 1311975 bytes  
+14:50:27 | D16 SLDU TN present, skipped 2308814 bytes  
+14:50:27 | D16 SLDL TN present, skipped 4627679 bytes  
+14:50:28 | D16 CD119 MN present, skipped 857496 bytes  
+14:50:28 | D16 SLDU MN present, skipped 1823063 bytes  
+14:50:28 | D16 SLDL MN present, skipped 2271742 bytes  
+14:50:28 | D16 CD119 AL present, skipped 954686 bytes  
+14:50:28 | D16 SLDU AL present, skipped 1955086 bytes  
+14:50:28 | D16 SLDL AL present, skipped 3884641 bytes  
+14:50:28 | D16 CD119 SC present, skipped 1384256 bytes  
+14:50:28 | D16 SLDU SC present, skipped 2864543 bytes  
+14:50:28 | D16 SLDL SC present, skipped 3903872 bytes  
+14:50:29 | D16 CD119 VA present, skipped 1827712 bytes  
+14:50:29 | D16 SLDU VA present, skipped 3213723 bytes  
+14:50:29 | D16 SLDL VA present, skipped 5026397 bytes  
+14:50:29 | D16 CD119 NJ present, skipped 953990 bytes  
+14:50:29 | D16 SLDU NJ present, skipped 1797804 bytes  
+14:50:29 | D16 SLDL NJ present, skipped 1793748 bytes  
+14:50:29 | D16b SLDU 2022 TX present, skipped 4012629 bytes  
+14:50:29 | D16b SLDU 2022 OH present, skipped 1219099 bytes  
+14:50:30 | D16b SLDU 2022 PA present, skipped 1831355 bytes  
+14:50:30 | D16b SLDU 2022 IN present, skipped 1163444 bytes  
+14:50:30 | D16b SLDU 2022 WI present, skipped 3497362 bytes  
+14:50:30 | D16b SLDU 2022 MI present, skipped 649488 bytes  
+14:50:30 | D16b SLDU 2022 OK present, skipped 1436308 bytes  
+14:50:30 | D16b SLDU 2022 IA present, skipped 1211404 bytes  
+14:50:30 | D16b SLDU 2022 TN present, skipped 2262711 bytes  
+14:50:30 | D16b SLDU 2022 MN present, skipped 1796441 bytes  
+14:50:30 | D16b SLDU 2022 AL present, skipped 1938082 bytes  
+14:50:31 | D16a PLACE 48 present, skipped 9717329 bytes  
+14:50:31 | D16a PLACE 13 present, skipped 5123599 bytes  
+14:50:31 | D16a PLACE 04 present, skipped 2822728 bytes  
+14:50:31 | D16a PLACE 39 present, skipped 4034133 bytes  
+14:50:31 | D16a PLACE 42 present, skipped 4571180 bytes  
+14:50:31 | D16a PLACE 18 present, skipped 2401745 bytes  
+14:50:31 | D16a PLACE 55 present, skipped 3475028 bytes  
+14:50:31 | D16a PLACE 37 present, skipped 8364840 bytes  
+14:50:31 | D16a PLACE 26 present, skipped 1478504 bytes  
+14:50:31 | D16a PLACE 36 present, skipped 3379741 bytes  
+14:50:31 | D16a PLACE 40 present, skipped 2968758 bytes  
+14:50:31 | D16a PLACE 19 present, skipped 1891815 bytes  
+14:50:31 | D16a PLACE 35 present, skipped 2364662 bytes  
+14:50:32 | D16a PLACE 47 present, skipped 5036440 bytes  
+14:50:32 | D16a PLACE 27 present, skipped 2528666 bytes  
+14:50:32 | D16a PLACE 01 present, skipped 5216042 bytes  
+14:50:32 | D16a PLACE 45 present, skipped 5198656 bytes  
+14:50:32 | D16a PLACE 51 present, skipped 3823535 bytes  
+14:50:32 | D16a PLACE 34 present, skipped 2938553 bytes  
+14:50:32 | D16a PLACE 29 present, skipped 3051094 bytes  
+14:50:32 | D16a PLACE 56 present, skipped 907761 bytes  
+14:50:32 | D16a PLACE 49 present, skipped 1640516 bytes  
+14:50:32 | D16a PLACE 32 present, skipped 838199 bytes  
+14:50:32 | D16a PLACE 38 present, skipped 537113 bytes  
+14:50:32 | D16a PLACE 41 present, skipped 2356495 bytes  
+14:50:33 | D16a PLACE 31 present, skipped 821057 bytes  
+14:50:33 | D16a PLACE 28 present, skipped 1499601 bytes  
+14:50:33 | D16a PLACE 16 present, skipped 1050383 bytes  
+14:50:33 | D16a PLACE 22 present, skipped 1939033 bytes  
+14:50:33 | D17 MANUAL STEP: CENSUS_API_KEY is not set; ACS covariates not fetched. The matching uses the baseline contest's total votes (size) and votes per square km from TIGER land area (density) as proxies. 
+14:50:33 | D56 ACS 2020-2024 5-year table B15003 present, skipped 92292840 bytes  
+14:50:33 | D56 ACS 2020-2024 5-year table B19013 present, skipped 17917916 bytes  
+14:50:33 | D56 ACS 2020-2024 5-year table B03002 present, skipped 83256772 bytes  
+14:50:33 | D56 ACS 2020-2024 5-year table B01002 present, skipped 26666521 bytes  
+14:50:34 | D56 ACS 2020-2024 5-year table B23025 present, skipped 39968046 bytes  
+14:50:34 | D56 ACS 2020-2024 5-year table B01003 present, skipped 18313708 bytes  
+14:50:34 | D56 ACS 2020-2024 5-year geography file present, skipped 90707242 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 90707242
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+14:50:34 | D56 ACS 2020-2024 5-year table-based summary files on disk: 7 of 7; 369 MB in substack/data/cache/acs2024_5yr 
+14:50:34 | D18 Open States TX present, skipped 117106 bytes  
+14:50:34 | D18 Open States GA present, skipped 233160 bytes  
+14:50:34 | D18 Open States AZ present, skipped 86569 bytes  
+14:50:34 | D18 Open States OH present, skipped 86131 bytes  
+14:50:34 | D18 Open States PA present, skipped 265716 bytes  
+14:50:34 | D18 Open States IN present, skipped 177424 bytes  
+14:50:34 | D18 Open States WI present, skipped 147733 bytes  
+14:50:34 | D18 Open States NC present, skipped 102314 bytes  
+14:50:34 | D18 Open States MI present, skipped 98170 bytes  
+14:50:34 | D18 Open States NY present, skipped 153655 bytes  
+14:50:34 | D18 Open States OK present, skipped 79484 bytes  
+14:50:34 | D18 Open States IA present, skipped 124945 bytes  
+14:50:34 | D18 Open States NM present, skipped 63626 bytes  
+14:50:34 | D18 Open States TN present, skipped 113421 bytes  
+14:50:34 | D18 Open States MN present, skipped 116824 bytes  
+14:50:34 | D18 Open States AL present, skipped 133259 bytes  
+14:50:34 | D18 Open States SC present, skipped 116112 bytes  
+14:50:34 | D18 Open States VA present, skipped 128833 bytes  
+14:50:34 | D18 Open States NJ present, skipped 113924 bytes  
+14:50:34 | TEST2026 Plain download tests of the official 2026 general election results pages and files 
+14:50:34 | TEST2026 NC NCSBE 2026 precinct zip (D11) | OK | status 200 | bytes 2240941 | type application/x-zip-compressed | server AmazonS3 | Last-Modified Sat, 14 Nov 2026 00:05:43 GMT  | https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip  
+14:50:35 | TEST2026 MN SOS results site, media files page (election 201) | NOT REQUESTED: the host's last answer (2026-11-10 16:03:32 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201 
+14:50:47 | TEST2026 MN SOS media file stsenate.txt | REFUSED: no response (connection error) (no further request to electionresultsfiles.sos.mn.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://electionresultsfiles.sos.mn.gov/20261103/stsenate.txt  
+14:50:48 | TEST2026 TX SOS Election Night Returns portal | NOT REQUESTED: the host's last answer (2026-11-10 13:37:07 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://results.texas-election.com/ 
+14:50:49 | TEST2026 GA SOS results site (Enhanced Voting) | OK | status 200 | bytes 10798 | type text/html | server cloudflare   | https://results.sos.ga.gov/results/public/Georgia  
+14:50:50 | TEST2026 PA Election Returns Report Center | NOT REQUESTED: the host's last answer (2026-11-10 13:25:14 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://www.electionreturns.pa.gov/ReportCenter/Reports 
+14:50:52 | TEST2026 PA terms: robots.txt | OK | status 200 | bytes 1208 | type text/plain; charset=ISO-8859-1 | server NA | Last-Modified Fri, 02 Oct 2026 14:49:43 GMT  | https://www.pa.gov/robots.txt  
+14:50:52 | TEST2026 PA TERMS www.pa.gov | robots.txt read (1208 bytes, 1 groups): for every client Disallow /form/ksca-form/ksca.html , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/directives-and-guidance/archived/ , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/ | proceed 
+14:50:53 | TEST2026 PA DOS election data page (bulk files) | OK | status 200 | bytes 411742 | type text/html;charset=utf-8 | server NA | Last-Modified Mon, 16 Nov 2026 14:50:53 GMT  | https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/voting-and-election-statistics/election-data  
+14:50:53 | WATCH2026 PA DOS election data page (bulk files) | page status 200 | links matching electionreturns_2026_general|erstat_2026_g|/2026-general-election/ : 0  
+14:50:54 | TEST2026 WI WEC election results page | NOT REQUESTED: the host's last answer (2026-11-10 13:24:59 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://elections.wi.gov/elections/election-results 
+14:50:56 | TEST2026 IA SOS election night results (Clarity List Elections application) | REDIRECT: HTTP 301 | https://electionresults.iowa.gov/ -> https://electionresults.iowa.gov:443/IA/ | another host: guarded before it is asked 
+14:50:56 | TEST2026 IA terms: robots.txt | FAILED | status 404 | bytes 2616 | type text/html; charset=utf-8 | server CloudFront  |  Election Night Reporting #navTop { margin: 0; background:#FFFFFF; height:24px; text-align:right; color:#690949; } #navTop h1 { font-family: Arial, Helvetica, s | https://electionresults.iowa.gov:443/robots.txt  
+14:50:56 | TEST2026 IA TERMS electionresults.iowa.gov:443 | no robots.txt (HTTP 404) | proceed 
+14:50:57 | TEST2026 IA SOS election night results (Clarity List Elections application) | OK | status 200 | bytes 4440 | type text/html; charset=utf-8 | server CloudFront | Last-Modified Thu, 15 Oct 2026 14:51:31 GMT  | https://electionresults.iowa.gov:443/IA/ | asked as https://electionresults.iowa.gov/ 
+14:50:58 | TEST2026 IA SOS results page | NOT REQUESTED: the host's last answer (2026-11-10 13:37:21 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://sos.iowa.gov/elections/results/index.html 
+14:50:59 | TEST2026 IN Election Night Reporting (Angular application) | REDIRECT: HTTP 301 | https://enr.indianavoters.in.gov/ -> https://enr.indianavoters.in.gov/site/index.html  
+14:51:00 | TEST2026 IN Election Night Reporting (Angular application) | OK | status 200 | bytes 16509 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Wed, 21 Oct 2026 18:28:14 GMT  | https://enr.indianavoters.in.gov/site/index.html | asked as https://enr.indianavoters.in.gov/ 
+14:51:01 | TEST2026 AZ SOS results site | NOT REQUESTED: the host's last answer (2026-11-10 13:37:24 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://results.arizona.vote/ 
+14:51:02 | TEST2026 MI mielections.us 2026 general results page | NOT REQUESTED: the host's last answer (2026-11-10 13:24:30 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://mielections.us/election/results/2026GEN_CENR.html 
+14:51:03 | TEST2026 MI mielections.us 2026 general county data file | NOT REQUESTED: the host's last answer (2026-11-10 13:24:30 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://mielections.us/election/results/DATA/2026GEN_MI_CENR_BY_COUNTY.xls 
+14:51:05 | TEST2026 MI terms: robots.txt | OK | status 200 | bytes 6962 | type text/plain; charset=utf-8 | server NA   | https://www.michigan.gov/robots.txt  
+14:51:05 | TEST2026 MI TERMS www.michigan.gov | robots.txt read (6962 bytes, 12 groups): for every client Disallow /rss/ , /podcast/ , /emichigan/ , /minewswire/ | proceed 
+14:51:05 | TEST2026 MI michigan.gov SOS election results page | REDIRECT: HTTP 302 | https://www.michigan.gov/sos/elections/results -> https://www.michigan.gov/sos/404  
+14:51:07 | TEST2026 MI michigan.gov SOS election results page | FAILED | status 404 | bytes 355311 | type text/html; charset=utf-8 | server NA  |  Page not found (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createE | https://www.michigan.gov/sos/404 | asked as https://www.michigan.gov/sos/elections/results 
+14:51:08 | TEST2026 NM SOS results site, retired address | NOT REQUESTED: the host's last answer (2026-11-10 13:36:58 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://electionresults.sos.state.nm.us/ 
+14:51:10 | TEST2026 NM SOS results site, current address (W30) | OK | status 200 | bytes 55685 | type text/html; charset=utf-8 | server volt-adc   | https://electionresults.sos.nm.gov/  
+14:51:11 | TEST2026 NM SOS results site, Media/Results Exports page | OK | status 200 | bytes 44826 | type text/html; charset=utf-8 | server volt-adc   | https://electionresults.sos.nm.gov/ResultsMedia.aspx  
+14:51:12 | TEST2026 NY State BOE election night reporting | NOT REQUESTED: the host's last answer (2026-11-10 13:23:22 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://nyenr.elections.ny.gov/ 
+14:51:13 | TEST2026 NY State BOE 2026 election results page | NOT REQUESTED: the host's last answer (2026-11-10 13:37:33 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://elections.ny.gov/2026ElectionResults.html 
+14:51:14 | TEST2026 OK State Election Board results, .us host | NOT REQUESTED: the host's last answer (2026-11-10 13:23:42 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://results.okelections.us/OKER/?elec_dt=20261103 
+14:51:15 | TEST2026 OK State Election Board results, .gov host (W30) | NOT REQUESTED: the host's last answer (2026-11-10 13:23:11 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://results.okelections.gov/OKER/?elecDate=20261103 
+14:51:16 | TEST2026 OK terms: robots.txt | OK | status 200 | bytes 64 | type text/plain;charset=iso-8859-1 | server Apache | Last-Modified Mon, 30 Sep 2024 17:12:42 GMT  | https://oklahoma.gov/robots.txt  
+14:51:16 | TEST2026 OK TERMS oklahoma.gov | robots.txt read (64 bytes, 1 groups): for every client nothing is disallowed; Allow / | proceed 
+14:51:17 | TEST2026 OK oklahoma.gov elections results page | FAILED | status 404 | bytes 48357 | type text/html;charset=utf-8 | server Apache  |  404 var agencyTitle="Oklahoma State Election Board (0270)"; var title= document.title; var mode = true; var errorTitle=''; if(title =='404') { errorTitle='404' | https://oklahoma.gov/elections/results.html  
+14:51:18 | TEST2026 AL terms: robots.txt | OK | status 200 | bytes 2141 | type text/plain | server nginx | Last-Modified Thu, 12 Nov 2026 22:06:32 GMT  | https://www.sos.alabama.gov/robots.txt  
+14:51:18 | TEST2026 AL TERMS www.sos.alabama.gov | robots.txt read (2141 bytes, 1 groups): for every client Disallow /core/ , /profiles/ , /README.md , /composer/Metapackage/README.txt , /composer/Plugin/ProjectMessage/README.md , /composer/Plugin/Scaffold/README.md , /composer/Plugin/VendorHardening/README.txt , /composer/Template/README.txt , /modules/README.txt , /sites/README.txt , /themes/README.txt , /admin/ (and 23 more); Allow /core/*.css$ , /core/*.css? , /core/*.js$ , /core/*.js? , /core/*.avif , /core/*.gif | proceed 
+14:51:19 | TEST2026 AL SOS election data page | OK | status 200 | bytes 218552 | type text/html; charset=utf-8 | server nginx   | https://www.sos.alabama.gov/alabama-votes/voter/election-data  
+14:51:19 | WATCH2026 AL SOS election data page | page status 200 | links matching 2026[^/]*general[^/]*\.(zip|xlsx?|csv) : 1 | /sites/default/files/election-data/2026-11/2026-General%20Election%20Precinct%20Results.zip 
+14:51:21 | TEST2026 AL terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server cloudflare  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www2.alabamavotes.gov/robots.txt  
+14:51:21 | TEST2026 AL TERMS www2.alabamavotes.gov | no robots.txt (HTTP 404) | proceed 
+14:51:21 | TEST2026 AL Election night results by contest | OK | status 200 | bytes 42196 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Mon, 16 Nov 2026 14:51:21 GMT  | https://www2.alabamavotes.gov/electionnight/statewideresultsbycontest.aspx  
+14:51:22 | TEST2026 AL Election night results by contest, ecode 1001305 (the 2026 general) | OK | status 200 | bytes 112442 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Mon, 16 Nov 2026 14:51:03 GMT  | https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305  
+14:51:23 | TEST2026 OH SOS election results and data | NOT REQUESTED: the host's last answer (2026-11-10 13:37:07 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://www.ohiosos.gov/elections/election-results-and-data/ 
+14:51:24 | TEST2026 OH liveresults All Results download (the file the operator saved) | NOT REQUESTED: the host's last answer (2026-11-10 13:23:22 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://liveresults.ohiosos.gov/Api/v1/download?filename=GeneralElectionXlsFile 
+14:51:25 | TEST2026 WI WEC 2026 election results page | NOT REQUESTED: the host's last answer (2026-11-10 13:24:59 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://elections.wi.gov/elections/election-results/2026 
+14:51:27 | TEST2026 SC terms: robots.txt | OK | status 200 | bytes 392 | type text/plain | server nginx | Last-Modified Tue, 09 Jun 2026 18:01:57 GMT  | https://scvotes.gov/robots.txt  
+14:51:27 | TEST2026 SC TERMS scvotes.gov | robots.txt read (392 bytes, 6 groups): for every client Disallow /calendar/category/general/page/ , /calendar/list/page/ , /calendar/category/*/page/ , /*?tribe-bar-date= | proceed 
+14:51:28 | TEST2026 SC SCEC results page | OK | status 200 | bytes 91710 | type text/html; charset=UTF-8 | server nginx   | https://scvotes.gov/elections-statistics/election-results/  
+14:51:30 | TEST2026 SC SCEC 2026 general election results page | OK | status 200 | bytes 58928 | type text/html; charset=UTF-8 | server nginx   | https://scvotes.gov/2026-general-election-results/  
+14:51:31 | TEST2026 TN SOS election results | NOT REQUESTED: the host's last answer (2026-11-10 13:24:49 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://sos.tn.gov/elections/results 
+14:51:32 | TEST2026 TN Shelby County Election Commission results (Enhanced Voting) | OK | status 200 | bytes 9684 | type text/html | server NA   | https://app.enhancedvoting.com/results/public/shelby-county-tn  
+14:51:34 | TEST2026 VA terms: robots.txt | OK | status 200 | bytes 283 | type text/plain; charset=UTF-8 | server  | Last-Modified Fri, 04 Sep 2026 10:11:12 GMT  | https://www.elections.virginia.gov/robots.txt  
+14:51:34 | TEST2026 VA TERMS www.elections.virginia.gov | robots.txt read (283 bytes, 1 groups): for every client Disallow /GREBHandbook/ , /FOIA/ , /beta-home/ , /registration/voting-systems/ , *.json , *.csv , *.xls , *.xlsx , /cfr-footer/ | proceed 
+14:51:35 | TEST2026 VA ELECT results page | OK | status 200 | bytes 37956 | type text/html; charset=UTF-8 | server  | Last-Modified Tue, 10 Nov 2026 14:48:06 GMT  | https://www.elections.virginia.gov/results/  
+14:51:36 | TEST2026 VA terms: robots.txt | OK | status 200 | bytes 29 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Wed, 09 Sep 2026 17:57:06 GMT  | https://apps.elections.virginia.gov/robots.txt  
+14:51:36 | TEST2026 VA TERMS apps.elections.virginia.gov | robots.txt read (29 bytes, 1 groups): for every client Disallow / | EVERY path is disallowed for every client: the site is skipped | STOP 
+14:51:36 | TEST2026 VA ELECT CSV results folder | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt read (29 bytes, 1 groups): for every client Disallow / | EVERY path is disallowed for every client: the site is skipped | https://apps.elections.virginia.gov/SBE_CSV/ELECTIONS/ELECTIONRESULTS/ 
+14:51:37 | TEST2026 NJ terms: robots.txt | OK | status 200 | bytes 377 | type text/plain | server NA | Last-Modified Wed, 17 Jun 2026 16:23:26 GMT  | https://www.nj.gov/robots.txt  
+14:51:37 | TEST2026 NJ TERMS www.nj.gov | robots.txt read (377 bytes, 1 groups): for every client Disallow /cgi-bin/homelandsecurity/ , /cgi-bin/dobi/licenseesearch/ , /cgi-bin/consumeraffairs/search/ , /cgi-bin/state/ , /Support/ , /treasury/treasdocuments/ , /highereducation/higheddocs/ , /oag/secure-pdf/; Allow /Support/agriculture/ , /Support/agriculture , /Support/nj/ , /Support/nj | proceed 
+14:51:38 | TEST2026 NJ Division of Elections results page | OK | status 200 | bytes 66049 | type text/html | server NA   | https://www.nj.gov/state/elections/election-information-results.shtml  
+14:51:39 | TEST2026 OK State Election Board, election results index (round 4) | OK | status 200 | bytes 138127 | type text/html;charset=utf-8 | server Apache | Last-Modified Mon, 16 Nov 2026 14:21:07 GMT  | https://oklahoma.gov/elections/elections-results/election-results.html  
+14:51:41 | TEST2026 OK State Election Board, November 3 2026 general election page (round 4) | OK | status 200 | bytes 130718 | type text/html;charset=utf-8 | server Apache | Last-Modified Mon, 16 Nov 2026 14:05:32 GMT  | https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html  
+14:51:41 | WATCH2026 OK State Election Board, November 3 2026 general election page (round 4) | page status 200 | links matching \.(csv|zip|xlsx?|pdf|txt)([?#]|$) : 1 | /content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf 
+14:51:42 | TEST2026 PA DOS Current Elections Data page (round 4) | OK | status 200 | bytes 231365 | type text/html;charset=utf-8 | server NA | Last-Modified Mon, 16 Nov 2026 14:51:42 GMT  | https://www.pa.gov/agencies/vote/elections/elections-data  
+14:51:42 | WATCH2026 PA DOS Current Elections Data page (round 4) | page status 200 | links matching 2026[-_ %0-9a-z]*general|general[-_ %0-9a-z]*2026 : 3 | /content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf ; https://www.pavoterservices.pa.gov/2026%20General%20Daily%20Mail%20Ballot%20Report.xlsx ; /content/dam/copapwp-pagov/en/vote/elections/1201.report.2026general.pdf 
+14:51:44 | TEST2026 PA DOS election results page (round 4) | OK | status 200 | bytes 220149 | type text/html;charset=utf-8 | server NA | Last-Modified Mon, 16 Nov 2026 14:51:44 GMT  | https://www.pa.gov/agencies/vote/elections/election-results  
+14:51:44 | WATCH2026 PA DOS election results page (round 4) | page status 200 | links matching 2026[^"]*\.(csv|zip|xlsx?|txt) : 0  
+14:51:45 | TEST2026 NJ Division of Elections, 2026 election information page (round 4) | OK | status 200 | bytes 87505 | type text/html | server NA   | https://www.nj.gov/state/elections/election-information-2026.shtml  
+14:51:45 | WATCH2026 NJ Division of Elections, 2026 election information page (round 4) | page status 200 | links matching official-general-results-us-house : 13 | assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district1.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district2.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district3.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district4.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district5.pdf 
+14:51:46 | TEST2026 NJ Division of Elections, official general results PDF of U.S. House district 2 (round 4) | FAILED | status 404 | bytes 11710 | type text/html | server NA  |  404 - Page Not Found | The Official Web Site for The State of New Jersey function googleTranslateElementInit() { new google.translate.TranslateElement({pageLan | https://www.nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house-district2.pdf  
+14:51:47 | TEST2026 MI Michigan SOS election results and data page (round 4) | OK | status 200 | bytes 424504 | type text/html; charset=utf-8 | server NA   | https://www.michigan.gov/sos/elections/election-results-and-data  
+14:51:48 | WATCH2026 MI Michigan SOS election results and data page (round 4) | page status 200 | links matching electionDate=11-3-2026|2026[^"]*general[^"]*\.(xlsx?|csv|zip|txt) : 1 | https://mvic.sos.state.mi.us/votehistory/Index?type=C&amp;electionDate=11-3-2026 
+14:51:49 | TEST2026 MI Michigan SOS vote history site, 11-3-2026 general (round 4) | NOT REQUESTED: the host's last answer (2026-11-10 13:23:12 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026 
+14:51:50 | TEST2026 NY State BOE election results page (round 4) | NOT REQUESTED: the host's last answer (2026-11-10 13:37:33 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://elections.ny.gov/election-results 
+14:51:51 | WATCH2026 written to substack/analysis/output/route_watch_2026.csv 
+   state page_status links_found
+1:    PA         200           0
+2:    AL         200           1
+3:    OK         200           1
+4:    PA         200           3
+5:    PA         200           0
+6:    NJ         200          13
+7:    MI         200           1
+                                                              pattern
+1: electionreturns_2026_general|erstat_2026_g|/2026-general-election/
+2:                            2026[^/]*general[^/]*\\.(zip|xlsx?|csv)
+3:                                 \\.(csv|zip|xlsx?|pdf|txt)([?#]|$)
+4:                  2026[-_ %0-9a-z]*general|general[-_ %0-9a-z]*2026
+5:                                    2026[^"]*\\.(csv|zip|xlsx?|txt)
+6:                                  official-general-results-us-house
+7: electionDate=11-3-2026|2026[^"]*general[^"]*\\.(xlsx?|csv|zip|txt)
+14:51:51 | TEST2026 summary written to substack/analysis/output/download_tests_2026.csv 
+    state status   bytes                       verdict
+ 1:    NC    200 2240941                  file fetched
+ 2:    MN    200       0 no file (see answer_this_run)
+ 3:    MN     NA       0 no file (see answer_this_run)
+ 4:    TX    403       0 no file (see answer_this_run)
+ 5:    TX     NA       0 no file (see answer_this_run)
+ 6:    GA    200   10798 no file (see answer_this_run)
+ 7:    PA    403       0 no file (see answer_this_run)
+ 8:    PA    200  411742 no file (see answer_this_run)
+ 9:    WI    403       0 no file (see answer_this_run)
+10:    IA    200    4440 no file (see answer_this_run)
+11:    IA    403       0 no file (see answer_this_run)
+12:    IN    200   16509 no file (see answer_this_run)
+13:    AZ    403       0 no file (see answer_this_run)
+14:    MI     NA       0 no file (see answer_this_run)
+15:    MI     NA       0 no file (see answer_this_run)
+16:    MI    404  355311 no file (see answer_this_run)
+17:    NM     NA       0 no file (see answer_this_run)
+18:    NM    200   55685 no file (see answer_this_run)
+19:    NM    200   44826 no file (see answer_this_run)
+20:    NY    403       0 no file (see answer_this_run)
+21:    NY    403       0 no file (see answer_this_run)
+22:    OK    403       0 no file (see answer_this_run)
+23:    OK    403       0 no file (see answer_this_run)
+24:    OK    404   48357 no file (see answer_this_run)
+25:    AL    200  218552 no file (see answer_this_run)
+26:    AL    200   42196                     page only
+27:    AL    200  112442                     page only
+28:    OH    403       0 no file (see answer_this_run)
+29:    OH    403       0 no file (see answer_this_run)
+30:    WI    403       0 no file (see answer_this_run)
+31:    SC    200   91710 no file (see answer_this_run)
+32:    SC    200   58928 no file (see answer_this_run)
+33:    TN    403       0 no file (see answer_this_run)
+34:    TN    200    9684 no file (see answer_this_run)
+35:    VA    200   37956 no file (see answer_this_run)
+36:    VA    200       0 no file (see answer_this_run)
+37:    NJ    200   66049 no file (see answer_this_run)
+38:    OK    200  138127 no file (see answer_this_run)
+39:    OK    200  130718 no file (see answer_this_run)
+40:    PA    200  231365 no file (see answer_this_run)
+41:    PA    200  220149 no file (see answer_this_run)
+42:    NJ    200   87505 no file (see answer_this_run)
+43:    NJ    404   11710 no file (see answer_this_run)
+44:    MI    200  424504 no file (see answer_this_run)
+45:    MI    403       0 no file (see answer_this_run)
+46:    NY    403       0 no file (see answer_this_run)
+    state status   bytes                       verdict
+                                                           answer_this_run
+ 1:                                        HTTP 200, 2240941 bytes, a file
+ 2: not requested: the host's last answer (2026-11-10 16:03:32 UTC) was a 
+ 3:                               no response (connection error) (HTTP NA)
+ 4: not requested: the host's last answer (2026-11-10 13:37:07 UTC) was a 
+ 5: not requested (D20, ruling W53): the path /api/ is disallowed for ever
+ 6:                                    HTTP 200, 10798 bytes, an HTML page
+ 7: not requested: the host's last answer (2026-11-10 13:25:14 UTC) was a 
+ 8:                                   HTTP 200, 411742 bytes, an HTML page
+ 9: not requested: the host's last answer (2026-11-10 13:24:59 UTC) was a 
+10:                                     HTTP 200, 4440 bytes, an HTML page
+11: not requested: the host's last answer (2026-11-10 13:37:21 UTC) was a 
+12:                                    HTTP 200, 16509 bytes, an HTML page
+13: not requested: the host's last answer (2026-11-10 13:37:24 UTC) was a 
+14: not requested: the host's last answer (2026-11-10 13:24:30 UTC) was a 
+15: not requested: the host's last answer (2026-11-10 13:24:30 UTC) was a 
+16:                                                               HTTP 404
+17: not requested: the host's last answer (2026-11-10 13:36:58 UTC) was a 
+18:                                    HTTP 200, 55685 bytes, an HTML page
+19:                                    HTTP 200, 44826 bytes, an HTML page
+20: not requested: the host's last answer (2026-11-10 13:23:22 UTC) was a 
+21: not requested: the host's last answer (2026-11-10 13:37:33 UTC) was a 
+22: not requested: the host's last answer (2026-11-10 13:23:42 UTC) was a 
+23: not requested: the host's last answer (2026-11-10 13:23:11 UTC) was a 
+24:                                                               HTTP 404
+25:                                   HTTP 200, 218552 bytes, an HTML page
+26:                                          HTTP 200, 42196 bytes, a file
+27:                                         HTTP 200, 112442 bytes, a file
+28: not requested: the host's last answer (2026-11-10 13:37:07 UTC) was a 
+29: not requested: the host's last answer (2026-11-10 13:23:22 UTC) was a 
+30: not requested: the host's last answer (2026-11-10 13:24:59 UTC) was a 
+31:                                    HTTP 200, 91710 bytes, an HTML page
+32:                                    HTTP 200, 58928 bytes, an HTML page
+33: not requested: the host's last answer (2026-11-10 13:24:49 UTC) was a 
+34:                                     HTTP 200, 9684 bytes, an HTML page
+35:                                    HTTP 200, 37956 bytes, an HTML page
+36: not requested: the reading of the host's robots.txt says stop: robots.
+37:                                    HTTP 200, 66049 bytes, an HTML page
+38:                                   HTTP 200, 138127 bytes, an HTML page
+39:                                   HTTP 200, 130718 bytes, an HTML page
+40:                                   HTTP 200, 231365 bytes, an HTML page
+41:                                   HTTP 200, 220149 bytes, an HTML page
+42:                                    HTTP 200, 87505 bytes, an HTML page
+43:                                                               HTTP 404
+44:                                   HTTP 200, 424504 bytes, an HTML page
+45: not requested: the host's last answer (2026-11-10 13:23:12 UTC) was a 
+46: not requested: the host's last answer (2026-11-10 13:37:33 UTC) was a 
+                                                           answer_this_run
+14:51:51 | inventory: 208 files; 5225 MB total 
+                   dir                                     file   bytes
+ 1: substack/data/open          acs2024_5yr_seat_covariates.csv  716108
+ 2: substack/data/open          epoch_data_center_timelines.csv  195555
+ 3: substack/data/open                   epoch_data_centers.csv   72026
+ 4: substack/data/open                       geocoded_sites.csv   10010
+ 5: substack/data/open               house_clerk_MemberData.xml  557203
+ 6: substack/data/open           house_clerk_statistics2024.pdf  608100
+ 7: substack/data/open         im3_data_center_atlas_mirror.csv  189067
+ 8: substack/data/open                     matched_controls.csv   29407
+ 9: substack/data/open              matched_controls_prereg.csv   29228
+10: substack/data/open mn_2024_general_results_by_precinct.xlsx 1296820
+11: substack/data/open        mn_2026_LegislativeByDistrict.txt   36156
+12: substack/data/open                     mn_2026_stsenate.txt   17160
+13: substack/data/open                      mn_2026_ushouse.txt    2318
+14: substack/data/open              nc_results_pct_20221108.zip 2848921
+15: substack/data/open              nc_results_pct_20241105.zip 3741131
+16: substack/data/open            nm_2026_media_all_results.csv  129370
+17: substack/data/open                 openstates_people_al.csv  133259
+18: substack/data/open                 openstates_people_az.csv   86569
+19: substack/data/open                 openstates_people_ga.csv  233160
+20: substack/data/open                 openstates_people_ia.csv  124945
+21: substack/data/open                 openstates_people_in.csv  177424
+22: substack/data/open                 openstates_people_mi.csv   98170
+23: substack/data/open                 openstates_people_mn.csv  116824
+24: substack/data/open                 openstates_people_nc.csv  102314
+25: substack/data/open                 openstates_people_nj.csv  113924
+26: substack/data/open                 openstates_people_nm.csv   63626
+27: substack/data/open                 openstates_people_ny.csv  153655
+28: substack/data/open                 openstates_people_oh.csv   86131
+29: substack/data/open                 openstates_people_ok.csv   79484
+30: substack/data/open                 openstates_people_pa.csv  265716
+31: substack/data/open                 openstates_people_sc.csv  116112
+32: substack/data/open                 openstates_people_tn.csv  113421
+33: substack/data/open                 openstates_people_tx.csv  117106
+34: substack/data/open                 openstates_people_va.csv  128833
+35: substack/data/open                 openstates_people_wi.csv  147733
+36: substack/data/open              sc_2024_clarity_summary.zip   13136
+37: substack/data/open                        site_register.csv   42723
+38: substack/data/open                         sites_manual.csv   22705
+39: substack/data/open                       treatment_list.csv   28223
+40: substack/data/open                treatment_list_prereg.csv   27264
+                   dir                                     file   bytes
+14:51:51 | done in 5.4 minutes 

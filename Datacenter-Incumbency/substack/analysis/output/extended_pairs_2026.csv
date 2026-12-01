@@ -1,0 +1,33 @@
+unit_id,st,party,contested_unit,incumbent,source_treated,change_treated_points,change_controls_mean_points,n_controls_with_change,controls,control_sources,rests_on_compiled,rests_on_compiled_not_citing_official,rests_on_not_final,pair_difference_points
+TX:upper:19,TX,DEMOCRAT,contested,GUTIERREZ,official_final,8.588519766749,-4.97071221352969,3,TX:upper:2 TX:upper:18 TX:upper:21,official_final official_final official_final,FALSE,FALSE,FALSE,13.5592319802787
+MI:ushouse:6,MI,DEMOCRAT,contested,DEBBIE DINGELL,official_final,5.4380046107993,0.350397102148834,3,MI:ushouse:3 MI:ushouse:4 MI:ushouse:8,official_final official_final official_final,FALSE,FALSE,FALSE,5.08760750865046
+TX:lower:68,TX,REPUBLICAN,quiet,SPILLER,official_final,-4.38629435389942,-8.40409154902333,3,TX:lower:8 TX:lower:82 TX:lower:87,official_final official_final official_final,FALSE,FALSE,FALSE,4.01779719512391
+OK:ushouse:2,OK,REPUBLICAN,quiet,JOSH BRECHEEN,compiled,-6.22039374515789,-9.43071983617722,2,OK:ushouse:4 OK:ushouse:5,compiled compiled,TRUE,FALSE,FALSE,3.21032609101933
+GA:upper:6,GA,REPUBLICAN,contested,MATT BRASS,official_final,-6.21966891623637,-9.28749342302866,1,GA:upper:30,official_final,FALSE,FALSE,FALSE,3.06782450679229
+VA:ushouse:10,VA,DEMOCRAT,contested,SUHAS SUBRAMANYAM,official_final,9.49033023154141,6.57515860966913,3,VA:ushouse:3 VA:ushouse:7 VA:ushouse:8,official_final official_final official_final,FALSE,FALSE,FALSE,2.91517162187228
+AL:lower:69,AL,DEMOCRAT,quiet,KELVIN J LAWRENCE,official_final,8.30301934302875,5.60928457362741,2,AL:lower:68 AL:lower:82,official_final official_final,FALSE,FALSE,FALSE,2.69373476940134
+PA:ushouse:11,PA,REPUBLICAN,contested,LLOYD SMUCKER,official_not_final,-7.50824744480897,-9.82461613977279,1,PA:ushouse:16,compiled,TRUE,TRUE,TRUE,2.31636869496382
+GA:ushouse:3,GA,REPUBLICAN,contested,BRIAN JACK,official_final,-7.70184111152594,-9.7167911506414,1,GA:ushouse:9,official_final,FALSE,FALSE,FALSE,2.01495003911546
+WI:lower:22,WI,REPUBLICAN,contested,PAUL MELOTIK,official_not_final,-5.01776064029844,-7.00709200504354,2,WI:lower:25 WI:lower:30,compiled compiled,TRUE,TRUE,TRUE,1.9893313647451
+TX:lower:64,TX,REPUBLICAN,contested,HOPPER,official_final,-8.57248938438492,-9.80329135349396,3,TX:lower:23 TX:lower:25 TX:lower:44,official_final official_final official_final,FALSE,FALSE,FALSE,1.23080196910904
+GA:ushouse:8,GA,REPUBLICAN,contested,AUSTIN SCOTT,official_final,-8.51560712677931,-9.7167911506414,1,GA:ushouse:9,official_final,FALSE,FALSE,FALSE,1.20118402386209
+NY:lower:144,NY,REPUBLICAN,quiet,PAUL A BOLOGNA,official_not_final,-1.6897830817088,-2.84266682609671,2,NY:lower:94 NY:lower:150,official_not_final official_not_final,FALSE,FALSE,TRUE,1.15288374438792
+NC:lower:120,NC,REPUBLICAN,quiet,KARL GILLESPIE,official_final,-7.31724587549086,-8.19631081045462,2,NC:lower:67 NC:lower:85,official_final official_final,FALSE,FALSE,FALSE,0.879064934963752
+MN:upper:58,MN,REPUBLICAN,quiet,BILL LIESKE,official_final,-3.57300834828403,-3.94133133279435,2,MN:upper:19 MN:upper:33,official_final official_final,FALSE,FALSE,FALSE,0.368322984510322
+NM:ushouse:2,NM,DEMOCRAT,contested,GABE VASQUEZ,official_final,6.67609667671028,6.32432293739553,2,NM:ushouse:1 NM:ushouse:3,official_final official_final,FALSE,FALSE,FALSE,0.351773739314742
+PA:lower:140,PA,DEMOCRAT,contested,JAMES PROKOPIAK,official_not_final,9.33339638968049,9.2252870506212,3,PA:lower:3 PA:lower:126 PA:lower:144,official_not_final official_not_final official_not_final,FALSE,FALSE,TRUE,0.108109339059297
+NC:upper:50,NC,REPUBLICAN,quiet,KEVIN CORBIN,official_final,-8.36160637777242,-8.14699523029957,2,NC:upper:29 NC:upper:47,official_final official_final,FALSE,FALSE,FALSE,-0.21461114747286
+MI:lower:33,MI,DEMOCRAT,contested,MORGAN FOREMAN,official_final,4.40974488335569,4.68257883961589,2,MI:lower:32 MI:lower:94,official_final official_final,FALSE,FALSE,FALSE,-0.272833956260199
+AZ:ushouse:6,AZ,REPUBLICAN,contested,JUAN CISCOMANI,official_final,-5.14501279137174,-4.87113354743291,1,AZ:ushouse:2,official_final,FALSE,FALSE,FALSE,-0.273879243938835
+IA:upper:39,IA,DEMOCRAT,contested,LIZ BENNETT,official_final,5.89609216384477,6.36728457828706,1,IA:upper:37,official_final,FALSE,FALSE,FALSE,-0.47119241444229
+PA:upper:10,PA,DEMOCRAT,contested,STEVEN J SANTARSIERO,official_not_final,5.70001323026732,6.65897970373049,3,PA:upper:18 PA:upper:22 PA:upper:44,compiled compiled official_not_final,TRUE,TRUE,TRUE,-0.95896647346317
+OH:lower:75,OH,REPUBLICAN,contested,HARAZ N GHANBARI,official_final,-9.26594691912196,-7.78050627282887,2,OH:lower:72 OH:lower:99,official_final official_final,FALSE,FALSE,FALSE,-1.48544064629308
+SC:ushouse:2,SC,REPUBLICAN,quiet,JOE WILSON,official_final,-9.79182324047187,-8.23465935922703,1,SC:ushouse:7,official_final,FALSE,FALSE,FALSE,-1.55716388124484
+IN:lower:90,IN,REPUBLICAN,contested,ANDREW IRELAND,official_not_final,-14.7326229695,-12.9298435506915,3,IN:lower:29 IN:lower:91 IN:lower:93,official_not_final official_not_final official_not_final,FALSE,FALSE,TRUE,-1.80277941880849
+PA:lower:96,PA,DEMOCRAT,contested,STEPHANIE NICHOLE RIVERA,official_not_final,7.75478460063908,9.60771648123483,2,PA:lower:95 PA:lower:165,official_not_final official_not_final,FALSE,FALSE,TRUE,-1.85293188059575
+WI:lower:37,WI,REPUBLICAN,contested,MARK L BORN,compiled,-5.63677345038319,-3.69133186924712,2,WI:lower:4 WI:lower:28,compiled compiled,TRUE,TRUE,FALSE,-1.94544158113607
+PA:ushouse:1,PA,REPUBLICAN,contested,BRIAN K. FITZPATRICK,official_not_final,-9.28061547145913,-6.86954354606613,1,PA:ushouse:7,compiled,TRUE,TRUE,TRUE,-2.411071925393
+TX:lower:17,TX,REPUBLICAN,quiet,GERDES,official_final,-10.2601577506708,-6.30657575160657,3,TX:lower:19 TX:lower:43 TX:lower:44,official_final official_final official_final,FALSE,FALSE,FALSE,-3.9535819990642
+IN:ushouse:6,IN,REPUBLICAN,contested,JEFFERSON SHREVE,official_not_final,-8.86159204861721,-3.79539701602916,3,IN:ushouse:1 IN:ushouse:5 IN:ushouse:8,official_not_final official_not_final official_not_final,FALSE,FALSE,TRUE,-5.06619503258804
+NY:ushouse:24,NY,REPUBLICAN,quiet,CLAUDIA TENNEY,official_not_final,-5.30144739695829,0.0446844437453631,2,NY:ushouse:18 NY:ushouse:23,official_not_final official_not_final,FALSE,FALSE,TRUE,-5.34613184070366
+NJ:ushouse:2,NJ,REPUBLICAN,contested,JEFFERSON VAN DREW,official_not_final,-10.2727726220861,-3.18183767073869,3,NJ:ushouse:3 NJ:ushouse:4 NJ:ushouse:7,official_not_final official_not_final official_not_final,FALSE,FALSE,TRUE,-7.09093495134742

@@ -1,0 +1,7 @@
+cell,n_pairs,estimate_pct,ci95_low,ci95_high,interval_level,interval_shown,controls,pairs_on_unfinished_counts,pairs_on_wikipedia_tables,pairs_on_openelections_file,row_label,value_label,ids
+All pairs,32,0.35816650357556,-0.966329791941562,1.68266279909268,95,TRUE,all matched controls,11,5,1,All pairs,+0.4 (32 pairs),ci16_all
+Complete states only,19,1.53467168338306,-0.206952606175162,3.27629597294128,95,TRUE,all matched controls,0,0,0,Complete states,+1.5 (19 pairs),ci16_complete
+Contested projects,22,0.464122148340769,-1.30702852270241,2.23527281938395,95,TRUE,all matched controls,9,5,0,Contested projects,+0.5 (22 pairs),ci16_contested
+Quiet projects,10,0.125064085092101,-2.04037949846585,2.29050766865006,95,TRUE,all matched controls,2,0,1,Quiet projects,+0.1 (10 pairs),ci16_quiet
+Democratic incumbents,10,0.514526740073095,-0.590222141559465,1.61927562170565,95,TRUE,same-party controls only,3,1,0,Democrats,+0.5 (10 pairs),party16_democrat
+Republican incumbents,22,0.408685743440264,-0.495671080160714,1.31304256704124,95,TRUE,same-party controls only,8,4,1,Republicans,+0.4 (22 pairs),party16_republican

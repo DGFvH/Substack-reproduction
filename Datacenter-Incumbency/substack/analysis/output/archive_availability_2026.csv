@@ -1,0 +1,13 @@
+state,what,original,query_status,available,snapshot_timestamp,snapshot_status,snapshot_url,queried_utc
+MI,Department of State results page (2026 general),https://mielections.us/election/results/2026GEN_CENR.html,200,FALSE,"","","",2026-11-12 16:07:54 UTC
+MI,"Department of State county data file (2026 general, results by county)",https://mielections.us/election/results/DATA/2026GEN_MI_CENR_BY_COUNTY.xls,200,FALSE,"","","",2026-11-12 16:07:59 UTC
+MI,"vote history site, 11-3-2026 general",https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026,200,TRUE,20261017005600,200,http://web.archive.org/web/20261017005600/https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026,2026-11-12 16:07:59 UTC
+OK,State Election Board results application (2026 general),https://results.okelections.gov/OKER/?elecDate=20261103,200,FALSE,"","","",2026-11-12 16:08:05 UTC
+OK,"State Election Board results application, older host",https://results.okelections.us/OKER/?elec_dt=20261103,200,FALSE,"","","",2026-11-12 16:08:07 UTC
+PA,Election Returns Report Center,https://www.electionreturns.pa.gov/ReportCenter/Reports,200,TRUE,20260115173710,200,http://web.archive.org/web/20260115173710/https://www.electionreturns.pa.gov/ReportCenter/Reports,2026-11-12 16:08:13 UTC
+PA,"Election Returns site, front page",https://www.electionreturns.pa.gov/,200,TRUE,20261108104521,200,http://web.archive.org/web/20261108104521/https://www.electionreturns.pa.gov/,2026-11-12 16:08:14 UTC
+WI,Elections Commission results page,https://elections.wi.gov/elections/election-results,200,TRUE,20261102003834,200,http://web.archive.org/web/20261102003834/https://elections.wi.gov/elections/election-results,2026-11-12 16:08:15 UTC
+WI,"Elections Commission results page, 2026",https://elections.wi.gov/elections/election-results/2026,200,FALSE,"","","",2026-11-12 16:08:20 UTC
+NY,State Board of Elections results page,https://elections.ny.gov/election-results,200,TRUE,20261007013723,200,http://web.archive.org/web/20261007013723/https://elections.ny.gov/election-results,2026-11-12 16:08:21 UTC
+NY,State Board of Elections 2026 results page,https://elections.ny.gov/2026ElectionResults.html,200,FALSE,"","","",2026-11-12 16:19:23 UTC
+NY,State Board of Elections election night results application,https://nyenr.elections.ny.gov/,200,TRUE,20261104015622,200,http://web.archive.org/web/20261104015622/https://nyenr.elections.ny.gov/,2026-11-12 16:19:26 UTC

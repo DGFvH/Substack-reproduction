@@ -1,0 +1,66 @@
+run 20261110T154904Z | started 2026-11-10 15:49:04 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map,pa 
+15:49:04 | R20 PA counties needed: 64 | in the state list with a site: 64 | not in the list:  
+15:49:07 | R20 PA terms: robots.txt | OK | status 200 | bytes 210 | type text/plain | server cloudflare | Last-Modified Mon, 07 Feb 2022 13:18:59 GMT  | https://schuylkillcountypa.gov/robots.txt 
+15:49:07 | R20 PA TERMS schuylkillcountypa.gov | robots.txt read (210 bytes, 6 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 
+15:49:08 | R20 PA terms: robots.txt | OK | status 200 | bytes 177 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Fri, 30 Aug 2024 11:35:10 GMT  | http://www.co.somerset.pa.us/robots.txt 
+15:49:08 | R20 PA TERMS www.co.somerset.pa.us | robots.txt read (177 bytes, 5 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 
+15:49:10 | R20 PA terms: robots.txt | OK | status 200 | bytes 2027 | type text/plain | server nginx/1.30.5 | Last-Modified Wed, 09 Jul 2025 12:56:53 GMT  | https://www.delcopa.gov/robots.txt 
+15:49:10 | R20 PA TERMS www.delcopa.gov | robots.txt read (2027 bytes, 1 groups): for every client Disallow /core/ , /profiles/ , /README.md , /composer/Metapackage/README.txt , /composer/Plugin/ProjectMessage/README.md , /composer/Plugin/Scaffold/README.md , /composer/Plugin/VendorHardening/README.txt , /composer/Template/README.txt , /modules/README.txt , /sites/README.txt , /themes/README.txt , /web.config (and 22 more); Allow /core/*.css$ , /core/*.css? , /core/*.js$ , /core/*.js? , /core/*.gif , /core/*.jpg | proceed 
+15:49:10 | R20 PA Delaware County election office page (depth 1; read for its results source) | OK | status 200 | bytes 184717 | type text/html; charset=UTF-8 | server nginx/1.30.5   | https://www.delcopa.gov/vote/results 
+15:49:13 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://warrencountypa.gov/robots.txt 
+15:49:13 | R20 PA TERMS warrencountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:49:13 | R20 PA Warren County election office page (depth 1; read for its results source) | NOT REQUESTED: robots.txt of warrencountypa.gov disallows this path for every client | https://warrencountypa.gov/Search/Results 
+15:49:16 | R20 PA Delaware County terms or policy page: Terms and Conditions | OK | status 200 | bytes 167490 | type text/html; charset=UTF-8 | server nginx/1.30.5   | https://www.delcopa.gov/terms 
+15:49:18 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 64 counties 
+   state                                           kind  N
+1:    PA            another results application or page 10
+2:    PA         results file linked on the county page 16
+3:    PA no results source recognised on the pages read 14
+4:    PA           LiveVoterTurnout results application  3
+5:    PA           county site not served to the script 14
+6:    PA                    Clarity results application  7
+15:49:18 | D59 PA terms: robots.txt | OK | status 200 | bytes 48 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/robots.txt 
+15:49:18 | D59 PA TERMS www.berkspa.gov | robots.txt read (48 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:49:19 | D59 PA Berks county summary PDF (the results page's file link: Grand Totals) | OK | status 200 | bytes 13008 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 04:46:54 GMT  | https://www.berkspa.gov/getmedia/6bb0e1c8-2c33-4e9a-acaf-d51693ad0f43/GE2026-Summary-Report.pdf 
+15:49:19 | D59 PA Berks stored PA_Berks_summary.pdf 13008 bytes | sha256 c0bbf5cc54dd5dfedd40ccbbbc76e2100ee5f6e57d5bdf9b2ab7ee2f514f8f13 
+15:49:19 | D57 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt 
+15:49:19 | D57 PA TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+15:49:20 | D57 PA Bucks LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 4416170 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:17:00 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/en/cyu3o_Index_24.html 
+15:49:21 | D57 PA Bucks LiveVoterTurnout page: 4416170 bytes | terms or policy links on the page: 0  
+15:49:21 | D57 PA Bucks page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261104161509 
+15:49:22 | D57 PA Bucks LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4899 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:17:00 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/summary_24.csv 
+15:49:22 | D57 PA Bucks stored PA_Bucks_summary.csv 4899 bytes | sha256 1186461c12f25fe1ae5bf5f1601876e64531490f601b009a6d45e6882d942603 
+15:49:23 | D58 PA Chester LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 2985029 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Mon, 09 Nov 2026 21:58:04 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/en/Index_4.html 
+15:49:24 | D58 PA Chester LiveVoterTurnout page: 2985029 bytes | terms or policy links on the page: 0  
+15:49:24 | D58 PA Chester page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261109165743 
+15:49:25 | D58 PA Chester LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4745 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Mon, 09 Nov 2026 21:58:04 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/summary_4.csv 
+15:49:25 | D58 PA Chester stored PA_Chester_summary.csv 4745 bytes | sha256 a6ee7ebe5b7bc204c278898133c9388909665d0f45996decabcb218de284ef55 
+15:49:25 | D62 PA terms: robots.txt | NOT REQUESTED: the host refused in two runs today (last 13:37:07 UTC); the one later attempt is used | https://results.enr.clarityelections.com/robots.txt 
+15:49:25 | D62 PA TERMS results.enr.clarityelections.com | robots.txt not requested: the host refused in two runs today (last 13:37:07 UTC); the one later attempt is used | STOP 
+15:49:25 | D62 PA Delaware county results page (the county election page's own link) | OK | status 200 | bytes 184717 | type text/html; charset=UTF-8 | server nginx/1.30.5   | https://www.delcopa.gov/vote/results 
+15:49:25 | D62 PA Delaware results page cached: PA_Delaware_results_page.html 184717 bytes 
+15:49:26 | D61 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server cloudflare  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | http://vr.lancastercountypa.gov/robots.txt 
+15:49:26 | D61 PA TERMS vr.lancastercountypa.gov | no robots.txt (HTTP 404) | proceed 
+15:49:27 | D61 PA Lancaster county results page (the county election page's own link) | FAILED | status 200 | bytes 555 | type text/html | server cloudflare | Last-Modified Wed, 22 Nov 2023 16:47:51 GMT |  Page Redirection You should be redirected to the current election. If you are not redirected automatically, click here .  | http://vr.lancastercountypa.gov/ElectionReturns/current.html 
+15:49:27 | D60 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://webapp07.montcopa.org/robots.txt 
+15:49:27 | D60 PA TERMS webapp07.montcopa.org | no robots.txt (HTTP 404) | proceed 
+15:49:28 | D60 PA Montgomery county summary PDF (the results page's file link: 2026 General Election Unofficial Election Results - Election) | OK | status 200 | bytes 230990 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Fri, 06 Nov 2026 20:33:22 GMT  | https://webapp07.montcopa.org/election/2026UnofficialGeneralElectionSummaryReport.pdf 
+15:49:28 | D60 PA Montgomery stored PA_Montgomery_summary.pdf 230990 bytes | sha256 5ed43921a3b49b0e089ab39e04fd1439aa1eaba3f31c60f7ba777c8b591659d9 
+15:49:28 | R21 PA Northampton LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 2096599 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 20:29:55 GMT  | https://www.livevoterturnout.com/ENR/northamptonpaenr/12/en/Index_12.html 
+15:49:28 | R21 PA Northampton LiveVoterTurnout page: 2096599 bytes | terms or policy links on the page: 0  
+15:49:28 | R21 PA Northampton no summary CSV button on the page 
+15:49:28 | R21 PA Susquehanna skipped: the county site's terms forbid automated access (output/terms_scan_2026.csv) 
+15:49:28 | R21 PA county files on disk: 4 
+       county  id                         kind             fetched_utc
+1:      Berks D59                   county PDF 2026-11-10 15:49:19 UTC
+2:      Bucks D57 LiveVoterTurnout summary CSV 2026-11-10 15:49:22 UTC
+3:    Chester D58 LiveVoterTurnout summary CSV 2026-11-10 15:49:25 UTC
+4: Montgomery D60                   county PDF 2026-11-10 15:49:28 UTC
+                   last_modified  bytes
+1: Wed, 04 Nov 2026 04:46:54 GMT  13008
+2: Wed, 04 Nov 2026 21:17:00 GMT   4899
+3: Mon, 09 Nov 2026 21:58:04 GMT   4745
+4: Fri, 06 Nov 2026 20:33:22 GMT 230990
+15:49:28 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 60 sites | 9 with a passage that matches the search 
+15:49:28 | ROUND6 requests of this run: 23 | made 21 | refused 0 | withheld 2 | hosts stopped:  
+15:49:28 | done (R6_ONLY) in 0.4 minutes 

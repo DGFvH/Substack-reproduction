@@ -1,0 +1,33 @@
+run 20261112T160751Z | started 2026-11-12 16:07:51 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+16:07:52 | R29  TERMS archive.org | (read earlier today) robots.txt read (238 bytes, 1 groups): for every client Disallow /control/ , /report/ | proceed 
+16:07:52 | R29  terms: robots.txt | NOT REQUESTED: the host refused at 16:05:41 UTC, less than ten minutes ago | https://web.archive.org/robots.txt 
+16:07:52 | R29  TERMS web.archive.org | robots.txt not requested: the host refused at 16:05:41 UTC, less than ten minutes ago | STOP 
+16:07:52 | R29 Internet Archive Terms of Use: 2046 bytes | passages matching the search for automated access ( robot|automat|scrap|crawl|spider|\bbots?\b|harvest|data[- ]mining ): 0 
+16:07:52 | R29 Terms of Use page: text characters 196 | a JavaScript application shell: the terms' text is NOT readable by the code 
+16:07:54 | R29 MI Wayback availability query: Department of State results page (2026 general) | OK | status 200 | bytes 119 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fmielections.us%2Felection%2Fresults%2F2026GEN_CENR.html&timestamp=20261112  
+16:07:54 | R29 MI Department of State results page (2026 general) | availability query status 200 | closest capture: none 
+16:07:59 | R29 MI Wayback availability query: Department of State county data file (2026 general, results by county) | OK | status 200 | bytes 136 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fmielections.us%2Felection%2Fresults%2FDATA%2F2026GEN_MI_CENR_BY_COUNTY.xls&timestamp=20261112  
+16:07:59 | R29 MI Department of State county data file (2026 general, results by county) | availability query status 200 | closest capture: none 
+16:07:59 | R29 MI Wayback availability query: vote history site, 11-3-2026 general | OK | status 200 | bytes 345 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fmvic.sos.state.mi.us%2Fvotehistory%2FIndex%3Ftype%3DC%26electionDate%3D11-3-2026&timestamp=20261112  
+16:07:59 | R29 MI vote history site, 11-3-2026 general | availability query status 200 | closest capture: 20261017005600 HTTP 200 
+16:08:05 | R29 OK Wayback availability query: State Election Board results application (2026 general) | OK | status 200 | bytes 117 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fresults.okelections.gov%2FOKER%2F%3FelecDate%3D20261103&timestamp=20261112  
+16:08:05 | R29 OK State Election Board results application (2026 general) | availability query status 200 | closest capture: none 
+16:08:07 | R29 OK Wayback availability query: State Election Board results application, older host | OK | status 200 | bytes 115 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fresults.okelections.us%2FOKER%2F%3Felec_dt%3D20261103&timestamp=20261112  
+16:08:07 | R29 OK State Election Board results application, older host | availability query status 200 | closest capture: none 
+16:08:13 | R29 PA Wayback availability query: Election Returns Report Center | OK | status 200 | bytes 303 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fwww.electionreturns.pa.gov%2FReportCenter%2FReports&timestamp=20261112  
+16:08:13 | R29 PA Election Returns Report Center | availability query status 200 | closest capture: 20260115173710 HTTP 200 
+16:08:14 | R29 PA Wayback availability query: Election Returns site, front page | OK | status 200 | bytes 263 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fwww.electionreturns.pa.gov%2F&timestamp=20261112  
+16:08:14 | R29 PA Election Returns site, front page | availability query status 200 | closest capture: 20261108104521 HTTP 200 
+16:08:15 | R29 WI Wayback availability query: Elections Commission results page | OK | status 200 | bytes 295 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Felections.wi.gov%2Felections%2Felection-results&timestamp=20261112  
+16:08:15 | R29 WI Elections Commission results page | availability query status 200 | closest capture: 20261102003834 HTTP 200 
+16:08:20 | R29 WI Wayback availability query: Elections Commission results page, 2026 | OK | status 200 | bytes 118 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Felections.wi.gov%2Felections%2Felection-results%2F2026&timestamp=20261112  
+16:08:20 | R29 WI Elections Commission results page, 2026 | availability query status 200 | closest capture: none 
+16:08:21 | R29 NY Wayback availability query: State Board of Elections results page | OK | status 200 | bytes 275 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Felections.ny.gov%2Felection-results&timestamp=20261112  
+16:08:21 | R29 NY State Board of Elections results page | availability query status 200 | closest capture: 20261007013723 HTTP 200 
+16:08:21 | R29 NY Wayback availability query: State Board of Elections 2026 results page | REFUSED: HTTP 429 refusal (no further request to archive.org in this run) | status 429 | bytes 117 | type text/html; charset=utf-8 | server nginx/1.26.3  |  429 Too Many Requests You have sent too many requests in a given amount of time.  | https://archive.org/wayback/available?url=https%3A%2F%2Felections.ny.gov%2F2026ElectionResults.html&timestamp=20261112  
+16:08:21 | R29 NY State Board of Elections 2026 results page | availability query status 429 | closest capture: none 
+16:08:21 | R29 archive.org did not serve the query: no further query in this run 
+16:08:21 | R29 written: output/archive_availability_2026.csv | 11 addresses 
+16:08:21 | R29 web.archive.org (the CDX interface and the captures themselves) is not asked in this run: robots.txt not requested: the host refused at 16:05:41 UTC, less than ten minutes ago 
+16:08:21 | ROUND7 requests of this run: 12 | made 11 | refused 1 | withheld 1 | hosts stopped: archive.org 
+16:08:21 | done (R7_ONLY) in 0.5 minutes 

@@ -1,0 +1,29 @@
+run 20261110T163409Z | started 2026-11-10 16:34:09 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: ev 
+16:34:09 | R24 hosts whose robots.txt closes them to the code under the second limit: 6 | ccclerknj.com, cumberlandcountyclerknj.gov, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:34:09 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:34:09 | R24 record written: output/second_limit_2026.csv | 6 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 8 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                          host             agents_named robots_requests_sent
+1:               ccclerknj.com anthropic-ai, claude-web                    1
+2: cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3:  www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+4:       www.salemcountynj.gov anthropic-ai, claude-web                    1
+5:    www.sullivancountypa.gov             anthropic-ai                    1
+6:      www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  3                 2
+4:                  1                 0
+5:                  1                 0
+6:                  2                 0
+16:34:10 | D78 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://electionresults.lancastercountypa.gov/robots.txt 
+16:34:10 | D78 PA TERMS electionresults.lancastercountypa.gov | no robots.txt (HTTP 404) | proceed 
+16:34:11 | D78 PA Lancaster County results application page (read for a terms or policy link) | OK | status 200 | bytes 9684 | type text/html | server cloudflare   | https://electionresults.lancastercountypa.gov/ 
+16:34:11 | D78 PA Lancaster application page: 9684 bytes | terms or policy links: 0  | passages on automated access in the page text: 0 
+16:34:12 | D78 PA Lancaster County jurisdiction feed (election list) | OK | status 200 | bytes 20366 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/jurisdictions/lancaster-county-pa 
+16:34:12 | D78 PA Lancaster election of 2026-11-03 in the jurisdiction feed: 2026GeneralElection 
+16:34:13 | D78 PA Lancaster County election feed (status) | OK | status 200 | bytes 4683 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/elections/lancaster-county-pa/2026GeneralElection 
+16:34:14 | D78 PA Lancaster County data feed (ballot items with summary results) | OK | status 200 | bytes 151349 | type application/json; charset=utf-8 | server cloudflare   | https://electionresults.lancastercountypa.gov/results/public/api/elections/lancaster-county-pa/2026GeneralElection/data 
+16:34:14 | D78 PA Lancaster stored PA_Lancaster_summary.json 151349 bytes | 14 ballot items | lastUpdated 2026-11-09T22:00:36.5975321Z; isOfficialResults FALSE 
+16:34:14 | ROUND6 requests of this run: 5 | made 5 | refused 0 | withheld 0 | hosts stopped:  
+16:34:14 | done (R6_ONLY) in 0.1 minutes 

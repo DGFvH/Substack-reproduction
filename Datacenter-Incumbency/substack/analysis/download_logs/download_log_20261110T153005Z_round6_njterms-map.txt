@@ -1,0 +1,109 @@
+run 20261110T153005Z | started 2026-11-10 15:30:05 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+15:30:05 | D10 NJ county clerk sites from the Division of Elections list: 12 of 12 
+        county
+ 1:   Atlantic
+ 2: Burlington
+ 3:   Cape May
+ 4: Cumberland
+ 5: Gloucester
+ 6:     Mercer
+ 7:   Monmouth
+ 8:     Morris
+ 9:      Ocean
+10:      Salem
+11:   Somerset
+12:      Union
+                                                                      site
+ 1:                                                                   <NA>
+ 2:                                                                   <NA>
+ 3:                            http://capemaycountynj.gov/189/County-Clerk
+ 4:                                                  http://ccclerknj.com/
+ 5:                   https://gloucestercountynj.gov/400/Election-Division
+ 6:                    http://www.mercercounty.org/government/county-clerk
+ 7:                                    http://www.monmouthcountyvotes.com/
+ 8:                                      http://www.morriscountyclerk.org/
+ 9:                                       http://www.oceancountyclerk.com/
+10:                                          https://salemcountyclerk.org/
+11: http://www.co.somerset.nj.us/government/elected-officials/county-clerk
+12:                                          http://ucnj.org/county-clerk/
+15:30:06 | D10 NJ terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server NA   | http://capemaycountynj.gov/robots.txt 
+15:30:06 | D10 NJ TERMS capemaycountynj.gov | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:30:16 | D10 NJ Cape May County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 352198 | type text/html; charset=utf-8 | server NA   | http://capemaycountynj.gov/189/County-Clerk 
+15:30:26 | D10 NJ Cape May County Clerk terms or policy page: Copyright Notices | OK | status 200 | bytes 102399 | type text/html; charset=utf-8 | server NA   | http://capemaycountynj.gov/site/copyright 
+15:30:26 | D10 NJ terms: robots.txt | OK | status 200 | bytes 2676 | type text/plain; charset=utf-8 | server cloudflare   | http://ccclerknj.com/robots.txt 
+15:30:26 | D10 NJ TERMS ccclerknj.com | robots.txt read (2676 bytes, 32 groups): for every client nothing is disallowed; Allow / | proceed 
+15:30:28 | D10 NJ Cumberland County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 116681 | type text/html; charset=UTF-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 02:13:03 GMT  | http://ccclerknj.com/ 
+15:30:28 | D10 NJ terms: robots.txt | OK | status 200 | bytes 2795 | type text/plain; charset=utf-8 | server cloudflare   | https://cumberlandcountyclerknj.gov/robots.txt 
+15:30:28 | D10 NJ TERMS cumberlandcountyclerknj.gov | robots.txt read (2795 bytes, 35 groups): for every client Disallow /Templates; Allow / , /; Crawl-delay 20 (kept) | proceed 
+15:30:48 | D10 NJ Cumberland County Clerk terms or policy page: Legal Notices/Advertisements | OK | status 200 | bytes 142380 | type text/html; charset=UTF-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 04:44:19 GMT  | https://cumberlandcountyclerknj.gov/legal-notices-advertisements/ 
+15:30:58 | D10 NJ terms: robots.txt | REFUSED: no response (connection error) (no further request to gloucestercountynj.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://gloucestercountynj.gov/robots.txt 
+15:30:58 | D10 NJ TERMS gloucestercountynj.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+15:30:59 | D10 NJ terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to www.mercercounty.org in this run) | status 403 | bytes 388 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;mercercounty&#46;org&#47;robots&#46;txt" on this server. Reference& | http://www.mercercounty.org/robots.txt 
+15:30:59 | D10 NJ TERMS www.mercercounty.org | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+15:30:59 | D10 NJ terms: robots.txt | FAILED | status 202 | bytes 0 | type text/html; charset=UTF-8 | server awselb/2.0  |   | http://www.monmouthcountyvotes.com/robots.txt 
+15:30:59 | D10 NJ TERMS www.monmouthcountyvotes.com | no robots.txt (HTTP 202) | proceed 
+15:31:00 | D10 NJ Monmouth County Clerk site page (read for its results link and its terms or policy link) | FAILED | status 202 | bytes 0 | type text/html; charset=UTF-8 | server awselb/2.0  |   | http://www.monmouthcountyvotes.com/ 
+15:31:00 | D10 NJ terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to www.morriscountyclerk.org in this run) | status 403 | bytes 391 | type text/html | server NA  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;morriscountyclerk&#46;org&#47;robots&#46;txt" on this server. Refer | http://www.morriscountyclerk.org/robots.txt 
+15:31:00 | D10 NJ TERMS www.morriscountyclerk.org | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+15:31:01 | D10 NJ terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | http://www.oceancountyclerk.com/robots.txt 
+15:31:01 | D10 NJ TERMS www.oceancountyclerk.com | no robots.txt (HTTP 404) | proceed 
+15:31:01 | D10 NJ Ocean County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 28965 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | http://www.oceancountyclerk.com/ 
+15:31:02 | D10 NJ terms: robots.txt | OK | status 200 | bytes 44 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Wed, 12 Nov 2025 15:17:32 GMT  | https://co.ocean.nj.us/robots.txt 
+15:31:02 | D10 NJ TERMS co.ocean.nj.us | robots.txt read (44 bytes, 1 groups): for every client Disallow /RCERoomBookingForm | proceed 
+15:31:03 | D10 NJ Ocean County Clerk terms or policy page: Public Notices | OK | status 200 | bytes 34082 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://co.ocean.nj.us/frmPublicNotices.aspx 
+15:31:04 | D10 NJ terms: robots.txt | OK | status 200 | bytes 42 | type text/plain | server NA | Last-Modified Sat, 25 Jan 2025 06:01:39 GMT  | https://salemcountyclerk.org/robots.txt 
+15:31:04 | D10 NJ TERMS salemcountyclerk.org | robots.txt read (42 bytes, 1 groups): for every client nothing is disallowed; Crawl-delay 60 (kept as 30 seconds) | proceed 
+15:31:33 | D10 NJ Salem County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 409477 | type text/html; charset=UTF-8 | server NA | Last-Modified Mon, 09 Nov 2026 21:11:57 GMT  | https://salemcountyclerk.org/ 
+15:31:34 | D10 NJ terms: robots.txt | OK | status 200 | bytes 2718 | type text/plain; charset=utf-8 | server cloudflare   | https://www.salemcountynj.gov/robots.txt 
+15:31:34 | D10 NJ TERMS www.salemcountynj.gov | robots.txt read (2718 bytes, 33 groups): for every client nothing is disallowed; Allow /; Crawl-delay 60 (kept as 30 seconds) | proceed 
+15:32:05 | D10 NJ Salem County Clerk terms or policy page: County Privacy Policy / Legal Statement | OK | status 200 | bytes 227657 | type text/html; charset=UTF-8 | server cloudflare   | https://www.salemcountynj.gov/legal-statement/ 
+15:32:06 | D10 NJ terms: robots.txt | OK | status 200 | bytes 6641 | type text/plain | server NA | Last-Modified Wed, 22 Dec 2021 22:11:14 GMT  | http://www.co.somerset.nj.us/robots.txt 
+15:32:06 | D10 NJ TERMS www.co.somerset.nj.us | robots.txt read (6641 bytes, 4 groups): for every client Disallow /scripts , /Scripts , /sCripts , /SCripts , /scRipts , /ScRipts , /sCRipts , /SCRipts , /scrIpts , /ScrIpts , /sCrIpts , /SCrIpts (and 164 more) | proceed 
+15:32:06 | D10 NJ Somerset County Clerk site page (read for its results link and its terms or policy link) | REFUSED: HTTP 403 refusal (no further request to www.co.somerset.nj.us in this run) | status 403 | bytes 473 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;somersetcountynj&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#47;gover | http://www.co.somerset.nj.us/government/elected-officials/county-clerk 
+15:32:07 | D10 NJ terms: robots.txt | OK | status 200 | bytes 148 | type text/plain; charset=utf-8 | server nginx/1.31.8   | http://ucnj.org/robots.txt 
+15:32:07 | D10 NJ TERMS ucnj.org | robots.txt read (148 bytes, 1 groups): for every client Disallow /wp-admin/; Allow /wp-admin/admin-ajax.php | proceed 
+15:32:08 | D10 NJ Union County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 231663 | type text/html; charset=UTF-8 | server nginx/1.31.8   | http://ucnj.org/county-clerk/ 
+15:32:09 | D10 NJ Union County Clerk terms or policy page: Public Notices | OK | status 200 | bytes 196666 | type text/html; charset=UTF-8 | server nginx/1.31.8   | https://ucnj.org/public-notices/ 
+15:32:09 | R20 PA counties needed: 64 | in the state list with a site: 64 | not in the list:  
+15:32:10 | R20 PA terms: robots.txt | OK | status 200 | bytes 50 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/robots.txt 
+15:32:10 | R20 PA TERMS adamscountypa.gov | robots.txt read (50 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:32:10 | R20 PA Adams County election office page (depth 0; read for its results source) | OK | status 200 | bytes 86295 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/departments/electionsandvoterregistration 
+15:32:11 | R20 PA Adams County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 86295 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/departments/electionsandvoterregistration 
+15:32:12 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 3619 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:32:12 GMT |  404 - Page not found $.noConflict(); .ttr_vmenu_items li.ttr_vmenu_items_parent {display:inline;} .ttr_menu_items {height:auto !important;} An error has occurr | https://www.co.armstrong.pa.us/robots.txt 
+15:32:12 | R20 PA TERMS www.co.armstrong.pa.us | no robots.txt (HTTP 404) | proceed 
+15:32:13 | R20 PA Armstrong County election office page (depth 0; read for its results source) | OK | status 200 | bytes 174271 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:32:13 GMT  | https://www.co.armstrong.pa.us/index.php/resourses-m/election-results-unofficial-m 
+15:32:14 | R20 PA Armstrong County election office page (depth 1; read for its results source) | OK | status 200 | bytes 174397 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:32:14 GMT  | https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-unofficial-depart-m 
+15:32:15 | R20 PA Armstrong County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 174271 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:32:15 GMT  | https://www.co.armstrong.pa.us/index.php/resourses-m/election-results-unofficial-m 
+15:32:16 | R20 PA Armstrong County terms or policy page: Terms of Use | OK | status 200 | bytes 150297 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:32:16 GMT  | https://www.co.armstrong.pa.us/index.php/about-m/terms-of-use-m 
+15:32:17 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server NA  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.bedfordcountypa.org/robots.txt 
+15:32:17 | R20 PA TERMS www.bedfordcountypa.org | no robots.txt (HTTP 404) | proceed 
+15:32:17 | R20 PA Bedford County election office page (depth 0; read for its results source) | OK | status 200 | bytes 55816 | type text/html; charset=UTF-8 | server NA   | https://www.bedfordcountypa.org/departments/elections/index.php 
+15:32:18 | R20 PA Bedford County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 55816 | type text/html; charset=UTF-8 | server NA   | https://www.bedfordcountypa.org/departments/elections/index.php 
+15:32:19 | R20 PA Bedford County terms or policy page: Public Notices / Bids | FAILED | status 404 | bytes 0 | type NA | server NA  |   | https://www.bedfordcountypa.org/departments/elections/departments/maintenance/public_notices.php 
+15:32:19 | R20 PA terms: robots.txt | OK | status 200 | bytes 48 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/robots.txt 
+15:32:19 | R20 PA TERMS www.berkspa.gov | robots.txt read (48 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:32:21 | R20 PA Berks County election office page (depth 0; read for its results source) | OK | status 200 | bytes 111740 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/departments/election-services 
+15:32:22 | R20 PA Berks County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 111740 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/departments/election-services 
+15:32:23 | R20 PA Berks County terms or policy page: Read full notice about L&amp;A Testing | OK | status 200 | bytes 82819 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/departments/election-services/news/announcements/logic-accuracy-testing 
+15:32:24 | R20 PA terms: robots.txt | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/robots.txt 
+15:32:24 | R20 PA TERMS www.blairco.org | no robots.txt (the address answers an HTML page) | proceed 
+15:32:24 | R20 PA Blair County election office page (depth 0; read for its results source) | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/departments/elections-voter-registration 
+15:32:25 | R20 PA Blair County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/departments/elections-voter-registration 
+15:32:26 | R20 PA Blair County terms or policy page: Terms of Use | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/departments/terms-of-use 
+15:32:26 | R20 PA terms: robots.txt | OK | status 200 | bytes 2958 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:32:26 GMT  | https://www.bradfordcountypa.gov/robots.txt 
+15:32:26 | R20 PA TERMS www.bradfordcountypa.gov | robots.txt read (2958 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:32:37 | R20 PA Bradford County election office page (depth 0; read for its results source) | OK | status 200 | bytes 94666 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:32:36 GMT  | https://www.bradfordcountypa.gov/ 
+15:32:46 | R20 PA Bradford County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 94666 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:32:36 GMT  | https://www.bradfordcountypa.gov/ 
+15:32:56 | R20 PA Bradford County terms or policy page: Disclaimer | OK | status 200 | bytes 82206 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:32:56 GMT  | https://www.bradfordcountypa.gov/disclaimer 
+15:32:57 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:32:57 GMT  | https://www.buckscounty.gov/robots.txt 
+15:32:57 | R20 PA TERMS www.buckscounty.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:33:07 | R20 PA Bucks County election office page (depth 0; read for its results source) | OK | status 200 | bytes 132216 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:33:07 GMT  | https://www.buckscounty.gov/1252/Board-of-Elections 
+15:33:17 | R20 PA Bucks County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 132216 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:33:07 GMT  | https://www.buckscounty.gov/1252/Board-of-Elections 
+15:33:27 | R20 PA Bucks County terms or policy page: Military &amp; Overseas Voters | OK | status 200 | bytes 102951 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:33:27 GMT  | https://www.buckscounty.gov/2136/Official-Notice-for-Military-and-Oversea 
+15:33:28 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.butlercountypa.gov/robots.txt 
+15:33:28 | R20 PA TERMS www.butlercountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:33:37 | R20 PA Butler County election office page (depth 0; read for its results source) | OK | status 200 | bytes 122949 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/160/Bureau-of-Elections 
+15:33:47 | R20 PA Butler County election office page (depth 1; read for its results source) | OK | status 200 | bytes 132575 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/812/Current-Election-Returns 
+15:33:58 | R20 PA Butler County election office page (depth 2; read for its results source) | OK | status 200 | bytes 398658 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/683/Archived-Election-Returns-2021---2026 
+15:34:07 | R20 PA Butler County site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 122949 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/160/Bureau-of-Elections 
+15:34:18 | R20 PA Butler County terms or policy page: 2026 UMOVA Notice (PDF) | OK | status 200 | bytes 3709741 | type application/pdf | server NA   | https://www.butlercountypa.gov/DocumentCenter/View/13747 

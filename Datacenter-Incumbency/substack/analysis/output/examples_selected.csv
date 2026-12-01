@@ -1,0 +1,7 @@
+contested_unit,unit_id,incumbent,party,projects,max_it_mw,baseline_share,share_2026,dshare,controls_dshare,defeated,lines_same,out_contested,held_incomplete,held_incomplete_district,contest_reporting_status
+contested,NM:ushouse:2,GABE VASQUEZ,DEMOCRAT,Project Jupiter (Stargate New Mexico); Meta Los Lunas,1750,52.08,58.76,6.68,6.32,FALSE,TRUE,TRUE,FALSE,FALSE,precincts fully reported 663 of 663 (PrecinctsReporting column of the export)
+contested,NM:lower:34,Ray Lara,DEMOCRAT,Project Jupiter (Stargate New Mexico),1750,,100,,,FALSE,TRUE,FALSE,FALSE,FALSE,precincts fully reported 20 of 20 (PrecinctsReporting column of the export)
+contested,TN:upper:29,RAUMESH AKBARI,DEMOCRAT,xAI Colossus 2; xAI Colossus 1,1531,100,100,,,FALSE,TRUE,FALSE,FALSE,FALSE,1 of 1 Counties Completed; Final Unofficial Results
+quiet,TX:lower:68,SPILLER,REPUBLICAN,OpenAI Stargate Shackelford (Vantage Frontier),1400,87.17,82.79,-4.39,-8.4,FALSE,TRUE,TRUE,FALSE,FALSE,"no contest-level status in the file; state: 254 of 254 counties reporting, 5303 of 5303 polling locations"
+quiet,TX:upper:31,Kevin Sparks,REPUBLICAN,Anthropic Barber Lake (Cipher); Goodnight,1006,,73.15,,-10.54,FALSE,TRUE,TRUE,FALSE,FALSE,"no contest-level status in the file; state: 254 of 254 counties reporting, 5303 of 5303 polling locations"
+quiet,TX:lower:17,GERDES,REPUBLICAN,OpenAI Stargate Milam,857,66.15,55.89,-10.26,-6.31,FALSE,TRUE,TRUE,FALSE,FALSE,"no contest-level status in the file; state: 254 of 254 counties reporting, 5303 of 5303 polling locations"

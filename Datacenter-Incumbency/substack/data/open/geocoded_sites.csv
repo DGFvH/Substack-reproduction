@@ -1,0 +1,86 @@
+site_id,query,lon,lat,method,geocoded_on
+G02,"Newnan, Coweta County, Georgia",-84.802664,33.3717966,Nominatim (OSM) match: railway / site,2026-11-02
+G03,"Twiggs County, Georgia",-83.4351636,32.6467914,Nominatim (OSM) match: county / administrative,2026-11-02
+A01,"South Houghton Road, Tucson, Pima County, Arizona",-110.7726498,32.217234,Nominatim (OSM) match: primary / primary,2026-11-02
+P02,"Keystone Trade Center, Fairless Hills, Bucks County, Pennsylvania",-74.8564446,40.178142,Nominatim (OSM) match: census / census,2026-11-02
+P03,"1125 Electron Ave, Berwick, PA 18603",-76.1435333,41.0838485,Nominatim (OSM) match: building / industrial,2026-11-02
+I01,"Franklin Township, Marion County, Indiana",-86.0172402,39.6813604,Nominatim (OSM) match: municipality / administrative,2026-11-02
+W02,"Beaver Dam, Dodge County, Wisconsin",-88.837329,43.4577692,Nominatim (OSM) match: town / administrative,2026-11-02
+N02,"Kingsboro, Edgecombe County, North Carolina",-77.6708083,35.9179335,Nominatim (OSM) match: hamlet / hamlet,2026-11-02
+E01,"1125 Electron Ave, Berwick, PA 18603",-76.1435333,41.0838485,Nominatim (OSM) match: building / industrial,2026-11-02
+O03b,13360 Miller Rd NW,-82.7390187,40.1157846,Nominatim (OSM) match: place / house,2026-11-02
+E02,"Amazon Data Services Inc, Madison Mega Site Nissan Parkway and Highway 22 Canton, Mississippi Madison County",,,no match (county centroid used),2026-11-02
+E03,"1626 County Line Road Ridgeland, Mississippi",-90.120485603023,32.399543508385,Census geocoder address match,2026-11-02
+T04,"Colorado City, Mitchell County, Texas",-100.86351,32.3930337,Nominatim (OSM) match: town / administrative,2026-11-02
+Y01a,"7725 Lake Rd, Barker, NY 14012",-78.603357217695,43.348940357577,Census geocoder address match,2026-11-02
+I02a,"55001 Larrison Blvd, New Carlisle, IN 46552",-86.460524297175,41.693774125775,Census geocoder address match,2026-11-02
+S02,"3231 Riverport Rd, Memphis, TN 38109",-90.0763831,35.0828472,Nominatim (OSM) match: secondary / secondary,2026-11-02
+S01,"5420 Tulane Rd, Memphis, TN 38109",-90.042976440198,34.9994880087,Census geocoder address match,2026-11-02
+Y01b,"7725 Lake Rd, Barker, NY 14012",-78.603357217695,43.348940357577,Census geocoder address match,2026-11-02
+E04,"1401 Meadowville Technology Parkway, Chester, VA",-77.325259396826,37.361745240614,Census geocoder address match,2026-11-02
+G01,"2205 Industrial South Rd, Dalton, GA, 30721",-84.952184746212,34.713506892783,Census geocoder address match,2026-11-02
+T02,"8171 Jim Christal Rd, Denton, TX 76207",-97.174715,33.2192732,Nominatim (OSM) match: unclassified / unclassified,2026-11-02
+E05,"9685 87th Ave SE, Ellendale, ND 58436",-98.568735689845,46.00614270139,Census geocoder address match,2026-11-02
+P01,"216 Greenfield Rd, Lancaster, PA ",-76.256089835306,40.048690305089,Census geocoder address match,2026-11-02
+N01,"155 Palmer Ln, Marble, NC 28905",-83.914091369842,35.184986531552,Census geocoder address match,2026-11-02
+K01,"1525 W 43rd St S, Muskogee, OK 74401, USA",-95.3838562,35.6969225,Nominatim (OSM) match: place / house,2026-11-02
+T03,"984 County Road 112, Afton, TX 79220",-100.867098637288,33.780638980867,Census geocoder address match,2026-11-02
+T01b,"5502 Spinks Rd, Abilene, TX 79601",-99.8009071,32.4942321,Nominatim (OSM) match: residential / residential,2026-11-02
+T05,"10001 Lima Rd, Claude, TX 79019",-101.362741,35.1081103,Nominatim (OSM) match: town / administrative,2026-11-02
+Z02b,"42575 Arcola Blvd, Sterling, VA 20166",-77.4083096,39.003685,Nominatim (OSM) match: census / census,2026-11-02
+E06,"13001 Rollins Ford Road, Bristow, VA 20136",-77.57971701769,38.782544165202,Census geocoder address match,2026-11-02
+Q02,"5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",-91.715629615019,41.921946128019,Census geocoder address match,2026-11-02
+E07,"5076 S High St, Columbus, OH 43207",-83.0039995,39.8614521,Nominatim (OSM) match: place / house,2026-11-02
+IA1,"10410 Bunge Ave, Council Bluffs, IA 51503",-95.793107634728,41.167418141276,Census geocoder address match,2026-11-02
+I02c,"6015 Adams Center Road, Fort Wayne, IN 46806",-85.057768391974,41.031166579954,Census geocoder address match,2026-11-02
+O03c,"105 Whiley Rd, Lancaster, OH 43130",-82.683111290507,39.727031372056,Census geocoder address match,2026-11-02
+E09,"5475 Cloud Ct, Lincoln, NE 68514",-96.6457832,40.907472,Nominatim (OSM) match: unclassified / unclassified,2026-11-02
+T08a,"3250 Railport Parkway, Midlothian, TX 76065",-97.0507991,32.438927,Nominatim (OSM) match: residential / residential,2026-11-02
+O03a,"1101 Beech Rd SW, New Albany, OH 43054",-82.754042,40.070051,Nominatim (OSM) match: place / house,2026-11-02
+E11,"11110 State St, Omaha, NE 68142",-96.088471406098,41.335728085545,Census geocoder address match,2026-11-02
+E12,"14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA",,,no match (county centroid used),2026-11-02
+K02,"4581 Webb St, Pryor, OK 74361",-95.3300473,36.2411721,Nominatim (OSM) match: building / yes,2026-11-02
+T08b,"330 Austin Blvd, Red Oak, TX 75154",-96.799787783078,32.529975790363,Census geocoder address match,2026-11-02
+E14,"3500 River Rd, The Dalles, OR",-121.2023887,45.6253889,Nominatim (OSM) match: tertiary / tertiary,2026-11-02
+O01,"12356 Middleton Pike, Bowling Green, OH 43402",-83.636217439419,41.45826725086,Census geocoder address match,2026-11-02
+E15,"Cheyenne, WY 82007, USA",-104.820246,41.139981,Nominatim (OSM) match: city / administrative,2026-11-02
+E16,"1275 N Community Cir, Eagle Mountain, UT 84005",,,no match (county centroid used),2026-11-02
+S03,"1 Meta Lp, Gallatin, TN 37066",-86.4475898,36.3883031,Nominatim (OSM) match: town / administrative,2026-11-02
+E17,"5400 Prosperity Dr NW, Toney, AL",,,no match (county centroid used),2026-11-02
+E18,"Holly Ridge, LA 71269",-91.6267883,32.4676421,Nominatim (OSM) match: hamlet / hamlet,2026-11-02
+I02b,"500 8th St, Jeffersonville, IN 47130, USA",-85.739096631921,38.279118096229,Census geocoder address match,2026-11-02
+E19,"601 Kuna Mora Rd, Kuna ID 83634",-116.421077193242,43.459233402117,Census geocoder address match,2026-11-02
+X02,"4250 Messenger Lp, Los Lunas, NM 87031",-106.7838267,34.8301645,Nominatim (OSM) match: building / yes,2026-11-02
+AL1,"Co Rd 42, Montgomery, AL 36105, USA",-86.363511872502,32.26499674362,Census geocoder address match,2026-11-02
+E20,"1 Community Cir, New Albany, OH 43054",,,no match (county centroid used),2026-11-02
+MN1,"1772-2396 145th St, Rosemount, MN 55068, USA",-93.057004685235,44.738819595512,Census geocoder address match,2026-11-02
+E21,"14436-14998 Fairview Rd, Springfield, NE 68059, USA",-96.147913090146,41.103572416149,Census geocoder address match,2026-11-02
+E22,"2310 Eberhardt Rd, Temple, TX 76504",-97.3600001,31.1260165,Nominatim (OSM) match: place / house,2026-11-02
+E23,"4755 NE Huffman St, Hillsboro, OR 97124",-122.931942381381,45.556953477024,Census geocoder address match,2026-11-02
+G04,"1435 Hwy 54 W, Fayetteville, GA 30214",-84.525446609061,33.445340546204,Census geocoder address match,2026-11-02
+W03,"4800 90th St, Mount Pleasant, WI 53403",-87.894853580498,42.674891499261,Census geocoder address match,2026-11-02
+E24,"14250 W Broadway Rd, Goodyear, AZ 85338",-112.3647996,33.4089905,Nominatim (OSM) match: building / yes,2026-11-02
+E25,"5855 SW Kerry St, Cumming, IA 50061",,,no match (county centroid used),2026-11-02
+E26,"3545 Wiseman Boulevard, San Antonio, TX 78251",-98.681508657437,29.473182459994,Census geocoder address match,2026-11-02
+E27,"15000 Lambda Drive, San Antonio, TX 78245",,,no match (county centroid used),2026-11-02
+Z02c,"3963 S Lincoln Ave, Vineland, New Jersey",-75.018457282871,39.428192532649,Census geocoder address match,2026-11-02
+T01,"5502 Spinks Rd, Abilene, TX 79601",-99.8009071,32.4942321,Nominatim (OSM) match: residential / residential,2026-11-02
+O02,"2300 Hallock Young Rd, Warren, OH 44481",-80.883293483213,41.143721220025,Census geocoder address match,2026-11-02
+M01,"Saline Township, Washtenaw County, Michigan",-83.8385743,42.1245153,Nominatim (OSM) match: town / administrative,2026-11-02
+T06,"Milam County, Texas",-96.9981706,30.7626867,Nominatim (OSM) match: county / administrative,2026-11-02
+X01,"Santa Teresa, Dona Ana County, New Mexico",-106.6865799,31.8700346,Nominatim (OSM) match: locality / administrative,2026-11-02
+T07,"175 Private Road 1604, Abilene, TX 79601, Shackelford County",,,no match (county centroid used),2026-11-02
+W01,"Port Washington, Ozaukee County, Wisconsin",-87.8692845,43.3885538,Nominatim (OSM) match: town / administrative,2026-11-02
+Q01,"6200 76th Ave SW, Fairfax, IA 52228",-91.751082222284,41.905594293137,Census geocoder address match,2026-11-02
+E28,"652 E Hyperscale Way, Eagle Mountain, UT 84013",-112.0342942,40.2688855,Nominatim (OSM) match: unclassified / unclassified,2026-11-02
+E29,"6000 Technology Blvd, Sandston, VA 23150",-77.24749,37.4888273,Nominatim (OSM) match: building / industrial,2026-11-02
+E30,"6030–6070 Technology Blvd, Sandston, VA 23150",,,no match (county centroid used),2026-11-02
+E31,"3525–3543 Portugee Rd, Sandston, VA 23150",,,no match (county centroid used),2026-11-02
+E32,"9590 Hornbaker Rd, Manassas, VA 20109",-77.535848480473,38.749819262609,Census geocoder address match,2026-11-02
+E33,2950 S. Litchfield Road,-112.35932850694,33.479282344597,Census geocoder address match,2026-11-02
+T09,"14720 Omicron Dr, San Antonio, TX 78245",-98.788564103486,29.416683531254,Census geocoder address match,2026-11-02
+E34,"1025 Jefferson Street NW, Atlanta, GA 30318",-84.422576064561,33.775662280728,Census geocoder address match,2026-11-02
+E08,"Kansas City, MO",-94.5781416,39.100105,Nominatim (OSM) match: city / administrative,2026-11-02
+E10,"Mesa, AZ",-111.831455,33.4151005,Nominatim (OSM) match: city / administrative,2026-11-02
+E13,"Storey County, NV",-119.5157991,39.4572167,Nominatim (OSM) match: county / administrative,2026-11-02
+Z02a,"Graniteville, Aiken County, SC",-81.8078887,33.5637483,Nominatim (OSM) match: town / town (fallback query: place and county hints),2026-11-02

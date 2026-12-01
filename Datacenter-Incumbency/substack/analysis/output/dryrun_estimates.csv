@@ -1,0 +1,19 @@
+measure,party,split,n_treated,n_controls,treated_mean_pct,control_mean_pct,estimate_pct,se_pct,ci90_low,ci90_high,descriptive_only
+incumbent share change 2022 to 2024 (dry run),pooled,all,15,35,1.0528632009969,0.0066551744629537,1.04620802653395,0.544787876882362,,,TRUE
+incumbent share change 2022 to 2024 (dry run),pooled,contested,8,19,0.943928532467717,-0.169254443867953,1.11318297633567,0.938880876339846,,,TRUE
+incumbent share change 2022 to 2024 (dry run),pooled,quiet,5,11,1.54052162925642,0.122404527690562,1.41811710156586,0.628473818216804,,,TRUE
+incumbent share change 2022 to 2024 (dry run),DEMOCRAT,all,4,11,0.753919273038614,0.249739805593469,0.504179467445145,1.48126700933121,,,TRUE
+incumbent share change 2022 to 2024 (dry run),DEMOCRAT,contested,2,6,-1.67084585563133,-0.173307947772265,-1.49753790785906,2.2649151565584,,,TRUE
+incumbent share change 2022 to 2024 (dry run),DEMOCRAT,quiet,2,5,3.17868440170855,0.672787558959203,2.50589684274935,0.146034756139291,,,TRUE
+incumbent share change 2022 to 2024 (dry run),REPUBLICAN,all,11,24,1.16157008389082,-0.0817392368572337,1.24330932074806,0.559174416397806,,,TRUE
+incumbent share change 2022 to 2024 (dry run),REPUBLICAN,contested,6,13,1.8155199951674,-0.167903275899848,1.98342327106725,0.83523512400142,,,TRUE
+incumbent share change 2022 to 2024 (dry run),REPUBLICAN,quiet,3,6,0.44841311428833,-0.244517493155198,0.692930607443528,0.80753933023394,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),pooled,all,31,90,-0.734765329726017,-0.399160581631822,-0.335604748094195,0.476990300902651,-1.14518172910095,0.473972232912557,FALSE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),pooled,contested,16,47,0.211321359719583,-0.255679282336772,0.467000642056355,0.745551847548565,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),pooled,quiet,13,38,-1.79594567605737,-0.69869448635853,-1.09725118969884,0.596438545877231,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),DEMOCRAT,all,7,20,-2.29746474227051,-1.90476993113851,-0.392694811132004,1.18430287996886,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),DEMOCRAT,contested,5,15,-1.39752076878132,-2.56059884812157,1.16307807934025,0.806187715776237,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),DEMOCRAT,quiet,2,5,-4.5473246759935,-0.265197638680854,-4.28212703731265,1.33262783701785,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),REPUBLICAN,all,24,70,-0.278978001067205,0.0399754786409617,-0.318953479708167,0.525880587389171,-1.22024524542936,0.582338286013026,FALSE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),REPUBLICAN,contested,11,32,0.942613236310902,0.792011429383593,0.15060180692731,1.03080212220435,,,TRUE
+county presidential Republican two-party share change 2016 to 2020 (dry-run placebo),REPUBLICAN,quiet,11,33,-1.29569494879625,-0.777512095027198,-0.518182853769053,0.504237414657133,,,TRUE

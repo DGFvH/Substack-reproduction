@@ -1,0 +1,9 @@
+run 20261112T160649Z | started 2026-11-12 16:06:49 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+16:06:50 | R29  TERMS archive.org | (read earlier today) robots.txt read (238 bytes, 1 groups): for every client Disallow /control/ , /report/ | proceed 
+16:06:50 | R29  terms: robots.txt | NOT REQUESTED: the host refused at 16:05:41 UTC, less than ten minutes ago | https://web.archive.org/robots.txt 
+16:06:50 | R29  TERMS web.archive.org | robots.txt not requested: the host refused at 16:05:41 UTC, less than ten minutes ago | STOP 
+16:06:50 | R29  Internet Archive Terms of Use (read before any query) | REDIRECT: HTTP 302 | https://archive.org/about/terms.php -> https://archive.org/about/terms  
+16:06:51 | R29  Internet Archive Terms of Use (read before any query) | OK | status 200 | bytes 2046 | type text/html; charset=utf-8 | server nginx/1.26.3 | Last-Modified Tue, 10 Nov 2026 17:52:52 GMT  | https://archive.org/about/terms | asked as https://archive.org/about/terms.php 
+16:06:51 | R29 Internet Archive Terms of Use: 2046 bytes | passages matching the search for automated access ( robot|automat|scrap|crawl|spider|\bbots?\b|harvest|data[- ]mining ): 0 
+16:06:51 | ROUND7 requests of this run: 3 | made 2 | refused 0 | withheld 1 | hosts stopped:  
+16:06:51 | done (R7_ONLY) in 0 minutes 

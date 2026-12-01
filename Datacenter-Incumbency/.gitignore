@@ -1,0 +1,5 @@
+.Rproj.user/
+.Rhistory
+.RData
+substack/data/cache/*
+!substack/data/cache/.gitkeep

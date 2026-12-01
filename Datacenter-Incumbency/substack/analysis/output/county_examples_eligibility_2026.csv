@@ -1,0 +1,8 @@
+st,office,counties,counties_2026,counties_2022,eligible,why,source_2026
+MI,GOVERNOR,83,83,83,TRUE,"","Michigan Department of State, vote history Election Data file (official)"
+OH,GOVERNOR,88,88,88,TRUE,"","Ohio Secretary of State, unofficial canvass workbook of 27 November"
+OK,GOVERNOR,77,77,77,TRUE,"",OpenElections Oklahoma county file (a compilation)
+AZ,GOVERNOR,15,15,15,TRUE,"","Arizona Secretary of State, Media Export (county items)"
+GA,GOVERNOR,159,159,159,TRUE,"","Georgia Secretary of State, Total Votes workbook, sheet County Results (marked official)"
+AL,GOVERNOR,67,67,67,TRUE,"","Alabama Secretary of State, election night export of 4 November"
+NC,US SENATE,100,100,100,TRUE,"","North Carolina State Board of Elections, precinct results file"

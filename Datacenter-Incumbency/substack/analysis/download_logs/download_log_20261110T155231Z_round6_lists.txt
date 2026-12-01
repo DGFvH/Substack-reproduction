@@ -1,0 +1,24 @@
+run 20261110T155231Z | started 2026-11-10 15:52:31 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: lists 
+15:52:32 | R20 NJ list page: 79399 bytes | 229 anchors 
+15:52:32 | R20 PA list page: 409473 bytes | 277 anchors 
+15:52:32 | R20 OK terms: robots.txt | OK | status 200 | bytes 64 | type text/plain;charset=iso-8859-1 | server Apache | Last-Modified Mon, 30 Sep 2024 17:12:42 GMT  | https://oklahoma.gov/robots.txt 
+15:52:32 | R20 OK TERMS oklahoma.gov | robots.txt read (64 bytes, 1 groups): for every client nothing is disallowed; Allow / | proceed 
+15:52:33 | R20 OK the state's list of county election offices | OK | status 200 | bytes 125507 | type text/html;charset=utf-8 | server Apache | Last-Modified Tue, 10 Nov 2026 15:26:48 GMT  | https://oklahoma.gov/elections/about-us/county-election-boards.html 
+15:52:33 | R20 OK list page: 125507 bytes | 97 anchors 
+15:52:33 | R20 WI list finder https://elections.wi.gov/ | not served: the host refused the script in an earlier run; not asked again 
+15:52:34 | R20 MI list finder https://www.michigan.gov/sos/elections/election-results-and-data | served, 432 anchors, 0 naming county clerks or county election boards 
+15:52:34 | R20 MI2 list finder https://mvic.sos.state.mi.us/ | not served: the host refused the script in an earlier run; not asked again 
+15:52:34 | R20 NY list finder https://elections.ny.gov/ | not served: the host refused the script in an earlier run; not asked again 
+15:52:34 | R20 OK list finder https://oklahoma.gov/elections/support.html | served, 119 anchors, 4 naming county clerks or county election boards 
+                           text
+1:       County Election Boards
+2:        County Election Board
+3:       County Election Boards
+4: County Election Board E-mail
+                                                                                   href
+1:                  https://oklahoma.gov/elections/about-us/county-election-boards.html
+2: https://oklahoma.gov/content/dam/ok/en/elections/ceb-physical-addresses/cebinfo2.pdf
+3:                                     https://www.ok.gov/elections/support/cebinfo.pdf
+4:                                  https://www.ok.gov/elections/support/ceb_email.html
+15:52:34 | ROUND6 requests of this run: 2 | made 2 | refused 0 | withheld 0 | hosts stopped:  
+15:52:34 | done (R6_ONLY) in 0 minutes 

@@ -1,0 +1,3 @@
+unit_id,treated,st,office,dist,candidate,party,votes_scored,surname,raw_counties,raw_votes,match
+WI:lower:22,TRUE,WI,STATE HOUSE,22,Paul Melotik,REPUBLICAN,17739,MELOTIK,Ozaukee Washington,17739,TRUE
+WI:lower:22,TRUE,WI,STATE HOUSE,22,Dana Glasstein,DEMOCRAT,15696,GLASSTEIN,Ozaukee Washington,15696,TRUE

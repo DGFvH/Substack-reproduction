@@ -1,0 +1,906 @@
+10:06:55 | D01 epoch_data_centers.csv present, skipped 72026 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 72026
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:55 | D02 epoch_data_center_timelines.csv present, skipped 195555 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 195555
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D05 MSD-LIVE record p147s-4h760 files endpoint status 200 | files: dummy.txt 12 
+10:06:56 | D05 official MSD-LIVE record offers no data file (only dummy.txt); using the mirror (control variable only) 
+10:06:56 | D05 mirror CSV present, skipped 189067 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 189067
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D06 MANUAL STEP (NEEDED_DATASETS N10): not fetched; the Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02). US House 2024 baselines come from D21 (House Clerk statistics) until the file is placed. 
+10:06:56 | D21 House Clerk 2024 statistics PDF present, skipped 608100 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 608100
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D22 House Clerk MemberData.xml present, skipped 557203 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 557203
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D07 2024 TX present, skipped 86387683 bytes  
+10:06:56 | D07 2024 GA present, skipped 13814945 bytes  
+10:06:56 | D07 2024 AZ present, skipped 207195876 bytes  
+10:06:56 | D07 2024 OH present, skipped 495319621 bytes  
+10:06:56 | D07 2024 PA present, skipped 53257706 bytes  
+10:06:56 | D07 2024 IN present, skipped 74492175 bytes  
+10:06:56 | D07 2024 WI present, skipped 24612589 bytes  
+10:06:56 | D07 2024 NC present, skipped 168793387 bytes  
+10:06:56 | D07 2024 MI present, skipped 74989264 bytes  
+10:06:56 | D07 2024 NY present, skipped 172737512 bytes  
+10:06:56 | D07 2024 OK present, skipped 63867188 bytes  
+10:06:56 | D07 2024 IA present, skipped 40652777 bytes  
+10:06:56 | D07 2024 NM present, skipped 46693836 bytes  
+10:06:56 | D07 2024 TN present, skipped 6830419 bytes  
+10:06:56 | D07 2024 MN present, skipped 55331260 bytes  
+10:06:56 | D07 2024 AL present, skipped 48114039 bytes  
+10:06:56 | D07 2024 SC present, skipped 70692835 bytes  
+10:06:56 | D07 2024 VA present, skipped 10036691 bytes  
+10:06:56 | D07 2024 NJ present, skipped 135017263 bytes  
+10:06:56 | D08 2022 TX present, skipped 118569402 bytes  
+10:06:56 | D08 2022 GA present, skipped 124528977 bytes  
+10:06:56 | D08a 2022 AZ present, skipped 98501432 bytes  
+10:06:56 | D08 2022 OH present, skipped 74270580 bytes  
+10:06:56 | D08 2022 PA present, skipped 25515552 bytes  
+10:06:56 | D08 2022 IN present, skipped 16651055 bytes  
+10:06:56 | D08 2022 WI present, skipped 22003007 bytes  
+10:06:56 | D08 2022 NC present, skipped 150197577 bytes  
+10:06:56 | D08 2022 MI present, skipped 2385390 bytes  
+10:06:56 | D08 2022 NY present, skipped 110130129 bytes  
+10:06:56 | D08 2022 OK present, skipped 59839644 bytes  
+10:06:56 | D08 2022 IA present, skipped 10291377 bytes  
+10:06:56 | D08 2022 NM present, skipped 47177572 bytes  
+10:06:56 | D08 2022 TN present, skipped 5166838 bytes  
+10:06:56 | D08 2022 MN present, skipped 66771927 bytes  
+10:06:56 | D08 2022 AL present, skipped 68562832 bytes  
+10:06:56 | D08a 2022 SC present, skipped 114939633 bytes  
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:06:56 | D08b 2022 STATE_precinct_general.csv (863 MB) present, skipped 863168912 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 863168912
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D08c 2022 HOUSE_precinct_general.tab (159 MB) present, skipped 159345370 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 159345370
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D09 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); not needed by the frozen specification 
+10:06:56 | D10 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); replaced by D07 (2024), D10b (2020) and D10a (2016) 
+10:06:56 | D10a 2016 president precinct (497 MB) present, skipped 497349163 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 497349163
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:06:56 | D10b VEST 2020 TX present, skipped 41108941 bytes  
+10:06:56 | D10b VEST 2020 GA present, skipped 19142749 bytes  
+10:06:56 | D10b VEST 2020 AZ present, skipped 7693676 bytes  
+10:06:56 | D10b VEST 2020 OH present, skipped 16415278 bytes  
+10:06:56 | D10b VEST 2020 PA present, skipped 20417412 bytes  
+10:06:56 | D10b VEST 2020 IN present, skipped 10993048 bytes  
+10:06:56 | D10b VEST 2020 WI present, skipped 24080515 bytes  
+10:06:56 | D10b VEST 2020 NC present, skipped 25034760 bytes  
+10:06:56 | D10b VEST 2020 MI present, skipped 7857460 bytes  
+10:06:56 | D10b VEST 2020 NY present, skipped 25178770 bytes  
+10:06:56 | D10b VEST 2020 OK present, skipped 13369918 bytes  
+10:06:56 | D10b VEST 2020 IA present, skipped 5208188 bytes  
+10:06:56 | D10b VEST 2020 NM present, skipped 13756243 bytes  
+10:06:56 | D10b VEST 2020 TN present, skipped 24734110 bytes  
+10:06:56 | D10b VEST 2020 MN present, skipped 5603399 bytes  
+10:06:56 | D10b VEST 2020 AL present, skipped 18816472 bytes  
+10:06:56 | D10b VEST 2020 SC present, skipped 11219722 bytes  
+10:06:56 | D10b VEST 2020 VA present, skipped 22509314 bytes  
+10:06:56 | D10b VEST 2020 NJ present, skipped 7996311 bytes  
+There were 19 warnings (use warnings() to see them)
+10:06:57 | D11 NC 2026 precinct zip server Last-Modified: Mon, 09 Nov 2026 20:40:43 GMT | local file: 2026-11-10 10:01:14 UTC | unchanged since the local fetch: kept 
+10:06:57 | D11 NC 2026 zip now 2127400 bytes; full-size file 
+10:06:57 | D12 nc_results_pct_20241105.zip present, skipped 3741131 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 3741131
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:06:57 | D12 nc_results_pct_20221108.zip present, skipped 2848921 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 2848921
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:06:57 | D19 no 2026 URL in substack/data/uploads/ D19 /README.txt; analysis.R reads the operator's file under uploads/ D19 / if present (NEEDED_DATASETS N09a) 
+10:06:57 | D20 operator file present in substack/data/uploads/ D20 / ( AL_statewide_export.xlsx ); read by analysis.R; the README.txt URL is its source page and is not fetched 
+10:06:57 | D24 MN 2026 media file LegislativeByDistrict server Last-Modified: Mon, 09 Nov 2026 22:48:13 GMT | local file: 2026-11-10 10:01:15 UTC | unchanged since the local fetch: kept 
+10:06:58 | D24 MN 2026 media file stsenate server Last-Modified: Mon, 09 Nov 2026 22:48:13 GMT | local file: 2026-11-10 10:01:16 UTC | unchanged since the local fetch: kept 
+10:06:59 | D24 MN 2026 media file ushouse server Last-Modified: Mon, 09 Nov 2026 22:48:12 GMT | local file: 2026-11-10 10:01:17 UTC | unchanged since the local fetch: kept 
+10:07:00 | D25 GA jurisdiction feed (election list) present, skipped 88239 bytes  
+10:07:00 | D25 GA election of 2026-11-03 in the jurisdiction feed: 11032026GeneralAndSpecialElection | November 3, 2026 - General & Special Elections | elections listed: 118 
+10:07:02 | D25 GA election feed (status, report list) OK status 200 bytes 3654  
+10:07:02 | D25 GA election feed lastUpdated of the cached copy: 2026-11-10T00:12:39.0397608Z | now: 2026-11-10T00:12:39.0397608Z | unchanged: data feed and report files kept 
+10:07:02 | D25 GA data feed (ballot items with summary results) present, skipped 1305667 bytes  
+10:07:02 | D25 GA election feed: isOfficialResults FALSE | asOf 2026-11-10T00:24:54.4052946Z | lastUpdated 2026-11-10T00:12:39.0397608Z | ballotItemCount 1 
+10:07:03 | D25 GA report file listed by the election feed: Total Votes Excel | uploadedAt NA present, skipped 490096 bytes  
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:07:03 | D27 VA jurisdiction feed (election list) present, skipped 122523 bytes  
+10:07:03 | D27 VA election of 2026-11-03 in the jurisdiction feed: 2026-November-General | 2026 November General | elections listed: 32 
+10:07:05 | D27 VA election feed (status, report list) OK status 200 bytes 10794  
+10:07:05 | D27 VA election feed lastUpdated of the cached copy: 2026-11-10T00:04:43.429866Z | now: 2026-11-10T00:04:43.429866Z | unchanged: data feed and report files kept 
+10:07:05 | D27 VA data feed (ballot items with summary results) present, skipped 1973539 bytes  
+10:07:05 | D27 VA election feed: isOfficialResults FALSE | asOf 2026-11-10T00:04:53.2682661Z | lastUpdated 2026-11-10T00:04:43.429866Z | ballotItemCount 1 
+10:07:05 | D27 VA report listed but not a results file, not fetched: EnrAbsenteeRawCSV EnrAbsenteeRawCSV_3e73bf00-761d-48f9-9632-3d5e3781763d.csv 
+10:07:05 | D27 VA report listed but not a results file, not fetched: Election Turnout Election Turnout_f1c4ae5f-8a52-429c-a5a0-2c3bdc21f18e.csv 
+10:07:06 | D27 VA report file listed by the election feed: Election Results | uploadedAt NA present, skipped 12177062 bytes  
+10:07:06 | D27 VA report listed but not a results file, not fetched: Election Change Log Report Election Change Log_1739b60f-9db8-4338-b576-adcf2144bf5a.csv 
+10:07:07 | D26 IN settings feed (version, election, certified flag) Last-Modified: Tue, 10 Nov 2026 04:05:08 GMT 
+10:07:07 | D26 IN settings feed (version, election, certified flag) OK status 200 bytes 3577  
+$status
+[1] 200
+
+$bytes
+[1] 3577
+
+$ok
+[1] TRUE
+
+$skipped
+[1] FALSE
+
+$err
+[1] ""
+
+$html
+[1] FALSE
+
+$lm
+[1] "Tue, 10 Nov 2026 04:05:08 GMT"
+
+10:07:07 | D26 IN settings: VersionType B | VersionCode 20261109_230105 | WriteTime 2026-11-09T23:05:08.39 | Certified F 
+10:07:07 | D26 IN office-category list feed (precincts reporting) Last-Modified: Tue, 10 Nov 2026 04:05:07 GMT 
+10:07:07 | D26 IN office-category list feed (precincts reporting) OK status 200 bytes 21591  
+10:07:07 | D26 IN precincts reporting: 4874 of 5067 | WriteTime 2026-11-09T23:03:35.19 
+10:07:07 | D26 IN re-fetch rule (W20): Certified F | count short: TRUE | VersionCode of the last fetch: 20261109_230105 | office feeds RE-FETCHED 
+10:07:08 | D26 IN office-category feed: US Representative Last-Modified: Tue, 10 Nov 2026 04:04:01 GMT 
+10:07:08 | D26 IN office-category feed: US Representative OK status 200 bytes 116480  
+10:07:10 | D26 IN office-category feed: State Senator Last-Modified: Tue, 10 Nov 2026 04:04:03 GMT 
+10:07:10 | D26 IN office-category feed: State Senator OK status 200 bytes 92169  
+10:07:10 | D26 IN office-category feed: State Representative Last-Modified: Tue, 10 Nov 2026 04:04:06 GMT 
+10:07:10 | D26 IN office-category feed: State Representative OK status 200 bytes 301926  
+10:07:10 | D28 SC election list feed (elections.json) present, skipped 2 bytes  
+10:07:10 | D28 SC election list feed empty or unreadable 
+10:07:10 | D28 SC election id taken from the official results page link: 127300 (https://scvotes.gov/2026-general-election-results/ links election 127300) 
+10:07:12 | D28 SC current_ver.txt (export version) Last-Modified: Fri, 06 Nov 2026 23:26:00 GMT 
+10:07:12 | D28 SC current_ver.txt (export version) OK status 200 bytes 6  
+10:07:12 | D28 SC election 127300 current_ver.txt = 386034 
+10:07:13 | D28 SC Summary CSV export reports/summary.zip (election 127300, version 386034) Last-Modified: Fri, 06 Nov 2026 23:25:29 GMT 
+10:07:13 | D28 SC Summary CSV export reports/summary.zip (election 127300, version 386034) OK status 200 bytes 13194  
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:07:13 | D29 IA election list feed (elections.json) present, skipped 143 bytes  
+10:07:13 | D29 IA election list feed: 1 elections; 2026 general: 127077 2026 General Election 
+10:07:14 | D29 IA current_ver.txt (export version) Last-Modified: Wed, 04 Nov 2026 18:25:30 GMT 
+10:07:14 | D29 IA current_ver.txt (export version) OK status 200 bytes 6  
+10:07:14 | D29 IA election 127077 current_ver.txt = 385624 
+10:07:15 | D29 IA Summary CSV export reports/summary.zip (election 127077, version 385624) Last-Modified: Wed, 04 Nov 2026 18:25:14 GMT 
+10:07:15 | D29 IA Summary CSV export reports/summary.zip (election 127077, version 385624) OK status 200 bytes 14365  
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:07:16 | D38 TX ENR data file of election 53815 (the file the results page loads) OK status 200 bytes 1648956  
+10:07:16 | D38 TX ENR data file stored as substack/data/cache/feeds_2026/tx_enr_53815.json 
+10:07:16 | D38 TX ENR data version enr/53815/117/ | counties reporting 254 of 254 | polling locations reporting 5303 of 5303 | last updated (file) Nov 04, 2026 22:48:37 
+10:07:16 | D39 AZ election status feed: not requested (W32; outside the 2026-11-04 authorisation) 
+10:07:17 | D39 AZ Media Export Last-Modified: Tue, 10 Nov 2026 04:05:55 GMT | cached copy: 2026-11-10 10:01:39 UTC | unchanged: kept 
+10:07:18 | D39 AZ Media Export JSON (the page's download link) present, skipped 72732199 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 72732199
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D39 AZ Media Export on disk: 72732199 bytes | "createdAt":"2026-11-10T04:05:52.9244882Z" | the status and completeness are read from the export's own fields by analysis.R (no feed) 
+10:07:18 | D40 NM All Results CSV export (ResultsMedia.aspx link; Media.csv) OK status 200 bytes 129331  
+10:07:18 | D40 NM All Results CSV stored as substack/data/open/nm_2026_media_all_results.csv | 648 rows, 428 races | statewide PrecinctsReporting (first row): 2204/2204 | fetched 2026-11-10 10:07:18 UTC 
+10:07:18 | D41-D55 NJ operator county files present in substack/data/uploads/N09/NJ ( 15 files: NJ_Atlantic_summary.zip, NJ_Burlington_summary.zip, NJ_Cape_May_summary.zip, NJ_Cumberland_summary.zip, NJ_Gloucester_summary.zip, NJ_Hunterdon_unofficial_results.pdf, NJ_Mercer_summary.zip, NJ_Monmouth_summary.zip, NJ_Morris_summary.zip, NJ_Ocean_summary.zip, NJ_Salem_summary.csv, NJ_Somerset_summary.zip, NJ_Sussex_countywide_summary.pdf, NJ_Union_summary.zip, NJ_Warren_unofficial_summary.pdf ); read by analysis.R; no county site is requested (not in any authorisation) 
+10:07:18 | N06 OH round 2 re-download (operator_drop/OH2_all_results.xlsx, 2026-11-06 20:13:02 UTC) against uploads/N06/OH_all_results.xlsx (2026-11-04 22:26:06 UTC): SHA-256 IDENTICAL 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 | the download URL itself still answers the Cloudflare maintenance page (TEST2026 row) 
+10:07:18 | FEEDS request log written to substack/analysis/output/feeds_2026_log.csv | 22 requests, 22 ok 
+     id state status    bytes skipped             fetched_utc
+ 1: D25    GA    200    88239    TRUE 2026-11-04 17:25:51 UTC
+ 2: D25    GA    200     3654   FALSE 2026-11-10 10:07:02 UTC
+ 3: D25    GA    200  1305667    TRUE 2026-11-10 10:01:20 UTC
+ 4: D25    GA    200   490096    TRUE 2026-11-10 10:01:21 UTC
+ 5: D27    VA    200   122523    TRUE 2026-11-04 17:25:54 UTC
+ 6: D27    VA    200    10794   FALSE 2026-11-10 10:07:05 UTC
+ 7: D27    VA    200  1973539    TRUE 2026-11-10 10:01:23 UTC
+ 8: D27    VA    200 12177062    TRUE 2026-11-10 10:01:24 UTC
+ 9: D26    IN    200     3577   FALSE 2026-11-10 10:07:07 UTC
+10: D26    IN    200    21591   FALSE 2026-11-10 10:07:07 UTC
+11: D26    IN    200   116480   FALSE 2026-11-10 10:07:08 UTC
+12: D26    IN    200    92169   FALSE 2026-11-10 10:07:10 UTC
+13: D26    IN    200   301926   FALSE 2026-11-10 10:07:10 UTC
+14: D28    SC    200        2    TRUE 2026-11-04 17:26:03 UTC
+15: D28    SC    200        6   FALSE 2026-11-10 10:07:12 UTC
+16: D28    SC    200    13194   FALSE 2026-11-10 10:07:13 UTC
+17: D29    IA    200      143    TRUE 2026-11-04 17:26:05 UTC
+18: D29    IA    200        6   FALSE 2026-11-10 10:07:14 UTC
+19: D29    IA    200    14365   FALSE 2026-11-10 10:07:15 UTC
+20: D38    TX    200  1648956   FALSE 2026-11-10 10:07:16 UTC
+21: D39    AZ    200 72732199    TRUE 2026-11-10 10:01:39 UTC
+22: D40    NM    200   129331   FALSE 2026-11-10 10:07:18 UTC
+     id state status    bytes skipped             fetched_utc
+                    last_modified
+ 1:                          <NA>
+ 2:                          <NA>
+ 3:                          <NA>
+ 4:                          <NA>
+ 5:                          <NA>
+ 6:                          <NA>
+ 7:                          <NA>
+ 8:                          <NA>
+ 9: Tue, 10 Nov 2026 04:05:08 GMT
+10: Tue, 10 Nov 2026 04:05:07 GMT
+11: Tue, 10 Nov 2026 04:04:01 GMT
+12: Tue, 10 Nov 2026 04:04:03 GMT
+13: Tue, 10 Nov 2026 04:04:06 GMT
+14:                          <NA>
+15: Fri, 06 Nov 2026 23:26:00 GMT
+16: Fri, 06 Nov 2026 23:25:29 GMT
+17:                          <NA>
+18: Wed, 04 Nov 2026 18:25:30 GMT
+19: Wed, 04 Nov 2026 18:25:14 GMT
+20:                          <NA>
+21:                          <NA>
+22:                          <NA>
+                    last_modified
+10:07:18 | D23 SC 2024 general (election 122436) current_ver.txt = 359624 
+10:07:18 | D23 SC 2024 Clarity summary.zip (converter test fixture) present, skipped 13136 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 13136
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:07:18 | D13 PA 2024 present, skipped 42907408 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 42907408
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D13 PA 2022 present, skipped 21148147 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 21148147
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D13 PA 2018 present, skipped 18192888 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 18192888
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D15 package_show present, skipped 178339 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 178339
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D15 Texas VTD per-office CSVs fetched: 204 of 204 
+10:07:18 | D16 counties present, skipped 83913260 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 83913260
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:07:18 | D16 CD119 TX present, skipped 4206499 bytes  
+10:07:18 | D16 SLDU TX present, skipped 4054985 bytes  
+10:07:18 | D16 SLDL TX present, skipped 6381619 bytes  
+10:07:18 | D16 CD119 GA present, skipped 1726911 bytes  
+10:07:18 | D16 SLDU GA present, skipped 3241250 bytes  
+10:07:18 | D16 SLDL GA present, skipped 5651555 bytes  
+10:07:18 | D16 CD119 AZ present, skipped 768937 bytes  
+10:07:18 | D16 SLDU AZ present, skipped 1410917 bytes  
+10:07:18 | D16 SLDL AZ present, skipped 1406767 bytes  
+10:07:18 | D16 CD119 OH present, skipped 851238 bytes  
+10:07:18 | D16 SLDU OH present, skipped 1202114 bytes  
+10:07:18 | D16 SLDL OH present, skipped 2034425 bytes  
+10:07:18 | D16 CD119 PA present, skipped 1222134 bytes  
+10:07:18 | D16 SLDU PA present, skipped 1852646 bytes  
+10:07:18 | D16 SLDL PA present, skipped 3867877 bytes  
+10:07:18 | D16 CD119 IN present, skipped 488813 bytes  
+10:07:18 | D16 SLDU IN present, skipped 1175643 bytes  
+10:07:18 | D16 SLDL IN present, skipped 1681173 bytes  
+10:07:18 | D16 CD119 WI present, skipped 570604 bytes  
+10:07:18 | D16 SLDU WI present, skipped 3065595 bytes  
+10:07:18 | D16 SLDL WI present, skipped 3611153 bytes  
+10:07:18 | D16 CD119 NC present, skipped 2182738 bytes  
+10:07:18 | D16 SLDU NC present, skipped 3713612 bytes  
+10:07:18 | D16 SLDL NC present, skipped 5120593 bytes  
+10:07:18 | D16 CD119 MI present, skipped 413902 bytes  
+10:07:18 | D16 SLDU MI present, skipped 657102 bytes  
+10:07:18 | D16 SLDL MI present, skipped 979246 bytes  
+10:07:18 | D16 CD119 NY present, skipped 785895 bytes  
+10:07:18 | D16 SLDU NY present, skipped 1097185 bytes  
+10:07:18 | D16 SLDL NY present, skipped 1805794 bytes  
+10:07:18 | D16 CD119 OK present, skipped 621936 bytes  
+10:07:18 | D16 SLDU OK present, skipped 1442798 bytes  
+10:07:18 | D16 SLDL OK present, skipped 1971596 bytes  
+10:07:18 | D16 CD119 IA present, skipped 458081 bytes  
+10:07:18 | D16 SLDU IA present, skipped 1209173 bytes  
+10:07:18 | D16 SLDL IA present, skipped 1586497 bytes  
+10:07:18 | D16 CD119 NM present, skipped 353500 bytes  
+10:07:18 | D16 SLDU NM present, skipped 2332538 bytes  
+10:07:18 | D16 SLDL NM present, skipped 2721645 bytes  
+10:07:18 | D16 CD119 TN present, skipped 1311975 bytes  
+10:07:18 | D16 SLDU TN present, skipped 2308814 bytes  
+10:07:18 | D16 SLDL TN present, skipped 4627679 bytes  
+10:07:18 | D16 CD119 MN present, skipped 857496 bytes  
+10:07:18 | D16 SLDU MN present, skipped 1823063 bytes  
+10:07:18 | D16 SLDL MN present, skipped 2271742 bytes  
+10:07:18 | D16 CD119 AL present, skipped 954686 bytes  
+10:07:18 | D16 SLDU AL present, skipped 1955086 bytes  
+10:07:18 | D16 SLDL AL present, skipped 3884641 bytes  
+10:07:18 | D16 CD119 SC present, skipped 1384256 bytes  
+10:07:18 | D16 SLDU SC present, skipped 2864543 bytes  
+10:07:18 | D16 SLDL SC present, skipped 3903872 bytes  
+10:07:18 | D16 CD119 VA present, skipped 1827712 bytes  
+10:07:18 | D16 SLDU VA present, skipped 3213723 bytes  
+10:07:18 | D16 SLDL VA present, skipped 5026397 bytes  
+10:07:18 | D16 CD119 NJ present, skipped 953990 bytes  
+10:07:18 | D16 SLDU NJ present, skipped 1797804 bytes  
+10:07:18 | D16 SLDL NJ present, skipped 1793748 bytes  
+There were 50 or more warnings (use warnings() to see the first 50)
+10:07:18 | D16b SLDU 2022 TX present, skipped 4012629 bytes  
+10:07:18 | D16b SLDU 2022 OH present, skipped 1219099 bytes  
+10:07:18 | D16b SLDU 2022 PA present, skipped 1831355 bytes  
+10:07:18 | D16b SLDU 2022 IN present, skipped 1163444 bytes  
+10:07:18 | D16b SLDU 2022 WI present, skipped 3497362 bytes  
+10:07:18 | D16b SLDU 2022 MI present, skipped 649488 bytes  
+10:07:18 | D16b SLDU 2022 OK present, skipped 1436308 bytes  
+10:07:18 | D16b SLDU 2022 IA present, skipped 1211404 bytes  
+10:07:18 | D16b SLDU 2022 TN present, skipped 2262711 bytes  
+10:07:18 | D16b SLDU 2022 MN present, skipped 1796441 bytes  
+10:07:18 | D16b SLDU 2022 AL present, skipped 1938082 bytes  
+There were 11 warnings (use warnings() to see them)
+10:07:18 | D16a PLACE 48 present, skipped 9717329 bytes  
+10:07:18 | D16a PLACE 13 present, skipped 5123599 bytes  
+10:07:18 | D16a PLACE 04 present, skipped 2822728 bytes  
+10:07:18 | D16a PLACE 39 present, skipped 4034133 bytes  
+10:07:18 | D16a PLACE 42 present, skipped 4571180 bytes  
+10:07:18 | D16a PLACE 18 present, skipped 2401745 bytes  
+10:07:18 | D16a PLACE 55 present, skipped 3475028 bytes  
+10:07:18 | D16a PLACE 37 present, skipped 8364840 bytes  
+10:07:18 | D16a PLACE 26 present, skipped 1478504 bytes  
+10:07:18 | D16a PLACE 36 present, skipped 3379741 bytes  
+10:07:18 | D16a PLACE 40 present, skipped 2968758 bytes  
+10:07:18 | D16a PLACE 19 present, skipped 1891815 bytes  
+10:07:18 | D16a PLACE 35 present, skipped 2364662 bytes  
+10:07:18 | D16a PLACE 47 present, skipped 5036440 bytes  
+10:07:18 | D16a PLACE 27 present, skipped 2528666 bytes  
+10:07:18 | D16a PLACE 01 present, skipped 5216042 bytes  
+10:07:18 | D16a PLACE 45 present, skipped 5198656 bytes  
+10:07:18 | D16a PLACE 51 present, skipped 3823535 bytes  
+10:07:18 | D16a PLACE 34 present, skipped 2938553 bytes  
+10:07:18 | D16a PLACE 29 present, skipped 3051094 bytes  
+10:07:18 | D16a PLACE 56 present, skipped 907761 bytes  
+10:07:18 | D16a PLACE 49 present, skipped 1640516 bytes  
+10:07:18 | D16a PLACE 32 present, skipped 838199 bytes  
+10:07:18 | D16a PLACE 38 present, skipped 537113 bytes  
+10:07:18 | D16a PLACE 41 present, skipped 2356495 bytes  
+10:07:18 | D16a PLACE 31 present, skipped 821057 bytes  
+10:07:18 | D16a PLACE 28 present, skipped 1499601 bytes  
+10:07:18 | D16a PLACE 16 present, skipped 1050383 bytes  
+10:07:18 | D16a PLACE 22 present, skipped 1939033 bytes  
+There were 29 warnings (use warnings() to see them)
+10:07:18 | D17 MANUAL STEP: CENSUS_API_KEY is not set; ACS covariates not fetched. The matching uses the baseline contest's total votes (size) and votes per square km from TIGER land area (density) as proxies. 
+10:07:18 | D56 ACS 2020-2024 5-year table B15003 present, skipped 92292840 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year table B19013 present, skipped 17917916 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year table B03002 present, skipped 83256772 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year table B01002 present, skipped 26666521 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year table B23025 present, skipped 39968046 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year table B01003 present, skipped 18313708 bytes  
+10:07:18 | D56 ACS 2020-2024 5-year geography file present, skipped 90707242 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 90707242
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+10:07:18 | D56 ACS 2020-2024 5-year table-based summary files on disk: 7 of 7; 369 MB in substack/data/cache/acs2024_5yr 
+10:07:18 | D18 Open States TX present, skipped 117106 bytes  
+10:07:18 | D18 Open States GA present, skipped 233160 bytes  
+10:07:18 | D18 Open States AZ present, skipped 86569 bytes  
+10:07:18 | D18 Open States OH present, skipped 86131 bytes  
+10:07:18 | D18 Open States PA present, skipped 265716 bytes  
+10:07:18 | D18 Open States IN present, skipped 177424 bytes  
+10:07:18 | D18 Open States WI present, skipped 147733 bytes  
+10:07:18 | D18 Open States NC present, skipped 102314 bytes  
+10:07:18 | D18 Open States MI present, skipped 98170 bytes  
+10:07:18 | D18 Open States NY present, skipped 153655 bytes  
+10:07:18 | D18 Open States OK present, skipped 79484 bytes  
+10:07:18 | D18 Open States IA present, skipped 124945 bytes  
+10:07:18 | D18 Open States NM present, skipped 63626 bytes  
+10:07:18 | D18 Open States TN present, skipped 113421 bytes  
+10:07:18 | D18 Open States MN present, skipped 116824 bytes  
+10:07:18 | D18 Open States AL present, skipped 133259 bytes  
+10:07:18 | D18 Open States SC present, skipped 116112 bytes  
+10:07:18 | D18 Open States VA present, skipped 128833 bytes  
+10:07:18 | D18 Open States NJ present, skipped 113924 bytes  
+10:07:18 | TEST Plain R download tests of official 2024 general results files (and Indiana 2022) 
+10:07:18 | D19 MN 2024 general, federal and state results by precinct (xlsx, official as of 2 Dec 2024) present, skipped 1296820 bytes  
+10:07:19 | TEST MN election results media files (2024 general, Results/MediaResult) FAILED status 200 bytes 15057 | HTML page, no file 
+10:07:19 | D20 AL 2024 general, precinct-level results (zip of per-county xls) present, skipped 985426 bytes  
+10:07:22 | TEST OK results.okelections.us 2024 general FAILED status 403 bytes 118 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>  
+10:07:22 | TEST IA electionresults.iowa.gov FAILED status 200 bytes 4440 | HTML page, no file 
+10:07:46 | TEST MI mielections.us 2024 general county results xls FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:08:09 | TEST MI mielections.us 2024 general results page FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:08:22 | TEST NM electionresults.sos.state.nm.us FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:08:26 | TEST TN sos.tn.gov election results page FAILED status 403 bytes 919 | <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1"> <TITLE>ERROR 
+10:08:29 | TEST SC scvotes ENR 2024 general summary export FAILED status 404 bytes 2616 | <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head>     <meta http-equiv="Conte 
+10:08:33 | TEST AZ apps.azsos.gov 2024 general canvass PDF FAILED status 403 bytes 5656 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:08:37 | TEST WI elections.wi.gov election results page FAILED status 403 bytes 5537 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:08:37 | TEST IN Indiana ENR historical results 2022 (page; CSV export is client-side JavaScript) FAILED status 200 bytes 74232 | HTML page, no file 
+10:08:37 | TEST IN Indiana ENR 2024 FAILED status 200 bytes 16509 | HTML page, no file 
+10:08:38 | TEST GA results.sos.ga.gov 2024 general (Enhanced Voting; per-county xlsx offered inside the app) FAILED status 200 bytes 10798 | HTML page, no file 
+10:08:41 | TEST GA Clarity 2024 general summary export FAILED status 403 bytes 146 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html>  
+10:08:41 | TEST TX sos.state.tx.us 2024 general historical results page present, skipped 954125 bytes  
+10:08:44 | TEST TX results.texas-election.com election night portal FAILED status 403 bytes 5431 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:08:48 | TEST OH ohiosos.gov 2024 official results page FAILED status 403 bytes 1253338 | <!DOCTYPE html> <html lang="en"> <head>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">     <meta nam 
+10:08:51 | TEST PA electionreturns.pa.gov Report Center FAILED status 200 bytes 88949 | HTML page, no file 
+10:08:51 | TEST NC NCSBE 2026 precinct zip (placeholder before polls open) present, skipped 2127400 bytes  
+10:08:51 | TEST summary written to substack/analysis/output/download_tests.csv 
+      id state status   bytes                                          verdict
+ 1:  D19    MN    200 1296820 file fetched: parser in analysis.R, MANIFEST row
+ 2: TEST    MN    200   15057     manual (NEEDED_DATASETS): HTML page, no file
+ 3:  D20    AL    200  985426 file fetched: parser in analysis.R, MANIFEST row
+ 4: TEST    OK    403     118                         manual (NEEDED_DATASETS)
+ 5: TEST    IA    200    4440     manual (NEEDED_DATASETS): HTML page, no file
+ 6: TEST    MI     NA       0                         manual (NEEDED_DATASETS)
+ 7: TEST    MI     NA       0                         manual (NEEDED_DATASETS)
+ 8: TEST    NM     NA       0                         manual (NEEDED_DATASETS)
+ 9: TEST    TN    403     919                         manual (NEEDED_DATASETS)
+10: TEST    SC    404    2616                         manual (NEEDED_DATASETS)
+11: TEST    AZ    403    5656                         manual (NEEDED_DATASETS)
+12: TEST    WI    403    5537                         manual (NEEDED_DATASETS)
+13: TEST    IN    200   74232     manual (NEEDED_DATASETS): HTML page, no file
+14: TEST    IN    200   16509     manual (NEEDED_DATASETS): HTML page, no file
+15: TEST    GA    200   10798     manual (NEEDED_DATASETS): HTML page, no file
+16: TEST    GA    403     146                         manual (NEEDED_DATASETS)
+17: TEST    TX    200  954125                         manual (NEEDED_DATASETS)
+18: TEST    TX    403    5431                         manual (NEEDED_DATASETS)
+19: TEST    OH    403 1253338                         manual (NEEDED_DATASETS)
+20: TEST    PA    200   88949     manual (NEEDED_DATASETS): HTML page, no file
+21: TEST    NC    200 2127400 file fetched: parser in analysis.R, MANIFEST row
+      id state status   bytes                                          verdict
+Warning messages:
+1: In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+2: In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+3: In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:08:51 | TEST2026 Plain download tests of the official 2026 general election results pages and files 
+10:08:52 | TEST2026 NC NCSBE 2026 precinct zip (D11) Last-Modified: Mon, 09 Nov 2026 20:40:43 GMT 
+10:08:52 | TEST2026 NC NCSBE 2026 precinct zip (D11) OK status 200 bytes 2127400  
+10:08:53 | TEST2026 MN SOS results site, media files page (election 201) FAILED status 200 bytes 46350 | HTML page, no file 
+10:08:54 | TEST2026 MN SOS media file stsenate.txt Last-Modified: Mon, 09 Nov 2026 22:48:13 GMT 
+10:08:54 | TEST2026 MN SOS media file stsenate.txt OK status 200 bytes 17160  
+10:08:55 | TEST2026 TX SOS Election Night Returns portal FAILED status 403 bytes 5431 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:08:57 | TEST2026 TX Capitol Data Portal package 2026_general (CKAN) FAILED status 404 bytes 165 | {"help": "https://data.capitol.texas.gov/api/3/action/help_show?name=package_show", "success": false, "error": {"message": "Not found", "__type": "Not Found Error"}} 
+10:08:58 | TEST2026 GA SOS results site (Enhanced Voting) FAILED status 200 bytes 10798 | HTML page, no file 
+10:08:59 | TEST2026 PA Election Returns Report Center FAILED status 200 bytes 88950 | HTML page, no file 
+10:09:01 | TEST2026 PA DOS election data page (bulk files) FAILED status 200 bytes 411742 | HTML page, no file 
+10:09:01 | WATCH2026 PA DOS election data page (bulk files) | page status 200 | links matching electionreturns_2026_general|erstat_2026_g|/2026-general-election/ : 0  
+10:09:02 | TEST2026 WI WEC election results page FAILED status 403 bytes 5537 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:03 | TEST2026 IA SOS election night results (Clarity List Elections application) FAILED status 200 bytes 4440 | HTML page, no file 
+10:09:05 | TEST2026 IA SOS results page FAILED status 403 bytes 5539 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:06 | TEST2026 IN Election Night Reporting (Angular application) FAILED status 200 bytes 16509 | HTML page, no file 
+10:09:07 | TEST2026 AZ SOS results site FAILED status 403 bytes 5421 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:18 | TEST2026 MI mielections.us 2026 general results page FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:09:30 | TEST2026 MI mielections.us 2026 general county data file FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:09:32 | TEST2026 MI michigan.gov SOS election results page FAILED status 404 bytes 355311 |  <!DOCTYPE html> <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]--> <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]--> <!--[if IE 8]>         <html class 
+10:09:39 | TEST2026 NM SOS results site, retired address FAILED status NA bytes 0 | Recv failure: Connection reset by peer 
+10:09:40 | TEST2026 NM SOS results site, current address (W30) FAILED status 200 bytes 55683 | HTML page, no file 
+10:09:41 | TEST2026 NM SOS results site, Media/Results Exports page FAILED status 200 bytes 44824 | HTML page, no file 
+10:09:42 | TEST2026 NY State BOE election night reporting FAILED status 403 bytes 5423 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:44 | TEST2026 NY State BOE 2026 election results page FAILED status 403 bytes 5510 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:45 | TEST2026 OK State Election Board results, .us host FAILED status 403 bytes 118 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>  
+10:09:46 | TEST2026 OK State Election Board results, .gov host (W30) FAILED status 403 bytes 118 | <html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html>  
+10:09:48 | TEST2026 OK oklahoma.gov elections results page FAILED status 404 bytes 48357 | <!DOCTYPE HTML> <html lang="en">     <head>     <meta charset="UTF-8"/> <meta name="template" content="One Column Full Width Page"/> <meta name="viewport" content="width=device-width, initial-scale=1" 
+10:09:49 | TEST2026 AL SOS election data page FAILED status 200 bytes 217435 | HTML page, no file 
+10:09:49 | WATCH2026 AL SOS election data page | page status 200 | links matching 2026[^/]*general[^/]*\.(zip|xlsx?|csv) : 0  
+10:09:50 | TEST2026 AL Election night results by contest Last-Modified: Tue, 10 Nov 2026 10:09:50 GMT 
+10:09:50 | TEST2026 AL Election night results by contest OK status 200 bytes 42196  
+10:09:51 | TEST2026 AL Election night results by contest, ecode 1001305 (the 2026 general) Last-Modified: Tue, 10 Nov 2026 10:09:22 GMT 
+10:09:51 | TEST2026 AL Election night results by contest, ecode 1001305 (the 2026 general) OK status 200 bytes 112442  
+10:09:53 | TEST2026 OH SOS election results and data FAILED status 403 bytes 1253338 | <!DOCTYPE html> <html lang="en"> <head>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">     <meta nam 
+10:09:54 | TEST2026 OH liveresults All Results download (the file the operator saved) FAILED status 403 bytes 1253339 | <!DOCTYPE html> <html lang="en"> <head>     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">     <meta nam 
+10:09:55 | TEST2026 WI WEC 2026 election results page FAILED status 403 bytes 5552 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:09:57 | TEST2026 SC SCEC results page FAILED status 200 bytes 91586 | HTML page, no file 
+10:09:58 | TEST2026 SC SCEC 2026 general election results page FAILED status 200 bytes 58928 | HTML page, no file 
+10:10:00 | TEST2026 TN SOS election results FAILED status 403 bytes 919 | <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <HTML><HEAD><META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1"> <TITLE>ERROR 
+10:10:01 | TEST2026 TN Shelby County Election Commission results (Enhanced Voting) FAILED status 200 bytes 9684 | HTML page, no file 
+10:10:02 | TEST2026 VA ELECT results page FAILED status 200 bytes 37828 | HTML page, no file 
+10:10:04 | TEST2026 VA ELECT CSV results folder FAILED status 200 bytes 5277 | HTML page, no file 
+10:10:05 | TEST2026 NJ Division of Elections results page FAILED status 200 bytes 66050 | HTML page, no file 
+10:10:06 | TEST2026 OK State Election Board, election results index (round 4) FAILED status 200 bytes 138275 | HTML page, no file 
+10:10:07 | TEST2026 OK State Election Board, November 3 2026 general election page (round 4) FAILED status 200 bytes 134096 | HTML page, no file 
+10:10:07 | WATCH2026 OK State Election Board, November 3 2026 general election page (round 4) | page status 200 | links matching \.(csv|zip|xlsx?|pdf|txt)([?#]|$) : 0  
+10:10:09 | TEST2026 PA DOS Current Elections Data page (round 4) FAILED status 200 bytes 231332 | HTML page, no file 
+10:10:09 | WATCH2026 PA DOS Current Elections Data page (round 4) | page status 200 | links matching 2026[-_ %0-9a-z]*general|general[-_ %0-9a-z]*2026 : 3 | /content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf ; https://www.pavoterservices.pa.gov/2026%20General%20Daily%20Mail%20Ballot%20Report.xlsx ; /content/dam/copapwp-pagov/en/vote/elections/1201.report.2026general.pdf 
+10:10:10 | TEST2026 PA DOS election results page (round 4) FAILED status 200 bytes 220149 | HTML page, no file 
+10:10:10 | WATCH2026 PA DOS election results page (round 4) | page status 200 | links matching 2026[^"]*\.(csv|zip|xlsx?|txt) : 0  
+10:10:11 | TEST2026 NJ Division of Elections, 2026 election information page (round 4) FAILED status 200 bytes 87504 | HTML page, no file 
+10:10:11 | WATCH2026 NJ Division of Elections, 2026 election information page (round 4) | page status 200 | links matching official-general-results-us-house : 13 | assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district1.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district2.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district3.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district4.pdf ; assets/pdf/election-results/2026/2026-official-general-results-us-house-district5.pdf 
+10:10:12 | TEST2026 NJ Division of Elections, official general results PDF of U.S. House district 2 (round 4) FAILED status 404 bytes 11444 | <!DOCTYPE html> <html lang="en"> 	<head><script src="/Sprighter-a-newly-of-my-Louer-Entermittlemaine-I" async></script><script src="/Sprighter-a-newly-of-my-Louer-Entermittlemaine-I" async></script> 	 
+10:10:13 | TEST2026 MI Michigan SOS election results and data page (round 4) FAILED status 200 bytes 424304 | HTML page, no file 
+10:10:14 | WATCH2026 MI Michigan SOS election results and data page (round 4) | page status 200 | links matching electionDate=11-3-2026|2026[^"]*general[^"]*\.(xlsx?|csv|zip|txt) : 1 | https://mvic.sos.state.mi.us/votehistory/Index?type=C&amp;electionDate=11-3-2026 
+10:10:15 | TEST2026 MI Michigan SOS vote history site, 11-3-2026 general (round 4) FAILED status 403 bytes 5656 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:10:16 | TEST2026 NY State BOE election results page (round 4) FAILED status 403 bytes 5465 | <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta nam 
+10:10:17 | WATCH2026 written to substack/analysis/output/route_watch_2026.csv 
+   state page_status links_found
+1:    PA         200           0
+2:    AL         200           0
+3:    OK         200           0
+4:    PA         200           3
+5:    PA         200           0
+6:    NJ         200          13
+7:    MI         200           1
+                                                              pattern
+1: electionreturns_2026_general|erstat_2026_g|/2026-general-election/
+2:                            2026[^/]*general[^/]*\\.(zip|xlsx?|csv)
+3:                                 \\.(csv|zip|xlsx?|pdf|txt)([?#]|$)
+4:                  2026[-_ %0-9a-z]*general|general[-_ %0-9a-z]*2026
+5:                                    2026[^"]*\\.(csv|zip|xlsx?|txt)
+6:                                  official-general-results-us-house
+7: electionDate=11-3-2026|2026[^"]*general[^"]*\\.(xlsx?|csv|zip|txt)
+10:10:17 | TEST2026 summary written to substack/analysis/output/download_tests_2026.csv 
+    state status   bytes            verdict
+ 1:    NC    200 2127400       file fetched
+ 2:    MN    200   46350 no file (see note)
+ 3:    MN    200   17160       file fetched
+ 4:    TX    403    5431 no file (see note)
+ 5:    TX    404     165 no file (see note)
+ 6:    GA    200   10798 no file (see note)
+ 7:    PA    200   88950 no file (see note)
+ 8:    PA    200  411742 no file (see note)
+ 9:    WI    403    5537 no file (see note)
+10:    IA    200    4440 no file (see note)
+11:    IA    403    5539 no file (see note)
+12:    IN    200   16509 no file (see note)
+13:    AZ    403    5421 no file (see note)
+14:    MI     NA       0 no file (see note)
+15:    MI     NA       0 no file (see note)
+16:    MI    404  355311 no file (see note)
+17:    NM     NA       0 no file (see note)
+18:    NM    200   55683 no file (see note)
+19:    NM    200   44824 no file (see note)
+20:    NY    403    5423 no file (see note)
+21:    NY    403    5510 no file (see note)
+22:    OK    403     118 no file (see note)
+23:    OK    403     118 no file (see note)
+24:    OK    404   48357 no file (see note)
+25:    AL    200  217435 no file (see note)
+26:    AL    200   42196          page only
+27:    AL    200  112442          page only
+28:    OH    403 1253338 no file (see note)
+29:    OH    403 1253339 no file (see note)
+30:    WI    403    5552 no file (see note)
+31:    SC    200   91586 no file (see note)
+32:    SC    200   58928 no file (see note)
+33:    TN    403     919 no file (see note)
+34:    TN    200    9684 no file (see note)
+35:    VA    200   37828 no file (see note)
+36:    VA    200    5277 no file (see note)
+37:    NJ    200   66050 no file (see note)
+38:    OK    200  138275 no file (see note)
+39:    OK    200  134096 no file (see note)
+40:    PA    200  231332 no file (see note)
+41:    PA    200  220149 no file (see note)
+42:    NJ    200   87504 no file (see note)
+43:    NJ    404   11444 no file (see note)
+44:    MI    200  424304 no file (see note)
+45:    MI    403    5656 no file (see note)
+46:    NY    403    5465 no file (see note)
+    state status   bytes            verdict
+                                                                                                                                                                                                                          note
+ 1:                                                                                                                                                                                                       file: fetched as D11
+ 2:                                                                                                                                                                                  page lists the media files fetched as D24
+ 3:                                                                                                                                                                                                       file: fetched as D24
+ 4:                                                                                                                                                                                            Cloudflare challenge (HTTP 403)
+ 5:                                                                                                                                                                                     no 2026 general package yet (HTTP 404)
+ 6:                                                                                       JavaScript application; its public data feed and the Total Votes report it lists are read as D25 (operator authorisation 2026-11-04)
+ 7:                                                                                                                                                                                                     robot check (HTTP 403)
+ 8:                                                                                                                                                           page reachable; 2026 general bulk file not posted (primary only)
+ 9:                                                                                                                                                                                            Cloudflare challenge (HTTP 403)
+10:                                                                      JavaScript application; its elections.json feed and the 2026 general's reports/summary.zip export are read as D29 (operator authorisation 2026-11-04)
+11:                                                                                                                                                                                                                   HTTP 403
+12:                                                                                                 JavaScript application; its settings, office-category and office feeds are read as D26 (operator authorisation 2026-11-04)
+13:                                                                                                                                                                                            Cloudflare challenge (HTTP 403)
+14:                                                                                                                                                                                connection reset by peer (again 2026-11-06)
+15:                                                                                                                                                                                      connection reset by peer (2026-11-06)
+16:                                                                                                                                                                                                      HTTP 404 (2026-11-06)
+17:                                                                                                                                                        connection reset by peer (the address the 4 November attempts used)
+18:                                                                                                                            page reachable 2026-11-06; its Media/Results Exports page lists plain CSV links, fetched as D40
+19:                                                                                                                           page reachable; All Results CSV link /resultsCSV.aspx?text=All&type=STATE&map=CTY fetched as D40
+20:                                                                                                                             Cloudflare challenge (HTTP 403, again 2026-11-06); the operator's pages of 4 November are read
+21:                                                                                                                                                                                            Cloudflare challenge (HTTP 403)
+22:                                                                                                                                                                                                HTTP 403 (again 2026-11-06)
+23:                                                                                                                                                                                    HTTP 403 Forbidden (awselb; 2026-11-06)
+24:                                                                                                                                                                                                      HTTP 404 (2026-11-06)
+25:                                                                                                                                                                      page reachable; 2026 general precinct file not posted
+26:                                                                                                                                                                  page shows Results Coming Soon; export is a form postback
+27:                                                        page reachable 2026-11-06; its Export Data link is still javascript:__doPostBack (a form postback, not a file link), so the operator's export of 4 November is read
+28:                                                                                                                                                                                                maintenance page (HTTP 403)
+29:                                                                                                                          Cloudflare maintenance page, HTTP 403 (2026-11-06); the operator's workbook of 4 November is read
+30:                                                                                                                                                                                Cloudflare challenge (HTTP 403, 2026-11-06)
+31:                                                                                                                                  page reachable; its 2026 section links https://scvotes.gov/2026-general-election-results/
+32:                                                                          page links the Clarity election 127300 (read as D28) and election-night xlsx snapshots of 3 Nov (9:30 PM to 12 AM), older than the Clarity export
+33:                                                                                                                                                                                                                   HTTP 403
+34:                                                                                                         allowed feed, not used: the treated seats' matched controls lie outside Shelby County (county-coverage test fails)
+35:                                                                                                                page reachable; the 2026 ENR (Enhanced Voting) data feed is read as D27 (operator authorisation 2026-11-04)
+36:                                                                                                                                                                                       folder reachable; years to 2023 only
+37:                                                                                                                                                                             page reachable; no 2026 general results posted
+38:                                                                                   page reachable 2026-11-10 (the address tested at rounds 1 to 3, /elections/results.html, does not exist); lists the yearly results pages
+39:                                                                              page reachable 2026-11-10; it carries the Board's notices and one link, to the results application (HTTP 403 to this client); no results file
+40:                                                         page reachable 2026-11-10; lists the 2026 general ballot-counting status report (PDF; precincts reported and mail ballots, no contest results) and no returns file
+41:                                                                                                                    page reachable 2026-11-10; its only results link is the Report Center (electionreturns.pa.gov, Imperva)
+42:                                                            page reachable 2026-11-10; the official general election results links (U.S. House by district, PDF) are prepared inside an HTML comment and are not posted yet
+43:                                                                                        HTTP 404 on 2026-11-10: the link the 2026 page prepares for the treated seat NJ-2 does not exist yet (official results in December)
+44: page reachable 2026-11-10 (the address tested at rounds 1 to 3, /sos/elections/results, does not exist); its link for the 11-3-2026 general election goes to the vote history site (next row); no results file on the page
+45:                                                                                                                Cloudflare challenge (HTTP 403) on 2026-11-10: the link the SOS page gives for the 2026 general; not passed
+46:                                                                                                                                                                              Cloudflare challenge (HTTP 403) on 2026-11-10
+                                                                                                                                                                                                                          note
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+10:10:17 | inventory: 207 files; 5225 MB total 
+                   dir                                     file   bytes
+ 1: substack/data/open          acs2024_5yr_seat_covariates.csv  716108
+ 2: substack/data/open          epoch_data_center_timelines.csv  195555
+ 3: substack/data/open                   epoch_data_centers.csv   72026
+ 4: substack/data/open                       geocoded_sites.csv   10010
+ 5: substack/data/open               house_clerk_MemberData.xml  557203
+ 6: substack/data/open           house_clerk_statistics2024.pdf  608100
+ 7: substack/data/open         im3_data_center_atlas_mirror.csv  189067
+ 8: substack/data/open                     matched_controls.csv   29407
+ 9: substack/data/open              matched_controls_prereg.csv   29228
+10: substack/data/open mn_2024_general_results_by_precinct.xlsx 1296820
+11: substack/data/open        mn_2026_LegislativeByDistrict.txt   36156
+12: substack/data/open                     mn_2026_stsenate.txt   17160
+13: substack/data/open                      mn_2026_ushouse.txt    2318
+14: substack/data/open              nc_results_pct_20221108.zip 2848921
+15: substack/data/open              nc_results_pct_20241105.zip 3741131
+16: substack/data/open            nm_2026_media_all_results.csv  129331
+17: substack/data/open                 openstates_people_al.csv  133259
+18: substack/data/open                 openstates_people_az.csv   86569
+19: substack/data/open                 openstates_people_ga.csv  233160
+20: substack/data/open                 openstates_people_ia.csv  124945
+21: substack/data/open                 openstates_people_in.csv  177424
+22: substack/data/open                 openstates_people_mi.csv   98170
+23: substack/data/open                 openstates_people_mn.csv  116824
+24: substack/data/open                 openstates_people_nc.csv  102314
+25: substack/data/open                 openstates_people_nj.csv  113924
+26: substack/data/open                 openstates_people_nm.csv   63626
+27: substack/data/open                 openstates_people_ny.csv  153655
+28: substack/data/open                 openstates_people_oh.csv   86131
+29: substack/data/open                 openstates_people_ok.csv   79484
+30: substack/data/open                 openstates_people_pa.csv  265716
+31: substack/data/open                 openstates_people_sc.csv  116112
+32: substack/data/open                 openstates_people_tn.csv  113421
+33: substack/data/open                 openstates_people_tx.csv  117106
+34: substack/data/open                 openstates_people_va.csv  128833
+35: substack/data/open                 openstates_people_wi.csv  147733
+36: substack/data/open              sc_2024_clarity_summary.zip   13136
+37: substack/data/open                        site_register.csv   42723
+38: substack/data/open                         sites_manual.csv   22705
+39: substack/data/open                       treatment_list.csv   28223
+40: substack/data/open                treatment_list_prereg.csv   27264
+                   dir                                     file   bytes
+10:10:17 | done in 3.4 minutes 

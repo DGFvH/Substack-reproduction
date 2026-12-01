@@ -1,0 +1,24 @@
+run 20261110T163726Z | started 2026-11-10 16:37:26 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: asset 
+16:37:26 | R24 hosts whose robots.txt closes them to the code under the second limit: 6 | ccclerknj.com, cumberlandcountyclerknj.gov, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:37:26 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:37:26 | R24 record written: output/second_limit_2026.csv | 6 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 8 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                          host             agents_named robots_requests_sent
+1:               ccclerknj.com anthropic-ai, claude-web                    1
+2: cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3:  www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+4:       www.salemcountynj.gov anthropic-ai, claude-web                    1
+5:    www.sullivancountypa.gov             anthropic-ai                    1
+6:      www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  3                 2
+4:                  1                 0
+5:                  1                 0
+6:                  2                 0
+16:37:26 | D79 MI Washtenaw the 2026 tab of https://www.washtenaw.org/election-results names one content item ( pdf ): fdc949df-cbad-43a6-82ef-4bf4564c44a9 | asset address as the page's own asset links are built: https://mi-washtenawcounty2.civicplus.pro/asset/fdc949df-cbad-43a6-82ef-4bf4564c44a9 
+16:37:27 | D79 MI terms: robots.txt | OK | status 200 | bytes 85 | type text/plain; charset=utf-8 | server evolve   | https://mi-washtenawcounty2.civicplus.pro/robots.txt 
+16:37:27 | D79 MI TERMS mi-washtenawcounty2.civicplus.pro | robots.txt read (85 bytes, 1 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 
+16:37:27 | D79 MI Washtenaw County: the document of the 2026 tab of the county's Election Results page | NOT REQUESTED: robots.txt of mi-washtenawcounty2.civicplus.pro disallows this path for every client | https://mi-washtenawcounty2.civicplus.pro/asset/fdc949df-cbad-43a6-82ef-4bf4564c44a9 
+16:37:27 | ROUND6 requests of this run: 2 | made 1 | refused 0 | withheld 1 | hosts stopped:  
+16:37:27 | done (R6_ONLY) in 0 minutes 

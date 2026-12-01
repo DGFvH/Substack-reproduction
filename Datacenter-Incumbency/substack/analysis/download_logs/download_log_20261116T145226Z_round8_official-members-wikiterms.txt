@@ -1,0 +1,114 @@
+run 20261116T145226Z | started 2026-11-16 14:52:26 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+14:52:27 | R33 OK TERMS oklahoma.gov | (read earlier today) robots.txt read (64 bytes, 1 groups): for every client nothing is disallowed; Allow / | proceed 
+14:52:27 | R33 OK official page, looked at again: State Election Board, election results index | OK | status 200 | bytes 138127 | type text/html;charset=utf-8 | server Apache | Last-Modified Mon, 16 Nov 2026 14:21:07 GMT  | https://oklahoma.gov/elections/elections-results/election-results.html  
+14:52:27 | R33 OK State Election Board, election results index | bytes 138127 | anchors 120 | links that speak of 2026 results, a canvass or a certification, or name a data file: 1 | of those, not in the record of 12 November: 0 | the page text says 'certif': FALSE | 'official results': FALSE 
+14:52:28 | R33 OK official page, looked at again: State Election Board, November 3 2026 general election page | OK | status 200 | bytes 130718 | type text/html;charset=utf-8 | server Apache | Last-Modified Mon, 16 Nov 2026 14:05:32 GMT  | https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html  
+14:52:28 | R33 OK State Election Board, November 3 2026 general election page | bytes 130718 | anchors 97 | links that speak of 2026 results, a canvass or a certification, or name a data file: 5 | of those, not in the record of 12 November: 1 | the page text says 'certif': FALSE | 'official results': TRUE 
+                                                                     text
+1: Review of Results Reporting Issues (Cleveland County and Comanche Coun
+                                                                                                                           href
+1: https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
+14:52:28 | R33 PA TERMS www.pa.gov | (read earlier today) robots.txt read (1208 bytes, 1 groups): for every client Disallow /form/ksca-form/ksca.html , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/directives-and-guidance/archived/ , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/ | proceed 
+14:52:28 | R33 PA official page, looked at again: Department of State, elections data page | OK | status 200 | bytes 231365 | type text/html;charset=utf-8 | server NA | Last-Modified Mon, 16 Nov 2026 14:51:42 GMT  | https://www.pa.gov/agencies/vote/elections/elections-data  
+14:52:29 | R33 PA Department of State, elections data page | bytes 231365 | anchors 172 | links that speak of 2026 results, a canvass or a certification, or name a data file: 4 | of those, not in the record of 12 November: 0 | the page text says 'certif': TRUE | 'official results': TRUE 
+14:52:29 | R33 PA official page, looked at again: Department of State, election results page | OK | status 200 | bytes 220149 | type text/html;charset=utf-8 | server NA | Last-Modified Mon, 16 Nov 2026 14:51:44 GMT  | https://www.pa.gov/agencies/vote/elections/election-results  
+14:52:29 | R33 PA Department of State, election results page | bytes 220149 | anchors 165 | links that speak of 2026 results, a canvass or a certification, or name a data file: 1 | of those, not in the record of 12 November: 0 | the page text says 'certif': TRUE | 'official results': FALSE 
+14:52:29 | R33 MI TERMS www.michigan.gov | (read earlier today) robots.txt read (6962 bytes, 12 groups): for every client Disallow /rss/ , /podcast/ , /emichigan/ , /minewswire/ | proceed 
+14:52:30 | R33 MI official page, looked at again: Department of State, election results and data page | OK | status 200 | bytes 424504 | type text/html; charset=utf-8 | server NA   | https://www.michigan.gov/sos/elections/election-results-and-data  
+14:52:31 | R33 MI Department of State, election results and data page | bytes 424504 | anchors 432 | links that speak of 2026 results, a canvass or a certification, or name a data file: 16 | of those, not in the record of 12 November: 0 | the page text says 'certif': FALSE | 'official results': FALSE 
+14:52:31 | R33 OK official page, looked at again: State Election Board, 2026 election results (the results archive page of the year; the index page's own link) | OK | status 200 | bytes 126804 | type text/html;charset=utf-8 | server Apache | Last-Modified Mon, 16 Nov 2026 14:52:31 GMT  | https://oklahoma.gov/elections/elections-results/election-results/2026-election-results.html  
+14:52:31 | R33 OK State Election Board, 2026 election results (the results archive page of the year; the index page's own link) | bytes 126804 | anchors 101 | links that speak of 2026 results, a canvass or a certification, or name a data file: 6 | of those, not in the record of 12 November: 6 | the page text says 'certif': FALSE | 'official results': FALSE 
+          text
+1:  November 3
+2:   August 25
+3:     June 16
+4:     April 7
+5: February 10
+6:  January 13
+                                                                                                                                                 href
+1:                             https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html
+2:                        https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/august-runoff-primary-election.html
+3:                                 https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/june-primary-election.html
+4:                https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/april-board-education-general-election.html
+5: https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/february-board-of-education-primary-special-elections.html
+6:                              https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/january-special-election.html
+14:52:31 | R33 MI official page, looked at again: Board of State Canvassers page (the results and data page's own link) | OK | status 200 | bytes 398711 | type text/html; charset=utf-8 | server NA   | https://www.michigan.gov/sos/elections/bsc  
+14:52:32 | R33 MI Board of State Canvassers page (the results and data page's own link) | bytes 398711 | anchors 323 | links that speak of 2026 results, a canvass or a certification, or name a data file: 9 | of those, not in the record of 12 November: 7 | the page text says 'certif': TRUE | 'official results': FALSE 
+                                                                     text
+1: Recall Process Manual: Filing and Canvassing Recall Petitions in Michi
+2:                             Board of State Canvassers procedural rules
+3: Reasons for Recall filed with the Board of State Canvassers: 2019-2026
+4:        Sampling procedure for canvassing petitions - updated Nov. 2023
+5:                              Board of State Canvassers YouTube channel
+6:                                           MDOS-Canvassers@Michigan.gov
+7:            Sign up for Board of State Canvassers updates from the SOS!
+                                                                                                                                                     href
+1: https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/Recall-Process-Manual-Filing-and-Canvassing-Recall-Petitions-in-Michigan.p
+2:                          https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20168.841%20to%20R%20168.846.pdf&ReturnHTML=True
+3: https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/Reasons-for-Recall.pdf?rev=76aca8d0a3c649058bd878d73a803acf&hash=37C186933
+4: https://www.michigan.gov/sos/-/media/Project/Websites/sos/BSC-Announcements/Sampling-procedure.pdf?rev=5f11edaa19304b76a3282c4deec5f048&hash=DA774EF79
+5:                                                                               https://www.youtube.com/playlist?list=PLeyRQ8IgEZlbt7qj2VzcP4CJC-1uqmsT2
+6:                                                                             https://www.michigan.gov/sos/elections/mailto:MDOS-Canvassers@Michigan.gov
+7:                                                                         https://public.govdelivery.com/accounts/MISOS/subscriber/new?topic_id=MISOS_60
+14:52:32 | R33 written: output/official_pages_round8_2026.csv 
+14:52:33 | R34 US terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server NA  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://clerk.house.gov/robots.txt  
+14:52:33 | R34 US TERMS clerk.house.gov | no robots.txt (HTTP 404) | proceed 
+14:52:33 | R34 US members-elect search: Clerk of the U.S. House, front page | OK | status 200 | bytes 100517 | type text/html; charset=utf-8 | server NA   | https://clerk.house.gov/  
+14:52:33 | R34 US Clerk of the U.S. House, front page | bytes 100517 | anchors 127 | links that speak of members-elect: 1 | passages in the page text: 0 
+                      text
+1: 120th Congress Nominees
+                                                                        href
+1: https://clerk.house.gov/member_info/electionInfo/2026/120-nominations.pdf
+14:52:34 | R34 US members-elect search: Clerk of the U.S. House, Members page | OK | status 200 | bytes 97350 | type text/html; charset=utf-8 | server NA   | https://clerk.house.gov/Members  
+14:52:35 | R34 US Clerk of the U.S. House, Members page | bytes 97350 | anchors 121 | links that speak of members-elect: 1 | passages in the page text: 0 
+                      text
+1: 120th Congress Nominees
+                                                                        href
+1: https://clerk.house.gov/member_info/electionInfo/2026/120-nominations.pdf
+14:52:35 | R34 PA terms: robots.txt | OK | status 200 | bytes 284 | type text/plain | server NA | Last-Modified Wed, 06 Mar 2024 17:18:25 GMT  | https://www.palegis.us/robots.txt  
+14:52:35 | R34 PA TERMS www.palegis.us | robots.txt read (284 bytes, 1 groups): for every client nothing is disallowed | proceed 
+14:52:36 | R34 PA members-elect search: Pennsylvania General Assembly, front page | OK | status 200 | bytes 63644 | type text/html;charset=UTF-8 | server NA   | https://www.palegis.us/  
+14:52:36 | R34 PA Pennsylvania General Assembly, front page | bytes 63644 | anchors 112 | links that speak of members-elect: 0 | passages in the page text: 0 
+14:52:46 | R34 WI terms: robots.txt | REFUSED: no response (connection error) (no further request to legis.wisconsin.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://legis.wisconsin.gov/robots.txt  
+14:52:46 | R34 WI TERMS legis.wisconsin.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+14:52:46 | R34 WI Wisconsin State Legislature, front page | not read: the host answered the robots.txt request with a refusal: no response (connection error) 
+14:52:46 | R34 MI terms: robots.txt | REFUSED: no response (connection error) (no further request to www.house.mi.gov in this run) | status NA | bytes 0 | type NA | server NA  | SSL peer certificate or SSH remote key was not OK: [www.house.mi.gov] SSL certificate problem: unable to get local issuer certificate  | https://www.house.mi.gov/robots.txt  
+14:52:46 | R34 MI TERMS www.house.mi.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+14:52:46 | R34 MI Michigan House of Representatives, front page | not read: the host answered the robots.txt request with a refusal: no response (connection error) 
+14:52:47 | R34 MI terms: robots.txt | OK | status 200 | bytes 80 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Fri, 30 Oct 2026 01:09:52 GMT  | https://senate.michigan.gov/robots.txt  
+14:52:47 | R34 MI TERMS senate.michigan.gov | robots.txt read (80 bytes, 1 groups): for every client Disallow /search | proceed 
+14:52:47 | R34 MI members-elect search: Michigan Senate, front page | OK | status 200 | bytes 40602 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://senate.michigan.gov/  
+14:52:47 | R34 MI Michigan Senate, front page | bytes 40602 | anchors 86 | links that speak of members-elect: 0 | passages in the page text: 1 
+upper chamber of the Michigan Legislature, consisting of 38 members elected by the qualified electors of districts having approximate
+14:52:48 | R34 OK terms: robots.txt | FAILED | status 404 | bytes 7692 | type text/html; charset=utf-8 | server Vercel  |  :root{ --ig-h1-global-font-weight: 600; --ig-h1-global-font-size: 5rem; --ig-h1-global-font-line-height: normal; --ig-h1-global-font-letter-spacing: -0.01em; - | https://www.okhouse.gov/robots.txt  
+14:52:48 | R34 OK TERMS www.okhouse.gov | no robots.txt (HTTP 404) | proceed 
+14:52:49 | R34 OK members-elect search: Oklahoma House of Representatives, front page | OK | status 200 | bytes 123264 | type text/html; charset=utf-8 | server Vercel   | https://www.okhouse.gov/  
+14:52:49 | R34 OK Oklahoma House of Representatives, front page | bytes 123264 | anchors 14 | links that speak of members-elect: 0 | passages in the page text: 0 
+14:52:49 | R34 NY terms: robots.txt | OK | status 200 | bytes 31 | type text/plain; charset=iso-8859-1 | server Apache | Last-Modified Mon, 14 Aug 2023 15:40:20 GMT  | https://nyassembly.gov/robots.txt  
+14:52:49 | R34 NY TERMS nyassembly.gov | robots.txt read (31 bytes, 1 groups): for every client nothing is disallowed | proceed 
+14:52:50 | R34 NY members-elect search: New York State Assembly, front page | OK | status 200 | bytes 31684 | type text/html; charset=utf-8 | server Apache   | https://nyassembly.gov/  
+14:52:50 | R34 NY New York State Assembly, front page | bytes 31684 | anchors 65 | links that speak of members-elect: 0 | passages in the page text: 0 
+14:52:51 | R34 NY terms: robots.txt | REFUSED: Cloudflare challenge (header cf-mitigated: challenge) (no further request to www.nysenate.gov in this run) | status 403 | bytes 5511 | type text/html; charset=UTF-8 | server cloudflare  |  Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst | https://www.nysenate.gov/robots.txt  
+14:52:51 | R34 NY TERMS www.nysenate.gov | the host answered the robots.txt request with a refusal: Cloudflare challenge (header cf-mitigated: challenge) | STOP 
+14:52:51 | R34 NY New York State Senate, front page | not read: the host answered the robots.txt request with a refusal: Cloudflare challenge (header cf-mitigated: challenge) 
+14:52:51 | R34 written: output/members_elect_search_2026.csv 
+14:52:51 | D89  terms: robots.txt | OK | status 200 | bytes 28275 | type text/plain; charset=utf-8 | server ATS/9.2.16 | Last-Modified Fri, 30 Oct 2026 13:58:26 GMT  | https://en.wikipedia.org/robots.txt  
+14:52:51 | D89  TERMS en.wikipedia.org | robots.txt read (28275 bytes, 34 groups): for every client Disallow /w/ , /api/ , /trap/ , /wiki/Special: , /wiki/Spezial: , /wiki/Spesial: , /wiki/Special%3A , /wiki/Spezial%3A , /wiki/Spesial%3A , /wiki/%D8%AE%D8%A7%D8%B5:Search , /wiki/%D8%AE%D8%A7%D8%B5%3ASearch , /wiki/Wikipedia:L%C3%B6schkandidaten/ (and 416 more); Allow /w/api.php?action=mobileview& , /w/load.php? , /api/rest_v1/?doc , /w/rest.php/site/v1/sitemap | proceed 
+14:52:51 | D89  terms: robots.txt | REDIRECT: HTTP 301 | https://api.wikimedia.org/robots.txt -> https://www.mediawiki.org/wiki/Wikimedia_APIs | another host: guarded before it is asked 
+14:52:52 | D89  terms: robots.txt | OK | status 200 | bytes 15254 | type text/plain; charset=utf-8 | server ATS/9.2.16 | Last-Modified Fri, 30 Oct 2026 13:58:26 GMT  | https://www.mediawiki.org/robots.txt  
+14:52:52 | D89  TERMS www.mediawiki.org | robots.txt read (15254 bytes, 34 groups): for every client Disallow /w/ , /api/ , /trap/ , /wiki/Special: , /wiki/Spezial: , /wiki/Spesial: , /wiki/Special%3A , /wiki/Spezial%3A , /wiki/Spesial%3A , /wiki/%D8%AE%D8%A7%D8%B5:Search , /wiki/%D8%AE%D8%A7%D8%B5%3ASearch , /wiki/Wikipedia:L%C3%B6schkandidaten/ (and 188 more); Allow /w/api.php?action=mobileview& , /w/load.php? , /api/rest_v1/?doc , /w/rest.php/site/v1/sitemap | proceed 
+14:52:52 | D89  terms: robots.txt | OK | status 200 | bytes 83587 | type text/html; charset=UTF-8 | server ATS/9.2.16 | Last-Modified Sun, 01 Nov 2026 08:05:40 GMT  | https://www.mediawiki.org/wiki/Wikimedia_APIs | asked as https://api.wikimedia.org/robots.txt 
+14:52:52 | D89  TERMS api.wikimedia.org | no robots.txt (the address answers an HTML page) | proceed 
+14:52:52 | D89  terms: robots.txt | OK | status 200 | bytes 15261 | type text/plain; charset=utf-8 | server mw-web.codfw.main-6f5b8dc869-j5q5t | Last-Modified Fri, 30 Oct 2026 13:58:26 GMT  | https://foundation.wikimedia.org/robots.txt  
+14:52:53 | D89  TERMS foundation.wikimedia.org | robots.txt read (15261 bytes, 34 groups): for every client Disallow /w/ , /api/ , /trap/ , /wiki/Special: , /wiki/Spezial: , /wiki/Spesial: , /wiki/Special%3A , /wiki/Spezial%3A , /wiki/Spesial%3A , /wiki/%D8%AE%D8%A7%D8%B5:Search , /wiki/%D8%AE%D8%A7%D8%B5%3ASearch , /wiki/Wikipedia:L%C3%B6schkandidaten/ (and 188 more); Allow /w/api.php?action=mobileview& , /w/load.php? , /api/rest_v1/?doc , /w/rest.php/site/v1/sitemap | proceed 
+14:52:53 | D89  Wikimedia terms: Wikimedia Foundation Terms of Use | OK | status 200 | bytes 153091 | type text/html; charset=UTF-8 | server mw-web.codfw.main-6f5b8dc869-f729x | Last-Modified Mon, 16 Nov 2026 13:52:53 GMT  | https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use  
+14:52:55 | D89 Wikimedia Foundation Terms of Use | bytes 153091 | text characters 52683 | passages on automated access or the client string: 1 
+14:52:55 | D89  Wikimedia terms: Wikimedia Foundation User-Agent policy | OK | status 200 | bytes 100213 | type text/html; charset=UTF-8 | server mw-web.codfw.main-6f5b8dc869-t5ks5 | Last-Modified Mon, 16 Nov 2026 13:52:55 GMT  | https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy  
+14:52:55 | D89 Wikimedia Foundation User-Agent policy | bytes 100213 | text characters 10437 | passages on automated access or the client string: 30 
+14:52:55 | D89  Wikimedia terms: MediaWiki API etiquette | OK | status 200 | bytes 95898 | type text/html; charset=UTF-8 | server mw-web.codfw.main-5757f89b77-nm72k | Last-Modified Thu, 12 Nov 2026 12:52:43 GMT  | https://www.mediawiki.org/wiki/API:Etiquette  
+14:52:55 | D89 MediaWiki API etiquette | bytes 95898 | text characters 9231 | passages on automated access or the client string: 17 
+14:52:56 | D89  Wikimedia terms: Wikimedia APIs access policy | OK | status 200 | bytes 64332 | type text/html; charset=UTF-8 | server mw-web.codfw.main-746d74d64f-l5jpx | Last-Modified Mon, 02 Nov 2026 13:18:56 GMT  | https://www.mediawiki.org/wiki/Wikimedia_APIs/Access_policy  
+14:52:56 | D89 Wikimedia APIs access policy | bytes 64332 | text characters 3436 | passages on automated access or the client string: 9 
+14:52:56 | D89 written: output/wiki_terms_2026.csv 
+14:52:56 | ROUND8 requests of this run: 30 | made 30 | refused 3 | withheld 0 | hosts stopped: legis.wisconsin.gov, www.house.mi.gov, www.nysenate.gov 
+14:52:56 | done (R8_ONLY) in 0.5 minutes 

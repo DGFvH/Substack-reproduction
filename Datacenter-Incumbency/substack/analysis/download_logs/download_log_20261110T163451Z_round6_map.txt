@@ -1,0 +1,38 @@
+run 20261110T163451Z | started 2026-11-10 16:34:51 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map 
+16:34:52 | R24 hosts whose robots.txt closes them to the code under the second limit: 6 | ccclerknj.com, cumberlandcountyclerknj.gov, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:34:52 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:34:52 | R24 record written: output/second_limit_2026.csv | 6 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 8 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                          host             agents_named robots_requests_sent
+1:               ccclerknj.com anthropic-ai, claude-web                    1
+2: cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3:  www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+4:       www.salemcountynj.gov anthropic-ai, claude-web                    1
+5:    www.sullivancountypa.gov             anthropic-ai                    1
+6:      www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  3                 2
+4:                  1                 0
+5:                  1                 0
+6:                  2                 0
+16:34:52 | R20 MI counties needed: 21 | in the state list with a site: 2 | not in the list: Lenawee, Monroe, Oakland, Wayne, Saginaw, Van Buren, Clinton, Ingham, Shiawassee, Kent, Muskegon, Ottawa, Allegan, Berrien, Calhoun, Bay, Genesee, Midland, Tuscola 
+16:34:53 | R20 MI terms: robots.txt | OK | status 200 | bytes 452 | type text/plain; charset=utf-8 | server cloudflare   | https://www.washtenaw.org/robots.txt 
+16:34:53 | R20 MI TERMS www.washtenaw.org | robots.txt read (452 bytes, 5 groups): for every client nothing is disallowed; Crawl-delay 20 (kept) | proceed 
+16:35:13 | R20 MI Washtenaw County election office page (depth 0; read for its results source) | OK | status 200 | bytes 297065 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Mon, 09 Nov 2026 21:08:23 GMT  | https://www.washtenaw.org/304/Elections 
+16:35:13 | R20 MI terms: robots.txt | REFUSED: Cloudflare challenge page (no further request to www.kalcounty.gov in this run) | status 403 | bytes 4552 | type text/html; charset=UTF-8 | server cloudflare  |  Attention Required! | Cloudflare body{margin:0;padding:0} if (!navigator.cookieEnabled) { window.addEventListener('DOMContentLoaded', function () { var cookieE | https://www.kalcounty.gov/robots.txt 
+16:35:13 | R20 MI TERMS www.kalcounty.gov | the host answered the robots.txt request with a refusal: Cloudflare challenge page | STOP 
+16:35:13 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 66 counties 
+   state                                           kind  N
+1:    MI           county site not served to the script  1
+2:    MI no results source recognised on the pages read  1
+3:    PA            another results application or page  9
+4:    PA         results file linked on the county page 15
+5:    PA no results source recognised on the pages read 14
+6:    PA           LiveVoterTurnout results application  3
+7:    PA           county site not served to the script 14
+8:    PA                    Clarity results application  6
+9:    PA                  closed under the second limit  3
+16:35:14 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 63 sites | 9 with a passage that matches the search 
+16:35:14 | ROUND6 requests of this run: 3 | made 3 | refused 1 | withheld 0 | hosts stopped: www.kalcounty.gov 
+16:35:14 | done (R6_ONLY) in 0.4 minutes 

@@ -1,0 +1,14 @@
+run 20261112T160730Z | started 2026-11-12 16:07:30 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+16:07:30 | R29  TERMS archive.org | (read earlier today) robots.txt read (238 bytes, 1 groups): for every client Disallow /control/ , /report/ | proceed 
+16:07:31 | R29  Internet Archive, Wayback Machine APIs documentation page | OK | status 200 | bytes 144059 | type text/html; charset=UTF-8 | server nginx/1.26.3   | https://archive.org/help/wayback_api.php  
+16:07:31 | R29 Wayback API documentation page: 144059 bytes | text characters: 5951 | passages matching the search for automated access: 0 | names the availability interface: TRUE | names the CDX server: TRUE 
+Wayback Machine APIs | Internet Archive Skip to main content Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Hamburger icon An icon used to represent a menu that can be
+toggled by interacting with this icon. Internet Archive logo A line drawing of the Internet Archive headquarters building fa<U+00E7>ade. Web icon An illustration of a computer application window Wayback
+Machine Texts icon An illustration of an open book. Texts Video icon An illustration of two cells of a film strip. Video Audio icon An illustration of an audio speaker. Audio Software icon An
+illustration of a 3.5" floppy disk. Software Images icon An illustration of two photographs. Images Donate icon An illustration of a heart shape Donate Ellipses icon An illustration of text ellipses.
+More Donate icon An illustration of a heart shape "Donate to the archive" User icon An illustration of a person's head and chest. Sign up | Log in Upload icon An illustration of a horizontal line
+over an up pointing arrow. Upload Search icon An illustration of a magnifying glass. Internet Archive Audio Live Music Archive Librivox Free Audio Featured All Audio Grateful Dead Netlabels Old Time
+Radio 78 RPMs and Cylinder Recordings Top Audio Books & Poetry Computers, Technology and Science Music, Arts & Culture News & Public Affairs Spirituality & Religion Podcasts Radio News Archive Images
+Metropolitan Museum Cleveland Museum of Art Featured All Images Flickr Commons Occupy Wall Street Flickr Cover Art USGS
+16:07:31 | ROUND7 requests of this run: 1 | made 1 | refused 0 | withheld 0 | hosts stopped:  
+16:07:31 | done (R7_ONLY) in 0 minutes 

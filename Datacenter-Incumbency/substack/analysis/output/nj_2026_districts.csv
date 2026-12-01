@@ -1,0 +1,12 @@
+dist,n_expected,n_present,missing,all_counties_present,units_reporting,units_total,all_finite,all_reporting,complete,detail
+1,3,2,FIPS 34007,FALSE,198,200,TRUE,FALSE,FALSE,Burlington 28 of 30; Gloucester 170 of 170
+2,6,6,"",TRUE,503,503,FALSE,FALSE,FALSE,"Atlantic 145 of 145; Cape May 127 of 127; Cumberland 92 of 92; Gloucester 59 of 59; Ocean 80 of 80; Salem 43 reported, no total stated"
+3,3,3,"",TRUE,612,654,TRUE,FALSE,FALSE,Burlington 373 of 415; Mercer 115 of 115; Monmouth 124 of 124
+4,2,2,"",TRUE,529,529,TRUE,TRUE,TRUE,Monmouth 189 of 189; Ocean 340 of 340
+5,3,1,FIPS 34003; FIPS 34031,FALSE,119,119,TRUE,TRUE,FALSE,Sussex 119 of 119
+6,2,1,FIPS 34023,FALSE,172,172,TRUE,TRUE,FALSE,Monmouth 172 of 172
+7,6,6,"",TRUE,526,644,FALSE,FALSE,FALSE,Hunterdon 0 of 117; Morris 93 of 94; Somerset 133 of 133; Sussex 119 of 119; Union 181 of 181; Warren no reporting line
+8,3,1,FIPS 34013; FIPS 34017,FALSE,62,62,TRUE,TRUE,FALSE,Union 62 of 62
+10,3,1,FIPS 34013; FIPS 34017,FALSE,157,157,TRUE,TRUE,FALSE,Union 157 of 157
+11,3,1,FIPS 34013; FIPS 34031,FALSE,305,306,TRUE,FALSE,FALSE,Morris 305 of 306
+12,4,3,FIPS 34023,FALSE,302,302,TRUE,TRUE,FALSE,Mercer 134 of 134; Somerset 134 of 134; Union 34 of 34

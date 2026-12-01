@@ -1,0 +1,10 @@
+state,body,what,page,page_status,page_bytes,anchors,text,href,page_text_says,note,read_utc
+US,US House,"Clerk of the U.S. House, front page",https://clerk.house.gov/,200,100517,127,120th Congress Nominees,https://clerk.house.gov/member_info/electionInfo/2026/120-nominations.pdf,"","",2026-11-16 14:52:33 UTC
+US,US House,"Clerk of the U.S. House, Members page",https://clerk.house.gov/Members,200,97350,121,120th Congress Nominees,https://clerk.house.gov/member_info/electionInfo/2026/120-nominations.pdf,"","",2026-11-16 14:52:35 UTC
+PA,House and Senate,"Pennsylvania General Assembly, front page",https://www.palegis.us/,200,63644,112,"","","",no link that speaks of members-elect,2026-11-16 14:52:36 UTC
+WI,Assembly and Senate,"Wisconsin State Legislature, front page",https://legis.wisconsin.gov/,,0,,"","","",the host answered the robots.txt request with a refusal: no response (connection error),2026-11-16 14:52:46 UTC
+MI,House,"Michigan House of Representatives, front page",https://www.house.mi.gov/,,0,,"","","",the host answered the robots.txt request with a refusal: no response (connection error),2026-11-16 14:52:46 UTC
+MI,Senate,"Michigan Senate, front page",https://senate.michigan.gov/,200,40602,86,"","","upper chamber of the Michigan Legislature, consisting of 38 members elected by the qualified electors of districts having approximate",no link that speaks of members-elect,2026-11-16 14:52:47 UTC
+OK,House,"Oklahoma House of Representatives, front page",https://www.okhouse.gov/,200,123264,14,"","","",no link that speaks of members-elect,2026-11-16 14:52:49 UTC
+NY,Assembly,"New York State Assembly, front page",https://nyassembly.gov/,200,31684,65,"","","",no link that speaks of members-elect,2026-11-16 14:52:50 UTC
+NY,Senate,"New York State Senate, front page",https://www.nysenate.gov/,,0,,"","","",the host answered the robots.txt request with a refusal: Cloudflare challenge (header cf-mitigated: challenge),2026-11-16 14:52:51 UTC

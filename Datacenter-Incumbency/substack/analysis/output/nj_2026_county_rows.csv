@@ -1,0 +1,305 @@
+county,file,office,dist,contest,candidate_raw,party_raw,candidate,party,votes,units_reporting,units_total
+Atlantic,NJ_Atlantic_summary.zip,US HOUSE,2,House of Representatives 2nd Cong (Vote For 1),DEM Zack MULLOCK,DEM,Zack MULLOCK,DEMOCRAT,52769,145,145
+Atlantic,NJ_Atlantic_summary.zip,US HOUSE,2,House of Representatives 2nd Cong (Vote For 1),REP Jeff VAN DREW,REP,Jeff VAN DREW,REPUBLICAN,40351,145,145
+Atlantic,NJ_Atlantic_summary.zip,US HOUSE,2,House of Representatives 2nd Cong (Vote For 1),"NPC Ramon MORA, Jr.",NPC,"Ramon MORA, Jr.",OTHER,1146,145,145
+Atlantic,NJ_Atlantic_summary.zip,US SENATE,,United States Senate (Vote For 1),DEM Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,52882,145,145
+Atlantic,NJ_Atlantic_summary.zip,US SENATE,,United States Senate (Vote For 1),REP Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,38951,145,145
+Atlantic,NJ_Atlantic_summary.zip,US SENATE,,United States Senate (Vote For 1),NPC Veronica FERNANDEZ,NPC,Veronica FERNANDEZ,OTHER,1453,145,145
+Atlantic,NJ_Atlantic_summary.zip,US SENATE,,United States Senate (Vote For 1),NPD Joanne KUNIANSKY,NPD,Joanne KUNIANSKY,OTHER,720,145,145
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Donald Norcross,DEM,Donald Norcross,DEMOCRAT,5732,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Damon Galdo,REP,Damon Galdo,REPUBLICAN,2343,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Carole Roskoph,"",Carole Roskoph,OTHER,2,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Jesus,"",Jesus,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Theodore Plush DO,"",Theodore Plush DO,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Lynn Sarsillo,"",Lynn Sarsillo,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Simon ,"",Simon,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Brian K Everett,"",Brian K Everett,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Larry Merrill,"",Larry Merrill,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Lee Widman,"",Lee Widman,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Robin Brownfield,"",Robin Brownfield,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Veronica Fernandez,"",Veronica Fernandez,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Not A. Norcross,"",Not A. Norcross,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Abby Walker,"",Abby Walker,OTHER,1,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Emily Wallace,"",Emily Wallace,OTHER,0,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,1,Member of Congress - 1st Congressional District (Vote For 1),Nancy Berkley,"",Nancy Berkley,OTHER,0,28,30
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),"Herbert Conaway, Jr.",DEM,"Herbert Conaway, Jr.",DEMOCRAT,103592,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Michael P. McGuire,REP,Michael P. McGuire,REPUBLICAN,51320,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Ryan Michael Kelly,"",Ryan Michael Kelly,OTHER,2396,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Steven Welzer,"",Steven Welzer,OTHER,767,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Jason Cullen,"",Jason Cullen,OTHER,12,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Thomas Massie,"",Thomas Massie,OTHER,2,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Aaron Mitchell,"",Aaron Mitchell,OTHER,2,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Fred A. Hartley Jr.,"",Fred A. Hartley Jr.,OTHER,2,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Gary Stout,"",Gary Stout,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),William Bishop,"",William Bishop,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Joseph Koreg Jr. ,"",Joseph Koreg Jr.,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Caileigh Valig,"",Caileigh Valig,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Denise Trautmann,"",Denise Trautmann,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Fred Porter,"",Fred Porter,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Birdi Zasoski,"",Birdi Zasoski,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Anna Evans,"",Anna Evans,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Orion Pax,"",Orion Pax,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Kevin Cureton,"",Kevin Cureton,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Anthony Chigounis,"",Anthony Chigounis,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Joseph C Defeo,"",Joseph C Defeo,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Peter Toich,"",Peter Toich,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Laura Fitzgerald,"",Laura Fitzgerald,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),John Quinones,"",John Quinones,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Undecided,"",Undecided,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Lana Leguia,"",Lana Leguia,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Joseph D. Quinn II,"",Joseph D. Quinn II,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Steven Bowker,"",Steven Bowker,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Hind Rajab,"",Hind Rajab,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Richard A. Coupe,"",Richard A. Coupe,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Ayishat Akanbi,"",Ayishat Akanbi,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Jerry L. Woodard,"",Jerry L. Woodard,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Al Roach,"",Al Roach,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),John Potts,"",John Potts,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Mom,"",Mom,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Brendan Meyers,"",Brendan Meyers,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Dan Kennedy ,"",Dan Kennedy,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Jason Method,"",Jason Method,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Seamus O'tool,"",Seamus O'tool,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Gerrad Doran JR.,"",Gerrad Doran JR.,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Nancy  Berkley,"",Nancy  Berkley,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Troy Green,"",Troy Green,OTHER,1,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),James Kuneansky,"",James Kuneansky,OTHER,0,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),C,"",C,OTHER,0,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Adam Hamawy,"",Adam Hamawy,OTHER,0,373,415
+Burlington,NJ_Burlington_summary.zip,US HOUSE,3,Member of Congress - 3rd Congressional District (Vote For 1),Carole Melman,"",Carole Melman,OTHER,0,373,415
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Cory Booker,DEM,Cory Booker,DEMOCRAT,110030,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Justin Murphy,REP,Justin Murphy,REPUBLICAN,54387,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Veronica Fernandez,"",Veronica Fernandez,OTHER,1759,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Joanne Kuniansky,"",Joanne Kuniansky,OTHER,1369,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Edwardo Castillo,"",Edwardo Castillo,OTHER,4,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Thomas Massie,"",Thomas Massie,OTHER,2,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Adam Sheridan,"",Adam Sheridan,OTHER,2,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Hind Rajab,"",Hind Rajab,OTHER,2,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Hasan Piker,"",Hasan Piker,OTHER,2,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Gary Stout,"",Gary Stout,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Heier,"",Heier,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Someone From Out of State,"",Someone From Out of State,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),William Hunt,"",William Hunt,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Andy Kim,"",Andy Kim,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Bryce Harper,"",Bryce Harper,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Richard tabor,"",Richard tabor,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Free Palestine,"",Free Palestine,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Fred Porter,"",Fred Porter,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),God,"",God,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Loretta Kelly,"",Loretta Kelly,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Emily Wallace,"",Emily Wallace,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),optimus prime,"",optimus prime,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Clifford P. Case,"",Clifford P. Case,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Jeff Van Drew,"",Jeff Van Drew,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Scott Frost,"",Scott Frost,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Lily Benavides,"",Lily Benavides,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Katie Bansil,"",Katie Bansil,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Lucca Lima,"",Lucca Lima,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Michael Clay,"",Michael Clay,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Death to Isreal,"",Death to Isreal,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Frank Pallone,"",Frank Pallone,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Mr. Potato Head,"",Mr. Potato Head,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Steven P Naphy,"",Steven P Naphy,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Analia Mejia,"",Analia Mejia,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Laura Fitzgerald,"",Laura Fitzgerald,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Dominic Serrentino,"",Dominic Serrentino,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Undecided,"",Undecided,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Joseph D. Quinn II,"",Joseph D. Quinn II,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),John Garza,"",John Garza,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Dan A. Dewey,"",Dan A. Dewey,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Nurul Mukul,"",Nurul Mukul,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Leah O'Leary,"",Leah O'Leary,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Ayishat Akanbi,"",Ayishat Akanbi,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),William Curtin,"",William Curtin,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Tellirico,"",Tellirico,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Tessa Tabor,"",Tessa Tabor,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Mario  Walker,"",Mario  Walker,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Carole Melman,"",Carole Melman,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Patricia Niculescu,"",Patricia Niculescu,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Mom,"",Mom,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Seamus O'toole ,"",Seamus O'toole,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Nancy Berkley,"",Nancy Berkley,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Troy Green,"",Troy Green,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Chris Fields,"",Chris Fields,OTHER,1,401,445
+Burlington,NJ_Burlington_summary.zip,US SENATE,,US Senate (Vote For 1),Dawn Fantasia,"",Dawn Fantasia,OTHER,0,401,445
+Cape May,NJ_Cape_May_summary.zip,US HOUSE,2,Member of the House of Representatives (Vote For 1),REP Jeff Van Drew,REP,Jeff Van Drew,REPUBLICAN,22727,127,127
+Cape May,NJ_Cape_May_summary.zip,US HOUSE,2,Member of the House of Representatives (Vote For 1),DEM Zack Mullock,DEM,Zack Mullock,DEMOCRAT,19004,127,127
+Cape May,NJ_Cape_May_summary.zip,US HOUSE,2,Member of the House of Representatives (Vote For 1),"Ramon Mora, Jr.","","Ramon Mora, Jr.",OTHER,203,127,127
+Cape May,NJ_Cape_May_summary.zip,US SENATE,,Member of the United States Senate (Vote For 1),REP Justin Murphy,REP,Justin Murphy,REPUBLICAN,21707,127,127
+Cape May,NJ_Cape_May_summary.zip,US SENATE,,Member of the United States Senate (Vote For 1),DEM Cory Booker,DEM,Cory Booker,DEMOCRAT,18612,127,127
+Cape May,NJ_Cape_May_summary.zip,US SENATE,,Member of the United States Senate (Vote For 1),Veronica Fernandez,"",Veronica Fernandez,OTHER,315,127,127
+Cape May,NJ_Cape_May_summary.zip,US SENATE,,Member of the United States Senate (Vote For 1),Joanne Kuniansky,"",Joanne Kuniansky,OTHER,230,127,127
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Zack MULLOCK,DEM,Zack MULLOCK,DEMOCRAT,21876,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Jeff VAN DREW,REP,Jeff VAN DREW,REPUBLICAN,16559,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),"Ramon MORA, Jr.","","Ramon MORA, Jr.",OTHER,491,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Tim Alexander,"",Tim Alexander,OTHER,2,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Andres Jinete,"",Andres Jinete,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Layla Narzikulov,"",Layla Narzikulov,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Joe Kent,"",Joe Kent,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US HOUSE,2,United States House of Representatives (Vote For 1),Jenna Weber,"",Jenna Weber,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,22078,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,15935,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Veronica FERNANDEZ,"",Veronica FERNANDEZ,OTHER,572,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Joanne KUNIANSKY,SOC,Joanne KUNIANSKY,OTHER,257,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Eduardo Castillo,"",Eduardo Castillo,OTHER,3,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Andrew Brake,"",Andrew Brake,OTHER,2,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Geoff Rickly,"",Geoff Rickly,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Lily Benavides,"",Lily Benavides,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Nova Piatt,"",Nova Piatt,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Edward Smith,"",Edward Smith,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Johnathan Porter AKA Blue,"",Johnathan Porter AKA Blue,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),AI Dan,"",AI Dan,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Hugh Jass,"",Hugh Jass,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Evan Pustizzi,"",Evan Pustizzi,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Jeremy Wilford,"",Jeremy Wilford,OTHER,1,92,92
+Cumberland,NJ_Cumberland_summary.zip,US SENATE,,United States Senator (Vote For 1),Shawn Riggins,"",Shawn Riggins,OTHER,0,92,92
+Gloucester,NJ_Gloucester_summary.zip,US HOUSE,1,HOUSE OF REPRESENTATIVES - CD 1 (Vote For 1),DONALD NORCROSS,DEM,DONALD NORCROSS,DEMOCRAT,49634,170,170
+Gloucester,NJ_Gloucester_summary.zip,US HOUSE,1,HOUSE OF REPRESENTATIVES - CD 1 (Vote For 1),DAMON GALDO,REP,DAMON GALDO,REPUBLICAN,30865,170,170
+Gloucester,NJ_Gloucester_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES - CD 2 (Vote For 1),ZACK MULLOCK,DEM,ZACK MULLOCK,DEMOCRAT,17999,59,59
+Gloucester,NJ_Gloucester_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES - CD 2 (Vote For 1),JEFF VAN DREW,REP,JEFF VAN DREW,REPUBLICAN,15028,59,59
+Gloucester,NJ_Gloucester_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES - CD 2 (Vote For 1),RAMON MORA JR.,"",RAMON MORA JR.,OTHER,246,59,59
+Gloucester,NJ_Gloucester_summary.zip,US SENATE,,US SENATE (Vote For 1),CORY BOOKER,DEM,CORY BOOKER,DEMOCRAT,66866,229,229
+Gloucester,NJ_Gloucester_summary.zip,US SENATE,,US SENATE (Vote For 1),JUSTIN MURPHY,REP,JUSTIN MURPHY,REPUBLICAN,45655,229,229
+Gloucester,NJ_Gloucester_summary.zip,US SENATE,,US SENATE (Vote For 1),VERONICA FERNANDEZ,"",VERONICA FERNANDEZ,OTHER,1285,229,229
+Gloucester,NJ_Gloucester_summary.zip,US SENATE,,US SENATE (Vote For 1),JOANNE KUNIANSKY,"",JOANNE KUNIANSKY,OTHER,797,229,229
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US HOUSE,7,UNITED STATES HOUSE OF REPRESENTATIVES,REBECCA BENNETT,DEM,REBECCA BENNETT,DEMOCRAT,33552,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US HOUSE,7,UNITED STATES HOUSE OF REPRESENTATIVES,THOMAS H. KEAN JR.,REP,THOMAS H. KEAN JR.,REPUBLICAN,27723,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US HOUSE,7,UNITED STATES HOUSE OF REPRESENTATIVES,SEAMUS PATRICK O'TOOLE,SIG,SEAMUS PATRICK O'TOOLE,OTHER,892,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US SENATE,,UNITED STATES SENATE,CORY BOOKER,DEM,CORY BOOKER,DEMOCRAT,32258,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US SENATE,,UNITED STATES SENATE,JUSTIN MURPHY,REP,JUSTIN MURPHY,REPUBLICAN,27774,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US SENATE,,UNITED STATES SENATE,VERONICA FERNANDEZ,ETC,VERONICA FERNANDEZ,OTHER,1022,0,117
+Hunterdon,NJ_Hunterdon_unofficial_results.pdf,US SENATE,,UNITED STATES SENATE,JOANNE KUNIANSKY,SWP,JOANNE KUNIANSKY,OTHER,543,0,117
+Mercer,NJ_Mercer_summary.zip,US HOUSE,3,U.S. House of Representatives - 3rd Congressional District (Vote For 1),Herb CONAWAY,DEM,Herb CONAWAY,DEMOCRAT,39991,115,115
+Mercer,NJ_Mercer_summary.zip,US HOUSE,3,U.S. House of Representatives - 3rd Congressional District (Vote For 1),Michael P. McGUIRE,REP,Michael P. McGUIRE,REPUBLICAN,17025,115,115
+Mercer,NJ_Mercer_summary.zip,US HOUSE,3,U.S. House of Representatives - 3rd Congressional District (Vote For 1),Ryan Michael KELLY,"",Ryan Michael KELLY,OTHER,666,115,115
+Mercer,NJ_Mercer_summary.zip,US HOUSE,3,U.S. House of Representatives - 3rd Congressional District (Vote For 1),Steven WELZER,"",Steven WELZER,OTHER,520,115,115
+Mercer,NJ_Mercer_summary.zip,US HOUSE,12,U.S. House of Representatives - 12th Congressional District (Vote For 1),Adam HAMAWY,DEM,Adam HAMAWY,DEMOCRAT,43718,134,134
+Mercer,NJ_Mercer_summary.zip,US HOUSE,12,U.S. House of Representatives - 12th Congressional District (Vote For 1),Gregg MELE,REP,Gregg MELE,REPUBLICAN,9603,134,134
+Mercer,NJ_Mercer_summary.zip,US HOUSE,12,U.S. House of Representatives - 12th Congressional District (Vote For 1),Winston JORDAN,"",Winston JORDAN,OTHER,724,134,134
+Mercer,NJ_Mercer_summary.zip,US HOUSE,12,U.S. House of Representatives - 12th Congressional District (Vote For 1),Andres JINETE,"",Andres JINETE,OTHER,545,134,134
+Mercer,NJ_Mercer_summary.zip,US SENATE,,U.S. Senate (Vote For 1),Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,85607,249,249
+Mercer,NJ_Mercer_summary.zip,US SENATE,,U.S. Senate (Vote For 1),Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,25849,249,249
+Mercer,NJ_Mercer_summary.zip,US SENATE,,U.S. Senate (Vote For 1),Veronica FERNANDEZ,"",Veronica FERNANDEZ,OTHER,2155,249,249
+Mercer,NJ_Mercer_summary.zip,US SENATE,,U.S. Senate (Vote For 1),Joanne KUNIANSKY,"",Joanne KUNIANSKY,OTHER,1146,249,249
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,3,US House of Representatives 3rd Congressional District (Vote For 1),Herb CONAWAY,DEM,Herb CONAWAY,DEMOCRAT,29191,124,124
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,3,US House of Representatives 3rd Congressional District (Vote For 1),Michael P. McGUIRE,REP,Michael P. McGUIRE,REPUBLICAN,29149,124,124
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,3,US House of Representatives 3rd Congressional District (Vote For 1),Ryan Michael KELLY,"",Ryan Michael KELLY,OTHER,607,124,124
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,3,US House of Representatives 3rd Congressional District (Vote For 1),Steven WELZER,"",Steven WELZER,OTHER,423,124,124
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,4,US House of Representatives 4th Congressional District (Vote For 1),Christopher H. SMITH,REP,Christopher H. SMITH,REPUBLICAN,50288,189,189
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,4,US House of Representatives 4th Congressional District (Vote For 1),Rachel PEACE,DEM,Rachel PEACE,DEMOCRAT,45739,189,189
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,6,US House of Representatives 6th Congressional District (Vote For 1),Frank PALLONE Jr.,DEM,Frank PALLONE Jr.,DEMOCRAT,49381,172,172
+Monmouth,NJ_Monmouth_summary.zip,US HOUSE,6,US House of Representatives 6th Congressional District (Vote For 1),Hillary HERZIG,REP,Hillary HERZIG,REPUBLICAN,29967,172,172
+Monmouth,NJ_Monmouth_summary.zip,US SENATE,,US Senate (Vote For 1),Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,122670,485,485
+Monmouth,NJ_Monmouth_summary.zip,US SENATE,,US Senate (Vote For 1),Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,107876,485,485
+Monmouth,NJ_Monmouth_summary.zip,US SENATE,,US Senate (Vote For 1),Veronica FERNANDEZ,"",Veronica FERNANDEZ,OTHER,3178,485,485
+Monmouth,NJ_Monmouth_summary.zip,US SENATE,,US Senate (Vote For 1),Joanne KUNIANSKY,"",Joanne KUNIANSKY,OTHER,1484,485,485
+Morris,NJ_Morris_summary.zip,US HOUSE,7,HOUSE OF REPRESENTATIVES 7TH CONGRESSIONAL (Vote For 1),Rebecca BENNETT,DEM,Rebecca BENNETT,DEMOCRAT,26709,93,94
+Morris,NJ_Morris_summary.zip,US HOUSE,7,HOUSE OF REPRESENTATIVES 7TH CONGRESSIONAL (Vote For 1),"Thomas H. KEAN, JR.",REP,"Thomas H. KEAN, JR.",REPUBLICAN,21780,93,94
+Morris,NJ_Morris_summary.zip,US HOUSE,7,HOUSE OF REPRESENTATIVES 7TH CONGRESSIONAL (Vote For 1),Seamus Patrick O'TOOLE,NM3,Seamus Patrick O'TOOLE,OTHER,770,93,94
+Morris,NJ_Morris_summary.zip,US HOUSE,11,HOUSE OF REPRESENTATIVES 11TH CONGRESSIONAL (Vote For 1),Analilia MEJIA,DEM,Analilia MEJIA,DEMOCRAT,79926,305,306
+Morris,NJ_Morris_summary.zip,US HOUSE,11,HOUSE OF REPRESENTATIVES 11TH CONGRESSIONAL (Vote For 1),Joe HATHAWAY,REP,Joe HATHAWAY,REPUBLICAN,64577,305,306
+Morris,NJ_Morris_summary.zip,US HOUSE,11,HOUSE OF REPRESENTATIVES 11TH CONGRESSIONAL (Vote For 1),Alan B. BOND,NM3,Alan B. BOND,OTHER,1170,305,306
+Morris,NJ_Morris_summary.zip,US SENATE,,UNITED STATES SENATE (Vote For 1),Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,107503,398,400
+Morris,NJ_Morris_summary.zip,US SENATE,,UNITED STATES SENATE (Vote For 1),Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,83659,398,400
+Morris,NJ_Morris_summary.zip,US SENATE,,UNITED STATES SENATE (Vote For 1),Veronica FERNANDEZ,NM4,Veronica FERNANDEZ,OTHER,2698,398,400
+Morris,NJ_Morris_summary.zip,US SENATE,,UNITED STATES SENATE (Vote For 1),Joanne KUNIANSKY,NM3,Joanne KUNIANSKY,OTHER,1749,398,400
+Ocean,NJ_Ocean_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT (Vote For 1),REP Jeff VAN DREW,REP,Jeff VAN DREW,REPUBLICAN,26426,80,80
+Ocean,NJ_Ocean_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT (Vote For 1),DEM Zack MULLOCK,DEM,Zack MULLOCK,DEMOCRAT,19155,80,80
+Ocean,NJ_Ocean_summary.zip,US HOUSE,2,HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT (Vote For 1),"IND Ramon MORA, JR.",NOC,"Ramon MORA, JR.",OTHER,465,80,80
+Ocean,NJ_Ocean_summary.zip,US HOUSE,4,HOUSE OF REPRESENTATIVES 4TH CONGRESSIONAL DISTRICT (Vote For 1),REP Christopher H. SMITH,REP,Christopher H. SMITH,REPUBLICAN,107425,340,340
+Ocean,NJ_Ocean_summary.zip,US HOUSE,4,HOUSE OF REPRESENTATIVES 4TH CONGRESSIONAL DISTRICT (Vote For 1),DEM Rachel PEACE,DEM,Rachel PEACE,DEMOCRAT,63759,340,340
+Ocean,NJ_Ocean_summary.zip,US SENATE,,MEMBER OF THE UNITED STATES SENATE (Vote For 1),REP Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,115077,420,420
+Ocean,NJ_Ocean_summary.zip,US SENATE,,MEMBER OF THE UNITED STATES SENATE (Vote For 1),DEM Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,97191,420,420
+Ocean,NJ_Ocean_summary.zip,US SENATE,,MEMBER OF THE UNITED STATES SENATE (Vote For 1),IND Veronica FERNANDEZ,NOC,Veronica FERNANDEZ,OTHER,2751,420,420
+Ocean,NJ_Ocean_summary.zip,US SENATE,,MEMBER OF THE UNITED STATES SENATE (Vote For 1),IND Joanne KUNIANSKY,NOD,Joanne KUNIANSKY,OTHER,1289,420,420
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,JEFF VAN DREW,REP,JEFF VAN DREW,REPUBLICAN,10838,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,ZACK MULLOCK,DEM,ZACK MULLOCK,DEMOCRAT,10129,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,"RAMON MORA, JR.",IND,"RAMON MORA, JR.",OTHER,360,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,SUZY IZZARD,"",SUZY IZZARD,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,PASS,"",PASS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,TIM ALEXANDER,"",TIM ALEXANDER,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,CLOWNS,"",CLOWNS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,MACARTHUR J. BUSCH II,"",MACARTHUR J. BUSCH II,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,NO ONE,"",NO ONE,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,BRIAN HALEY,"",BRIAN HALEY,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,CALEB BALDI,"",CALEB BALDI,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,FRANK ORTIZ,"",FRANK ORTIZ,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,TIMOTHY D ROBINSON,"",TIMOTHY D ROBINSON,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,MICKEY MOUSE,"",MICKEY MOUSE,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,DARE BARSCZEWSKI,"",DARE BARSCZEWSKI,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US HOUSE,2,United States House of Representatives,JOHN DOE,"",JOHN DOE,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,JUSTIN MURPHY,REP,JUSTIN MURPHY,REPUBLICAN,10730,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,CORY BOOKER,DEM,CORY BOOKER,DEMOCRAT,10072,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,VERONICA FERNANDEZ,ETC,VERONICA FERNANDEZ,OTHER,378,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,JOANNE KUNIANSKY,SWP,JOANNE KUNIANSKY,OTHER,143,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,JEFF VAN DREW,"",JEFF VAN DREW,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,SUZY IZZARD,"",SUZY IZZARD,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,SHARON L GALLAGHER,"",SHARON L GALLAGHER,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,PAUL LUCAS,"",PAUL LUCAS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,PASS,"",PASS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,EDUARDO CASTILLO,"",EDUARDO CASTILLO,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,DAVID HARRIS,"",DAVID HARRIS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,THOMOS MASSIE,"",THOMOS MASSIE,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,YOUR MOM,"",YOUR MOM,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,JESUS,"",JESUS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,NO MORE ISRAEL,"",NO MORE ISRAEL,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,TINK BOON,"",TINK BOON,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,MACARTHUR J. BUSCH II,"",MACARTHUR J. BUSCH II,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,DENNIS,"",DENNIS,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,LILY BENAVIDES,"",LILY BENAVIDES,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,BRIAN HALEY,"",BRIAN HALEY,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,NURIN ZAPATA,"",NURIN ZAPATA,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,ROBERT BALDI,"",ROBERT BALDI,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,CHARLES HUGHES,"",CHARLES HUGHES,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,TIMOTHY D ROBINSON,"",TIMOTHY D ROBINSON,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,MIKE TESTA,"",MIKE TESTA,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,KANYE WEST,"",KANYE WEST,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,PEANUT,"",PEANUT,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,KEVIN ECKARDT,"",KEVIN ECKARDT,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,DARE BARSCZEWSKI,"",DARE BARSCZEWSKI,OTHER,1,43,
+Salem,NJ_Salem_summary.csv,US SENATE,,United States Senate,MICKEY MOUSE,"",MICKEY MOUSE,OTHER,0,43,
+Somerset,NJ_Somerset_summary.zip,US HOUSE,7,U.S. Representative 7th (Vote For 1),DEM Rebecca Bennett,DEM,Rebecca Bennett,DEMOCRAT,39968,133,133
+Somerset,NJ_Somerset_summary.zip,US HOUSE,7,U.S. Representative 7th (Vote For 1),"REP Thomas H. Kean, Jr.",REP,"Thomas H. Kean, Jr.",REPUBLICAN,26802,133,133
+Somerset,NJ_Somerset_summary.zip,US HOUSE,7,U.S. Representative 7th (Vote For 1),Seamus Patrick O’Toole,IND,Seamus Patrick OÂ’Toole,OTHER,764,133,133
+Somerset,NJ_Somerset_summary.zip,US HOUSE,12,U.S. Representative 12th (Vote For 1),DEM Adam Hamawy,DEM,Adam Hamawy,DEMOCRAT,43459,134,134
+Somerset,NJ_Somerset_summary.zip,US HOUSE,12,U.S. Representative 12th (Vote For 1),REP Gregg Mele,REP,Gregg Mele,REPUBLICAN,16307,134,134
+Somerset,NJ_Somerset_summary.zip,US HOUSE,12,U.S. Representative 12th (Vote For 1),Andres Jinete,IND,Andres Jinete,OTHER,402,134,134
+Somerset,NJ_Somerset_summary.zip,US HOUSE,12,U.S. Representative 12th (Vote For 1),Winston Jordan,IND,Winston Jordan,OTHER,306,134,134
+Somerset,NJ_Somerset_summary.zip,US SENATE,,U.S. Senator (Vote For 1),DEM Cory Booker,DEM,Cory Booker,DEMOCRAT,82263,267,267
+Somerset,NJ_Somerset_summary.zip,US SENATE,,U.S. Senator (Vote For 1),REP Justin Murphy,REP,Justin Murphy,REPUBLICAN,42905,267,267
+Somerset,NJ_Somerset_summary.zip,US SENATE,,U.S. Senator (Vote For 1),Veronica Fernandez,IND,Veronica Fernandez,OTHER,2062,267,267
+Somerset,NJ_Somerset_summary.zip,US SENATE,,U.S. Senator (Vote For 1),Joanne Kuniansky,IND,Joanne Kuniansky,OTHER,1109,267,267
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,5,U.S. House of Representatives 5TH CONG DIST,Sean Kirrane,REP,Sean Kirrane,REPUBLICAN,15461,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,5,U.S. House of Representatives 5TH CONG DIST,Josh Gottheimer,DEM,Josh Gottheimer,DEMOCRAT,14673,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,5,U.S. House of Representatives 5TH CONG DIST,Adam Rueda,HSF,Adam Rueda,OTHER,841,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,7,U.S. House of Representatives 7TH CONG DIST,Rebecca Bennett,DEM,Rebecca Bennett,DEMOCRAT,12398,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,7,U.S. House of Representatives 7TH CONG DIST,Thomas H. Kean Jr.,REP,Thomas H. Kean Jr.,REPUBLICAN,12274,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US HOUSE,7,U.S. House of Representatives 7TH CONG DIST,Seamus Patrick O'Toole,SIG,Seamus Patrick O'Toole,OTHER,456,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US SENATE,,U.S. Senate,Justin Murphy,REP,Justin Murphy,REPUBLICAN,29363,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US SENATE,,U.S. Senate,Cory Booker,DEM,Cory Booker,DEMOCRAT,25992,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US SENATE,,U.S. Senate,Veronica Fernandez,ETC,Veronica Fernandez,OTHER,944,119,119
+Sussex,NJ_Sussex_countywide_summary.pdf,US SENATE,,U.S. Senate,Joanne Kuniansky,SWP,Joanne Kuniansky,OTHER,551,119,119
+Union,NJ_Union_summary.zip,US HOUSE,7,Member of House of Representatives 7th Congressional District (Vote For 1),DEM Rebecca BENNETT,DEM,Rebecca BENNETT,DEMOCRAT,56715,181,181
+Union,NJ_Union_summary.zip,US HOUSE,7,Member of House of Representatives 7th Congressional District (Vote For 1),"REP Thomas H. KEAN, JR.",REP,"Thomas H. KEAN, JR.",REPUBLICAN,27365,181,181
+Union,NJ_Union_summary.zip,US HOUSE,7,Member of House of Representatives 7th Congressional District (Vote For 1),NON Seamus Patrick O'TOOLE,"",Seamus Patrick O'TOOLE,OTHER,1329,181,181
+Union,NJ_Union_summary.zip,US HOUSE,8,Member of House of Representatives 8th Congressional District (Vote For 1),DEM Rob MENENDEZ,DEM,Rob MENENDEZ,DEMOCRAT,15329,62,62
+Union,NJ_Union_summary.zip,US HOUSE,8,Member of House of Representatives 8th Congressional District (Vote For 1),NON Da'Shone HUGHEY,"",Da'Shone HUGHEY,OTHER,663,62,62
+Union,NJ_Union_summary.zip,US HOUSE,8,Member of House of Representatives 8th Congressional District (Vote For 1),NON Aristotle ELIOPOULOS,"",Aristotle ELIOPOULOS,OTHER,471,62,62
+Union,NJ_Union_summary.zip,US HOUSE,8,Member of House of Representatives 8th Congressional District (Vote For 1),NON Craig HONTS,"",Craig HONTS,OTHER,353,62,62
+Union,NJ_Union_summary.zip,US HOUSE,10,Member of House of Representatives 10th Congressional District (Vote For 1),DEM LaMonica R. MCIVER,DEM,LaMonica R. MCIVER,DEMOCRAT,45234,157,157
+Union,NJ_Union_summary.zip,US HOUSE,10,Member of House of Representatives 10th Congressional District (Vote For 1),REP Carmen BUCCO,REP,Carmen BUCCO,REPUBLICAN,14543,157,157
+Union,NJ_Union_summary.zip,US HOUSE,12,Member of House of Representatives 12th Congressional District (Vote For 1),DEM Adam HAMAWY,DEM,Adam HAMAWY,DEMOCRAT,9553,34,34
+Union,NJ_Union_summary.zip,US HOUSE,12,Member of House of Representatives 12th Congressional District (Vote For 1),REP Gregg MELE,REP,Gregg MELE,REPUBLICAN,763,34,34
+Union,NJ_Union_summary.zip,US HOUSE,12,Member of House of Representatives 12th Congressional District (Vote For 1),NON Andres JINETE,"",Andres JINETE,OTHER,115,34,34
+Union,NJ_Union_summary.zip,US HOUSE,12,Member of House of Representatives 12th Congressional District (Vote For 1),NON Winston JORDAN,"",Winston JORDAN,OTHER,95,34,34
+Union,NJ_Union_summary.zip,US SENATE,,United States Senator (Vote For 1),DEM Cory BOOKER,DEM,Cory BOOKER,DEMOCRAT,127122,434,434
+Union,NJ_Union_summary.zip,US SENATE,,United States Senator (Vote For 1),REP Justin MURPHY,REP,Justin MURPHY,REPUBLICAN,45605,434,434
+Union,NJ_Union_summary.zip,US SENATE,,United States Senator (Vote For 1),NON Veronica FERNANDEZ,"",Veronica FERNANDEZ,OTHER,3474,434,434
+Union,NJ_Union_summary.zip,US SENATE,,United States Senator (Vote For 1),NON Joanne KUNIANSKY,"",Joanne KUNIANSKY,OTHER,1558,434,434
+Warren,NJ_Warren_unofficial_summary.pdf,US HOUSE,7,Member of the House of Representatives - 7th Congressional District,Rebecca Bennett,DEM,Rebecca Bennett,DEMOCRAT,20339,,
+Warren,NJ_Warren_unofficial_summary.pdf,US HOUSE,7,Member of the House of Representatives - 7th Congressional District,Thomas H. Kean Jr,REP,Thomas H. Kean Jr,REPUBLICAN,20310,,
+Warren,NJ_Warren_unofficial_summary.pdf,US HOUSE,7,Member of the House of Representatives - 7th Congressional District,Seamus Patrick O'Toole,NPA,Seamus Patrick O'Toole,OTHER,902,,
+Warren,NJ_Warren_unofficial_summary.pdf,US SENATE,,United States Senate,Justin Murphy,REP,Justin Murphy,REPUBLICAN,20239,,
+Warren,NJ_Warren_unofficial_summary.pdf,US SENATE,,United States Senate,Cory Booker,DEM,Cory Booker,DEMOCRAT,19624,,
+Warren,NJ_Warren_unofficial_summary.pdf,US SENATE,,United States Senate,Veronica Fernandez,NPB,Veronica Fernandez,OTHER,771,,
+Warren,NJ_Warren_unofficial_summary.pdf,US SENATE,,United States Senate,Joanne Kuniansky,NPA,Joanne Kuniansky,OTHER,429,,

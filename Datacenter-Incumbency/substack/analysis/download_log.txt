@@ -1,0 +1,647 @@
+run 20261128T130700Z | started 2026-11-28 13:07:00 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+13:07:01 | D01 epoch_data_centers.csv present, skipped 72026 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 72026
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:01 | D02 epoch_data_center_timelines.csv present, skipped 195555 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 195555
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:01 | D05 MSD-LIVE record file list in the cache; no request 
+13:07:01 | D05 MSD-LIVE record p147s-4h760 files endpoint status 200 | files: dummy.txt 12 
+13:07:01 | D05 official MSD-LIVE record offers no data file (only dummy.txt); using the mirror (control variable only) 
+13:07:01 | D05 mirror CSV present, skipped 189067 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 189067
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:01 | D06 MANUAL STEP (NEEDED_DATASETS N10): not fetched; the Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02). US House 2024 baselines come from D21 (House Clerk statistics) until the file is placed. 
+13:07:01 | D21 House Clerk 2024 statistics PDF present, skipped 608100 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 608100
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:01 | D22 House Clerk MemberData.xml present, skipped 557203 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 557203
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:01 | D07 2024 TX present, skipped 86387683 bytes  
+13:07:01 | D07 2024 GA present, skipped 13814945 bytes  
+13:07:01 | D07 2024 AZ present, skipped 207195876 bytes  
+13:07:01 | D07 2024 OH present, skipped 495319621 bytes  
+13:07:01 | D07 2024 PA present, skipped 53257706 bytes  
+13:07:01 | D07 2024 IN present, skipped 74492175 bytes  
+13:07:01 | D07 2024 WI present, skipped 24612589 bytes  
+13:07:01 | D07 2024 NC present, skipped 168793387 bytes  
+13:07:01 | D07 2024 MI present, skipped 74989264 bytes  
+13:07:02 | D07 2024 NY present, skipped 172737512 bytes  
+13:07:02 | D07 2024 OK present, skipped 63867188 bytes  
+13:07:02 | D07 2024 IA present, skipped 40652777 bytes  
+13:07:02 | D07 2024 NM present, skipped 46693836 bytes  
+13:07:02 | D07 2024 TN present, skipped 6830419 bytes  
+13:07:02 | D07 2024 MN present, skipped 55331260 bytes  
+13:07:02 | D07 2024 AL present, skipped 48114039 bytes  
+13:07:02 | D07 2024 SC present, skipped 70692835 bytes  
+13:07:02 | D07 2024 VA present, skipped 10036691 bytes  
+13:07:02 | D07 2024 NJ present, skipped 135017263 bytes  
+13:07:03 | D08 2022 TX present, skipped 118569402 bytes  
+13:07:03 | D08 2022 GA present, skipped 124528977 bytes  
+13:07:03 | D08a 2022 AZ present, skipped 98501432 bytes  
+13:07:03 | D08 2022 OH present, skipped 74270580 bytes  
+13:07:03 | D08 2022 PA present, skipped 25515552 bytes  
+13:07:03 | D08 2022 IN present, skipped 16651055 bytes  
+13:07:03 | D08 2022 WI present, skipped 22003007 bytes  
+13:07:03 | D08 2022 NC present, skipped 150197577 bytes  
+13:07:03 | D08 2022 MI present, skipped 2385390 bytes  
+13:07:03 | D08 2022 NY present, skipped 110130129 bytes  
+13:07:03 | D08 2022 OK present, skipped 59839644 bytes  
+13:07:03 | D08 2022 IA present, skipped 10291377 bytes  
+13:07:03 | D08 2022 NM present, skipped 47177572 bytes  
+13:07:03 | D08 2022 TN present, skipped 5166838 bytes  
+13:07:03 | D08 2022 MN present, skipped 66771927 bytes  
+13:07:03 | D08 2022 AL present, skipped 68562832 bytes  
+13:07:03 | D08a 2022 SC present, skipped 114939633 bytes  
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+13:07:03 | D08b 2022 STATE_precinct_general.csv (863 MB) present, skipped 863168912 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 863168912
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:03 | D08c 2022 HOUSE_precinct_general.tab (159 MB) present, skipped 159345370 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 159345370
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:03 | D09 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); not needed by the frozen specification 
+13:07:03 | D10 not fetched: Dataverse guestbook refuses the API download (HTTP 400, 2026-11-02); replaced by D07 (2024), D10b (2020) and D10a (2016) 
+13:07:03 | D10a 2016 president precinct (497 MB) present, skipped 497349163 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 497349163
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:03 | D10b VEST 2020 TX present, skipped 41108941 bytes  
+13:07:03 | D10b VEST 2020 GA present, skipped 19142749 bytes  
+13:07:03 | D10b VEST 2020 AZ present, skipped 7693676 bytes  
+13:07:03 | D10b VEST 2020 OH present, skipped 16415278 bytes  
+13:07:03 | D10b VEST 2020 PA present, skipped 20417412 bytes  
+13:07:04 | D10b VEST 2020 IN present, skipped 10993048 bytes  
+13:07:04 | D10b VEST 2020 WI present, skipped 24080515 bytes  
+13:07:04 | D10b VEST 2020 NC present, skipped 25034760 bytes  
+13:07:04 | D10b VEST 2020 MI present, skipped 7857460 bytes  
+13:07:04 | D10b VEST 2020 NY present, skipped 25178770 bytes  
+13:07:04 | D10b VEST 2020 OK present, skipped 13369918 bytes  
+13:07:04 | D10b VEST 2020 IA present, skipped 5208188 bytes  
+13:07:05 | D10b VEST 2020 NM present, skipped 13756243 bytes  
+13:07:05 | D10b VEST 2020 TN present, skipped 24734110 bytes  
+13:07:05 | D10b VEST 2020 MN present, skipped 5603399 bytes  
+13:07:05 | D10b VEST 2020 AL present, skipped 18816472 bytes  
+13:07:05 | D10b VEST 2020 SC present, skipped 11219722 bytes  
+13:07:05 | D10b VEST 2020 VA present, skipped 22509314 bytes  
+13:07:06 | D10b VEST 2020 NJ present, skipped 7996311 bytes  
+There were 19 warnings (use warnings() to see them)
+13:07:06 | D11 NC 2026 precinct zip: not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:06 | D11 NC 2026 zip now 2240941 bytes; full-size file 
+13:07:06 | D12 nc_results_pct_20241105.zip present, skipped 3741131 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 3741131
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+13:07:06 | D12 nc_results_pct_20221108.zip present, skipped 2848921 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 2848921
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+13:07:06 | D19 no 2026 URL in substack/data/uploads/ D19 /README.txt; analysis.R reads the operator's file under uploads/ D19 / if present (NEEDED_DATASETS N09a) 
+13:07:06 | D20 operator file present in substack/data/uploads/ D20 / ( AL_statewide_export.xlsx ); read by analysis.R; the README.txt URL is its source page and is not fetched 
+13:07:06 | D24 MN 2026 media file LegislativeByDistrict : not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:06 | D24 MN 2026 media file stsenate : not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:06 | D24 MN 2026 media file ushouse : not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:06 | D25 GA feeds: not asked again in this run (R14_REREAD); the copies on disk are kept 
+13:07:06 | D27 VA feeds: not asked again in this run (R14_REREAD); the copies on disk and the operator's files of 27 November (uploads/D97) are read by analysis.R 
+13:07:07 | D26  terms: robots.txt | FAILED | status 400 | bytes 226 | type application/xml | server cloudflare  |  OutOfRangeInput One of the request inputs is out of range. RequestId:3496fde6-601e-005a-7639-7f9920000000 Time:2026-11-28T13:07:07.2920320Z  | https://enr.indianavoters.in.gov/robots.txt  
+13:07:07 | D26  TERMS enr.indianavoters.in.gov | no robots.txt (HTTP 400) | proceed 
+13:07:07 | D26  IN settings feed (version, election, certified flag) | OK | status 200 | bytes 3578 | type application/json | server cloudflare | Last-Modified Thu, 19 Nov 2026 15:03:48 GMT  | https://enr.indianavoters.in.gov/site/data/settings.json  
+13:07:07 | D26 IN settings feed (version, election, certified flag) Last-Modified: Thu, 19 Nov 2026 15:03:48 GMT 
+13:07:07 | D26 IN settings feed (version, election, certified flag) OK status 200 bytes 3578  
+$status
+[1] 200
+
+$bytes
+[1] 3578
+
+$ok
+[1] TRUE
+
+$skipped
+[1] FALSE
+
+$err
+[1] ""
+
+$html
+[1] FALSE
+
+$lm
+[1] "Thu, 19 Nov 2026 15:03:48 GMT"
+
+$refused
+[1] FALSE
+
+$requested
+[1] TRUE
+
+13:07:07 | D26 IN settings: VersionType B | VersionCode 20261119_100058 | WriteTime 2026-11-19T10:03:48.787 | Certified F 
+13:07:08 | D26  IN office-category list feed (precincts reporting) | OK | status 200 | bytes 21591 | type application/json | server cloudflare | Last-Modified Thu, 19 Nov 2026 15:03:48 GMT  | https://enr.indianavoters.in.gov/site/data/statewideElectionsC_B.json  
+13:07:08 | D26 IN office-category list feed (precincts reporting) Last-Modified: Thu, 19 Nov 2026 15:03:48 GMT 
+13:07:08 | D26 IN office-category list feed (precincts reporting) OK status 200 bytes 21591  
+13:07:08 | D26 IN precincts reporting: 5061 of 5067 | WriteTime 2026-11-19T10:02:31.69 
+13:07:08 | D26 IN re-fetch rule (W20): Certified F | count short: TRUE | VersionCode of the last fetch: 20261119_100058 | office feeds RE-FETCHED 
+13:07:09 | D26  IN office-category feed: US Representative | OK | status 200 | bytes 116491 | type application/json | server cloudflare | Last-Modified Thu, 19 Nov 2026 15:02:57 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1005_B.json  
+13:07:09 | D26 IN office-category feed: US Representative Last-Modified: Thu, 19 Nov 2026 15:02:57 GMT 
+13:07:09 | D26 IN office-category feed: US Representative OK status 200 bytes 116491  
+13:07:10 | D26  IN office-category feed: State Senator | OK | status 200 | bytes 92174 | type application/json | server cloudflare | Last-Modified Thu, 19 Nov 2026 15:02:57 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1018_B.json  
+13:07:10 | D26 IN office-category feed: State Senator Last-Modified: Thu, 19 Nov 2026 15:02:57 GMT 
+13:07:10 | D26 IN office-category feed: State Senator OK status 200 bytes 92174  
+13:07:11 | D26  IN office-category feed: State Representative | OK | status 200 | bytes 301937 | type application/json | server cloudflare | Last-Modified Thu, 19 Nov 2026 15:02:59 GMT  | https://enr.indianavoters.in.gov/site/data/OffCatC_1040_B.json  
+13:07:11 | D26 IN office-category feed: State Representative Last-Modified: Thu, 19 Nov 2026 15:02:59 GMT 
+13:07:11 | D26 IN office-category feed: State Representative OK status 200 bytes 301937  
+13:07:11 | D28 SC export: not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:11 | D29 IA export: not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:11 | D38 TX data file: not asked again in this run (R14_REREAD); the copy on disk is kept 
+13:07:11 | D38 TX ENR data version enr/53815/117/ | counties reporting 254 of 254 | polling locations reporting 5303 of 5303 | last updated (file) Nov 04, 2026 22:48:37 
+13:07:11 | D39 AZ election status feed: not requested (W32; outside the 2026-11-04 authorisation) 
+13:07:11 | D39 AZ Media Export Last-Modified: NA | cached copy: 2026-11-24 18:11:38 UTC | unchanged: kept 
+13:07:12 | D39 AZ Media Export JSON (the page's download link) present, skipped 72196127 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 72196127
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:12 | D39 AZ Media Export on disk: 72196127 bytes | "createdAt":"2026-11-23T22:14:55.5716119Z" | the status and completeness are read from the export's own fields by analysis.R (no feed) 
+13:07:12 | D40 NM export: not asked again in this run (R14_REREAD) 
+13:07:12 | D40 NM export not fetched or not a CSV; the copy on disk (if any) is kept: substack/data/open/nm_2026_media_all_results.csv 
+13:07:14 | R27 hosts whose robots.txt names Claude-User, Claude-Web or anthropic-ai: 9 | closed for every path: www.montgomerycountypa.gov | closed for some paths: www.sullivancountypa.gov | open (training list only): ccclerknj.com, cumberlandcountyclerknj.gov, data.capitol.texas.gov, electionarchive.washtenaw.org, goelect.txelections.civixapps.com, www.salemcountynj.gov, www.washingtoncopa.gov 
+13:07:16 | R27 terms scan rows resting on an address closed under the settled limit: 1 | PA Montgomery County 
+13:07:16 | R27 record written: output/second_limit_2026.csv | 9 hosts | cached pages set aside: 0 | moved back: 0 | county files set aside: 0 | returned: 0 
+                                host             agents_named
+1:                     ccclerknj.com                         
+2:       cumberlandcountyclerknj.gov                         
+3:            data.capitol.texas.gov                         
+4:     electionarchive.washtenaw.org                         
+5: goelect.txelections.civixapps.com                         
+6:        www.montgomerycountypa.gov anthropic-ai, claude-web
+7:             www.salemcountynj.gov                         
+8:          www.sullivancountypa.gov             anthropic-ai
+9:            www.washingtoncopa.gov                         
+    agents_in_training_list
+1: anthropic-ai, claude-web
+2: anthropic-ai, claude-web
+3: anthropic-ai, claude-web
+4:             anthropic-ai
+5: anthropic-ai, claude-web
+6:                         
+7: anthropic-ai, claude-web
+8:                         
+9: anthropic-ai, claude-web
+                                                              status
+1: open: named only in a list the file presents as training crawlers
+2: open: named only in a list the file presents as training crawlers
+3: open: named only in a list the file presents as training crawlers
+4: open: named only in a list the file presents as training crawlers
+5: open: named only in a list the file presents as training crawlers
+6:                                             closed for every path
+7: open: named only in a list the file presents as training crawlers
+8:                           closed for the paths its list disallows
+9: open: named only in a list the file presents as training crawlers
+13:07:16 | ROUND6 requests of this run: 6 | made 6 | refused 0 | withheld 0 | hosts stopped:  
+13:07:16 | ROUND5 requests of this run: 6 | made 6 | refused 0 | withheld 0 | hosts stopped:  
+13:07:16 | D41-D55 NJ operator county files present in substack/data/uploads/N09/NJ ( 15 files: NJ_Atlantic_summary.zip, NJ_Burlington_summary.zip, NJ_Cape_May_summary.zip, NJ_Cumberland_summary.zip, NJ_Gloucester_summary.zip, NJ_Hunterdon_unofficial_results.pdf, NJ_Mercer_summary.zip, NJ_Monmouth_summary.zip, NJ_Morris_summary.zip, NJ_Ocean_summary.zip, NJ_Salem_summary.csv, NJ_Somerset_summary.zip, NJ_Sussex_countywide_summary.pdf, NJ_Union_summary.zip, NJ_Warren_unofficial_summary.pdf ); read by analysis.R as the fallback for a county whose code fetch of round 5 is absent or unreadable 
+13:07:16 | N06 OH round 2 re-download (operator_drop/OH2_all_results.xlsx, 2026-11-06 20:13:02 UTC) against uploads/N06/OH_all_results.xlsx (2026-11-04 22:26:06 UTC): SHA-256 IDENTICAL 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 8b6c59f044794d766113f61604ec5eed26062a19c0ac83b42863cfb9c18ca7b8 | the download URL itself still answers the Cloudflare maintenance page (TEST2026 row) 
+13:07:17 | D93 MI operator file copied (no request): MI_votehistory_election_data_2026-11-27.txt | 1196469 bytes | sha256 312e18083f658fa2c376ee2bf69f4a76b1bf01e26c5bbfee6a077b2006f767ab | copy identical: TRUE | page: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026 (Data tab > "Election Data", /VoteHistory/GetElectionResultFile?electionId=707) | downloaded: 2026-11-27T21:21:20Z 
+13:07:17 | D94 MN operator file copied (no request): MN_ushouse_2026-11-27.txt | 2318 bytes | sha256 69cc9e24e88147ae4ebd1cb279cc18235a042a2237ae4a6952fde9ac43ebf4c7 | copy identical: TRUE | page: https://electionresults.sos.mn.gov/Select/MediaFiles/Index?ersElectionId=201 (file: https://electionresultsfiles.sos.mn.gov/20261103/ushouse.txt) | downloaded: 2026-11-27T21:22:41Z 
+13:07:17 | D95 OH operator file copied (no request): OH_11032026GenUnTotCanSumm11272026-2122.xlsx | 260932 bytes | sha256 442b96942ce7fc6b42de9087a9fda448e0edcdd970f6cb8bd41d95185fa70d88 | copy identical: TRUE | page: https://liveresults.ohiosos.gov/ (Custom Results > Download Results > All Results) | downloaded: approx. 2026-11-27T21:22Z 
+13:07:17 | D96 NY operator file copied (no request): NY_state_senate_2026-11-27.html | 417116 bytes | sha256 b245a80d0ff7d291f86d7935c5735b80873bdc15bcacdf93805a5ee2f50831b2 | copy identical: TRUE | page: https://nyenr.elections.ny.gov/ (Contest=State Senate, Districts=All, County Breakdown=No) | downloaded: 2026-11-27T21:17:34Z 
+13:07:17 | D96 NY operator file copied (no request): NY_assembly_2026-11-27.html | 907562 bytes | sha256 e55ea0387e55bd22376af9027bc2b0dc8fd4e96aebb4bb17a8b02c6dd191d734 | copy identical: TRUE | page: https://nyenr.elections.ny.gov/ (Contest=State Assembly, Districts=All, County Breakdown=No) | downloaded: 2026-11-27T21:18:00Z 
+13:07:17 | D96 NY operator file copied (no request): NY_congress_2026-11-27.html | 215511 bytes | sha256 ec10088fb7f650849d243e608826d464fecc4a3679e084e62c155132bc2e2766 | copy identical: TRUE | page: https://nyenr.elections.ny.gov/ (Contest=U.S. Congress, Districts=All, County Breakdown=No) | downloaded: 2026-11-27T21:18:24Z 
+13:07:17 | D97 VA operator file copied (no request): VA_election_2026-11-27.json | 10795 bytes | sha256 1de414f72b40fd7d65fbfcf4629f59be4ceab783277007ba75499735041da4e9 | copy identical: TRUE | page: https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General | downloaded: 2026-11-27T21:22:55Z 
+13:07:17 | D97 VA operator file copied (no request): VA_data_2026-11-27.json | 1959382 bytes | sha256 c22d85e7165b2174c1b990f1d8a03abf9a0d5a28347a56df10c6665f41aeadf3 | copy identical: TRUE | page: https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General/data | downloaded: 2026-11-27T21:22:56Z 
+13:07:17 | D98 PA operator file copied (no request): PA_Monroe_official_results_2026-11-28.xlsx | 7565 bytes | sha256 8469a0f391e7bfa39931bebbcbdde65d68516f7a68a91e3f5f624f66c9ea95c6 | copy identical: TRUE | page: NA | downloaded: NA 
+13:07:17 | D99 PA operator file copied (no request): PA_Northumberland_unofficial_overall_2026-11-28.pdf | 37716 bytes | sha256 922d2d5128d9a4d385f7755a5ad7222d6a0ce62dc93cb540dd52607316775081 | copy identical: TRUE | page: NA | downloaded: NA 
+13:07:17 | D100 PA operator file copied (no request): PA_wikipedia_ushouse_2026-11-27.html | 2675107 bytes | sha256 ba1cd5e70f220ea657da29d0844692ad2b45665bc56d2408d7fbab646d2cf96d | copy identical: TRUE | page: https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Pennsylvania | downloaded: 2026-11-27T21:50:57Z 
+13:07:17 | D100 PA operator file copied (no request): PA_wikipedia_stsenate_2026-11-27.html | 600223 bytes | sha256 5be5e29a1660995123b7c9f86b04d15499fc5fdc6f883169ec8477ca82823c64 | copy identical: TRUE | page: https://en.wikipedia.org/wiki/2026_Pennsylvania_Senate_election | downloaded: 2026-11-27T21:50:57Z 
+13:07:17 | D100 PA operator file copied (no request): PA_wikipedia_sthouse_2026-11-27.html | 1483582 bytes | sha256 a32867024acc2e64d64f483c6e8b32dc0e792b4b50dd3711057677109e7626cb | copy identical: TRUE | page: https://en.wikipedia.org/wiki/2026_Pennsylvania_House_of_Representatives_election | downloaded: 2026-11-27T21:50:58Z 
+13:07:17 | D100 OK operator file copied (no request): OK_wikipedia_ushouse_2026-11-27.html | 775454 bytes | sha256 68d8388a2cbd6a3b632444d2d1b11814e0b7c1d7dd056a168ba27d65ac7a9e4b | copy identical: TRUE | page: https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oklahoma | downloaded: 2026-11-27T21:50:59Z 
+13:07:17 | D101 OK operator file copied (no request): OK_openelections_20261103_general_county_2026-11-28.csv | 289853 bytes | sha256 73ef09fb90dfc28070ffe18b9df7f432408a50e8b7ccb5801bfc3cfb8c20077a | copy identical: TRUE | page: https://github.com/openelections/openelections-data-ok/blob/master/2026/20261103__ok__general__county.csv | downloaded: 2026-11-28T12:23:10Z 
+13:07:17 | D101 OK operator file copied (no request): OK_openelections_20261103_general_precinct_2026-11-28.csv.zip | 892358 bytes | sha256 b46fbf0e899a8ec0644e65437b01930abe58ca3bce09a84457b85d8b0d32b445 | copy identical: TRUE | page: https://github.com/openelections/openelections-data-ok/blob/master/2026/20261103__ok__general__precinct.csv | downloaded: 2026-11-28T12:23:11Z 
+13:07:17 | R49 listed in the operator's notes and NOT received: NJ_Burlington_summary_2026-11-27.zip 
+13:07:17 | R49 listed in the operator's notes and NOT received: NJ_Morris_summary_2026-11-27.zip 
+13:07:17 | R49 listed in the operator's notes and NOT received: NJ_Warren_official_summary_2026-11-27.pdf 
+13:07:17 | R49 listed in the operator's notes and NOT received: MN_stsenate_2026-11-27.txt 
+13:07:17 | R49 listed in the operator's notes and NOT received: MN_LegislativeByDistrict_2026-11-27.txt 
+13:07:17 | ROUND14 operator files received and copied: 16 | all copies identical to the drop: TRUE | listed and not received: 5 | record: substack/analysis/output/operator_files_round14.csv | requests made by this block: 0 
+13:07:17 | FEEDS request log written to substack/analysis/output/feeds_2026_log.csv | 7 requests, 6 ok 
+    id state status    bytes skipped             fetched_utc
+1: D26          400      226   FALSE 2026-11-28 13:07:06 UTC
+2: D26    IN    200     3578   FALSE 2026-11-28 13:07:07 UTC
+3: D26    IN    200    21591   FALSE 2026-11-28 13:07:08 UTC
+4: D26    IN    200   116491   FALSE 2026-11-28 13:07:09 UTC
+5: D26    IN    200    92174   FALSE 2026-11-28 13:07:10 UTC
+6: D26    IN    200   301937   FALSE 2026-11-28 13:07:11 UTC
+7: D39    AZ    200 72196127    TRUE 2026-11-24 18:11:38 UTC
+                   last_modified
+1:                          <NA>
+2: Thu, 19 Nov 2026 15:03:48 GMT
+3: Thu, 19 Nov 2026 15:03:48 GMT
+4: Thu, 19 Nov 2026 15:02:57 GMT
+5: Thu, 19 Nov 2026 15:02:57 GMT
+6: Thu, 19 Nov 2026 15:02:59 GMT
+7:                          <NA>
+13:07:17 | D23 SC 2024 Clarity fixture present; current_ver.txt not requested 
+13:07:17 | D13 PA 2024 present, skipped 42907408 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 42907408
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:17 | D13 PA 2022 present, skipped 21148147 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 21148147
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:17 | D13 PA 2018 present, skipped 18192888 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 18192888
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:17 | D15 package_show is not requested (D20: /api/ is disallowed for every client by the host's robots.txt); cached list: 178339 bytes, fetched 2026-11-02 
+13:07:17 | D15 Texas VTD per-office CSVs fetched: 204 of 204 
+13:07:17 | D16 counties present, skipped 83913260 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 83913260
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+Warning message:
+In readChar(path, min(300, file.size(path)), useBytes = TRUE) :
+  truncating string with embedded nuls
+13:07:17 | D16 CD119 TX present, skipped 4206499 bytes  
+13:07:17 | D16 SLDU TX present, skipped 4054985 bytes  
+13:07:18 | D16 SLDL TX present, skipped 6381619 bytes  
+13:07:18 | D16 CD119 GA present, skipped 1726911 bytes  
+13:07:18 | D16 SLDU GA present, skipped 3241250 bytes  
+13:07:18 | D16 SLDL GA present, skipped 5651555 bytes  
+13:07:19 | D16 CD119 AZ present, skipped 768937 bytes  
+13:07:19 | D16 SLDU AZ present, skipped 1410917 bytes  
+13:07:19 | D16 SLDL AZ present, skipped 1406767 bytes  
+13:07:19 | D16 CD119 OH present, skipped 851238 bytes  
+13:07:19 | D16 SLDU OH present, skipped 1202114 bytes  
+13:07:19 | D16 SLDL OH present, skipped 2034425 bytes  
+13:07:19 | D16 CD119 PA present, skipped 1222134 bytes  
+13:07:19 | D16 SLDU PA present, skipped 1852646 bytes  
+13:07:19 | D16 SLDL PA present, skipped 3867877 bytes  
+13:07:19 | D16 CD119 IN present, skipped 488813 bytes  
+13:07:19 | D16 SLDU IN present, skipped 1175643 bytes  
+13:07:19 | D16 SLDL IN present, skipped 1681173 bytes  
+13:07:19 | D16 CD119 WI present, skipped 570604 bytes  
+13:07:20 | D16 SLDU WI present, skipped 3065595 bytes  
+13:07:20 | D16 SLDL WI present, skipped 3611153 bytes  
+13:07:20 | D16 CD119 NC present, skipped 2182738 bytes  
+13:07:20 | D16 SLDU NC present, skipped 3713612 bytes  
+13:07:20 | D16 SLDL NC present, skipped 5120593 bytes  
+13:07:20 | D16 CD119 MI present, skipped 413902 bytes  
+13:07:20 | D16 SLDU MI present, skipped 657102 bytes  
+13:07:20 | D16 SLDL MI present, skipped 979246 bytes  
+13:07:20 | D16 CD119 NY present, skipped 785895 bytes  
+13:07:20 | D16 SLDU NY present, skipped 1097185 bytes  
+13:07:20 | D16 SLDL NY present, skipped 1805794 bytes  
+13:07:20 | D16 CD119 OK present, skipped 621936 bytes  
+13:07:20 | D16 SLDU OK present, skipped 1442798 bytes  
+13:07:20 | D16 SLDL OK present, skipped 1971596 bytes  
+13:07:20 | D16 CD119 IA present, skipped 458081 bytes  
+13:07:20 | D16 SLDU IA present, skipped 1209173 bytes  
+13:07:20 | D16 SLDL IA present, skipped 1586497 bytes  
+13:07:20 | D16 CD119 NM present, skipped 353500 bytes  
+13:07:20 | D16 SLDU NM present, skipped 2332538 bytes  
+13:07:20 | D16 SLDL NM present, skipped 2721645 bytes  
+13:07:20 | D16 CD119 TN present, skipped 1311975 bytes  
+13:07:20 | D16 SLDU TN present, skipped 2308814 bytes  
+13:07:21 | D16 SLDL TN present, skipped 4627679 bytes  
+13:07:21 | D16 CD119 MN present, skipped 857496 bytes  
+13:07:21 | D16 SLDU MN present, skipped 1823063 bytes  
+13:07:21 | D16 SLDL MN present, skipped 2271742 bytes  
+13:07:21 | D16 CD119 AL present, skipped 954686 bytes  
+13:07:21 | D16 SLDU AL present, skipped 1955086 bytes  
+13:07:21 | D16 SLDL AL present, skipped 3884641 bytes  
+13:07:21 | D16 CD119 SC present, skipped 1384256 bytes  
+13:07:21 | D16 SLDU SC present, skipped 2864543 bytes  
+13:07:21 | D16 SLDL SC present, skipped 3903872 bytes  
+13:07:21 | D16 CD119 VA present, skipped 1827712 bytes  
+13:07:22 | D16 SLDU VA present, skipped 3213723 bytes  
+13:07:22 | D16 SLDL VA present, skipped 5026397 bytes  
+13:07:22 | D16 CD119 NJ present, skipped 953990 bytes  
+13:07:22 | D16 SLDU NJ present, skipped 1797804 bytes  
+13:07:22 | D16 SLDL NJ present, skipped 1793748 bytes  
+There were 50 or more warnings (use warnings() to see the first 50)
+13:07:22 | D16b SLDU 2022 TX present, skipped 4012629 bytes  
+13:07:22 | D16b SLDU 2022 OH present, skipped 1219099 bytes  
+13:07:22 | D16b SLDU 2022 PA present, skipped 1831355 bytes  
+13:07:22 | D16b SLDU 2022 IN present, skipped 1163444 bytes  
+13:07:22 | D16b SLDU 2022 WI present, skipped 3497362 bytes  
+13:07:22 | D16b SLDU 2022 MI present, skipped 649488 bytes  
+13:07:22 | D16b SLDU 2022 OK present, skipped 1436308 bytes  
+13:07:22 | D16b SLDU 2022 IA present, skipped 1211404 bytes  
+13:07:23 | D16b SLDU 2022 TN present, skipped 2262711 bytes  
+13:07:23 | D16b SLDU 2022 MN present, skipped 1796441 bytes  
+13:07:23 | D16b SLDU 2022 AL present, skipped 1938082 bytes  
+There were 11 warnings (use warnings() to see them)
+13:07:23 | D16a PLACE 48 present, skipped 9717329 bytes  
+13:07:23 | D16a PLACE 13 present, skipped 5123599 bytes  
+13:07:23 | D16a PLACE 04 present, skipped 2822728 bytes  
+13:07:23 | D16a PLACE 39 present, skipped 4034133 bytes  
+13:07:23 | D16a PLACE 42 present, skipped 4571180 bytes  
+13:07:23 | D16a PLACE 18 present, skipped 2401745 bytes  
+13:07:24 | D16a PLACE 55 present, skipped 3475028 bytes  
+13:07:24 | D16a PLACE 37 present, skipped 8364840 bytes  
+13:07:24 | D16a PLACE 26 present, skipped 1478504 bytes  
+13:07:24 | D16a PLACE 36 present, skipped 3379741 bytes  
+13:07:24 | D16a PLACE 40 present, skipped 2968758 bytes  
+13:07:24 | D16a PLACE 19 present, skipped 1891815 bytes  
+13:07:24 | D16a PLACE 35 present, skipped 2364662 bytes  
+13:07:24 | D16a PLACE 47 present, skipped 5036440 bytes  
+13:07:25 | D16a PLACE 27 present, skipped 2528666 bytes  
+13:07:25 | D16a PLACE 01 present, skipped 5216042 bytes  
+13:07:25 | D16a PLACE 45 present, skipped 5198656 bytes  
+13:07:25 | D16a PLACE 51 present, skipped 3823535 bytes  
+13:07:25 | D16a PLACE 34 present, skipped 2938553 bytes  
+13:07:25 | D16a PLACE 29 present, skipped 3051094 bytes  
+13:07:25 | D16a PLACE 56 present, skipped 907761 bytes  
+13:07:25 | D16a PLACE 49 present, skipped 1640516 bytes  
+13:07:25 | D16a PLACE 32 present, skipped 838199 bytes  
+13:07:25 | D16a PLACE 38 present, skipped 537113 bytes  
+13:07:25 | D16a PLACE 41 present, skipped 2356495 bytes  
+13:07:26 | D16a PLACE 31 present, skipped 821057 bytes  
+13:07:26 | D16a PLACE 28 present, skipped 1499601 bytes  
+13:07:26 | D16a PLACE 16 present, skipped 1050383 bytes  
+13:07:26 | D16a PLACE 22 present, skipped 1939033 bytes  
+There were 29 warnings (use warnings() to see them)
+13:07:26 | D17 MANUAL STEP: CENSUS_API_KEY is not set; ACS covariates not fetched. The matching uses the baseline contest's total votes (size) and votes per square km from TIGER land area (density) as proxies. 
+13:07:26 | D56 ACS 2020-2024 5-year table B15003 present, skipped 92292840 bytes  
+13:07:26 | D56 ACS 2020-2024 5-year table B19013 present, skipped 17917916 bytes  
+13:07:26 | D56 ACS 2020-2024 5-year table B03002 present, skipped 83256772 bytes  
+13:07:27 | D56 ACS 2020-2024 5-year table B01002 present, skipped 26666521 bytes  
+13:07:27 | D56 ACS 2020-2024 5-year table B23025 present, skipped 39968046 bytes  
+13:07:27 | D56 ACS 2020-2024 5-year table B01003 present, skipped 18313708 bytes  
+13:07:27 | D56 ACS 2020-2024 5-year geography file present, skipped 90707242 bytes  
+$status
+[1] 200
+
+$bytes
+[1] 90707242
+
+$ok
+[1] TRUE
+
+$skipped
+[1] TRUE
+
+$html
+[1] FALSE
+
+13:07:27 | D56 ACS 2020-2024 5-year table-based summary files on disk: 7 of 7; 369 MB in substack/data/cache/acs2024_5yr 
+13:07:27 | D18 Open States TX present, skipped 117106 bytes  
+13:07:27 | D18 Open States GA present, skipped 233160 bytes  
+13:07:27 | D18 Open States AZ present, skipped 86569 bytes  
+13:07:27 | D18 Open States OH present, skipped 86131 bytes  
+13:07:27 | D18 Open States PA present, skipped 265716 bytes  
+13:07:27 | D18 Open States IN present, skipped 177424 bytes  
+13:07:27 | D18 Open States WI present, skipped 147733 bytes  
+13:07:27 | D18 Open States NC present, skipped 102314 bytes  
+13:07:27 | D18 Open States MI present, skipped 98170 bytes  
+13:07:27 | D18 Open States NY present, skipped 153655 bytes  
+13:07:27 | D18 Open States OK present, skipped 79484 bytes  
+13:07:27 | D18 Open States IA present, skipped 124945 bytes  
+13:07:27 | D18 Open States NM present, skipped 63626 bytes  
+13:07:27 | D18 Open States TN present, skipped 113421 bytes  
+13:07:27 | D18 Open States MN present, skipped 116824 bytes  
+13:07:27 | D18 Open States AL present, skipped 133259 bytes  
+13:07:27 | D18 Open States SC present, skipped 116112 bytes  
+13:07:27 | D18 Open States VA present, skipped 128833 bytes  
+13:07:27 | D18 Open States NJ present, skipped 113924 bytes  
+13:07:27 | inventory: 209 files; 5225 MB total 
+                   dir                                     file   bytes
+ 1: substack/data/open          acs2024_5yr_seat_covariates.csv  716108
+ 2: substack/data/open          epoch_data_center_timelines.csv  195555
+ 3: substack/data/open                   epoch_data_centers.csv   72026
+ 4: substack/data/open                       geocoded_sites.csv   10010
+ 5: substack/data/open               house_clerk_MemberData.xml  557203
+ 6: substack/data/open           house_clerk_statistics2024.pdf  608100
+ 7: substack/data/open         im3_data_center_atlas_mirror.csv  189067
+ 8: substack/data/open                     matched_controls.csv   29407
+ 9: substack/data/open              matched_controls_prereg.csv   29228
+10: substack/data/open mn_2024_general_results_by_precinct.xlsx 1296820
+11: substack/data/open        mn_2026_LegislativeByDistrict.txt   36156
+12: substack/data/open                     mn_2026_stsenate.txt   17160
+13: substack/data/open                      mn_2026_ushouse.txt    2318
+14: substack/data/open              nc_results_pct_20221108.zip 2848921
+15: substack/data/open              nc_results_pct_20241105.zip 3741131
+16: substack/data/open            nm_2026_media_all_results.csv  129368
+17: substack/data/open                 openstates_people_al.csv  133259
+18: substack/data/open                 openstates_people_az.csv   86569
+19: substack/data/open                 openstates_people_ga.csv  233160
+20: substack/data/open                 openstates_people_ia.csv  124945
+21: substack/data/open                 openstates_people_in.csv  177424
+22: substack/data/open                 openstates_people_mi.csv   98170
+23: substack/data/open                 openstates_people_mn.csv  116824
+24: substack/data/open                 openstates_people_nc.csv  102314
+25: substack/data/open                 openstates_people_nj.csv  113924
+26: substack/data/open                 openstates_people_nm.csv   63626
+27: substack/data/open                 openstates_people_ny.csv  153655
+28: substack/data/open                 openstates_people_oh.csv   86131
+29: substack/data/open                 openstates_people_ok.csv   79484
+30: substack/data/open                 openstates_people_pa.csv  265716
+31: substack/data/open                 openstates_people_sc.csv  116112
+32: substack/data/open                 openstates_people_tn.csv  113421
+33: substack/data/open                 openstates_people_tx.csv  117106
+34: substack/data/open                 openstates_people_va.csv  128833
+35: substack/data/open                 openstates_people_wi.csv  147733
+36: substack/data/open              sc_2024_clarity_summary.zip   13136
+37: substack/data/open                        site_register.csv   42723
+38: substack/data/open                         sites_manual.csv   22705
+39: substack/data/open                       treatment_list.csv   28223
+40: substack/data/open                treatment_list_prereg.csv   27264
+41: substack/data/open       wikipedia_2026_compiled_counts.csv   85271
+                   dir                                     file   bytes
+13:07:27 | done in 0.5 minutes 

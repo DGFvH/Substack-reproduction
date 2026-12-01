@@ -1,0 +1,91 @@
+run 20261110T163126Z | started 2026-11-10 16:31:26 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: follow,files 
+16:31:26 | R24 hosts whose robots.txt closes them to the code under the second limit: 6 | ccclerknj.com, cumberlandcountyclerknj.gov, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:31:27 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:31:27 | R24 record written: output/second_limit_2026.csv | 6 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 8 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                          host             agents_named robots_requests_sent
+1:               ccclerknj.com anthropic-ai, claude-web                    1
+2: cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3:  www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+4:       www.salemcountynj.gov anthropic-ai, claude-web                    1
+5:    www.sullivancountypa.gov             anthropic-ai                    1
+6:      www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  3                 2
+4:                  1                 0
+5:                  1                 0
+6:                  2                 0
+16:31:28 | R25 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server cloudflare  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | http://vr.lancastercountypa.gov/robots.txt 
+16:31:28 | R25 PA TERMS vr.lancastercountypa.gov | no robots.txt (HTTP 404) | proceed 
+16:31:28 | R25 PA Lancaster County results page (the county page's own link: Election Results) | OK | status 200 | bytes 555 | type text/html | server cloudflare | Last-Modified Wed, 22 Nov 2023 16:47:51 GMT  | http://vr.lancastercountypa.gov/ElectionReturns/current.html 
+16:31:28 | R25 PA Lancaster follow http://vr.lancastercountypa.gov/ElectionReturns/current.html | served 555 bytes 
+16:31:28 | R25 PA York follow https://yorkcountypa.gov/963/Election-Results | not served: the host refused the script in an earlier run; not asked again 
+16:31:29 | D61 PA terms: robots.txt | OK | status 200 | bytes 50 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/robots.txt 
+16:31:29 | D61 PA TERMS adamscountypa.gov | robots.txt read (50 bytes, 0 groups): for every client nothing is disallowed | proceed 
+16:31:29 | D61 PA Adams County results file (the county page's own link: 2026 General Election Summary Results (opens in a new window) | OK | status 200 | bytes 44700 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Fri, 06 Nov 2026 17:11:38 GMT  | https://adamscountypa.gov/getmedia/369dc41b-5483-43fc-82c1-8bbb7b187ad0/ElectionSummary2026General.pdf 
+16:31:29 | D61 PA Adams stored PA_Adams_summary.pdf 44700 bytes | sha256 dbbf0a7d40c4c4285265447fc54cd2d8918264a061e3f8cbd360bc72a2d7081b 
+16:31:30 | D62 PA terms: robots.txt | FAILED | status 404 | bytes 3619 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 16:31:30 GMT |  404 - Page not found $.noConflict(); .ttr_vmenu_items li.ttr_vmenu_items_parent {display:inline;} .ttr_menu_items {height:auto !important;} An error has occurr | https://www.co.armstrong.pa.us/robots.txt 
+16:31:30 | D62 PA TERMS www.co.armstrong.pa.us | no robots.txt (HTTP 404) | proceed 
+16:31:31 | D62 PA Armstrong County results file (the county page's own link: Total Precinct Results) | OK | status 200 | bytes 177268 | type application/pdf | server LiteSpeed | Last-Modified Mon, 09 Nov 2026 21:13:10 GMT  | https://www.co.armstrong.pa.us/images/resources/electionresults/unofficial/totals.pdf 
+16:31:31 | D62 PA Armstrong stored PA_Armstrong_summary.pdf 177268 bytes | sha256 f2873db211c7ab749e50d851e83a1389dd779c7dbadfd0a0c66c8e2b5fe1ea7b 
+16:31:42 | D63 PA terms: robots.txt | REFUSED: no response (connection error) (no further request to www.butlercountypa.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://www.butlercountypa.gov/robots.txt 
+16:31:42 | D63 PA TERMS www.butlercountypa.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+16:31:42 | D63 PA Butler County results file (the county page's own link: Election Summary (PDF)) | NOT REQUESTED: the host refused or challenged an earlier request of this run | https://www.butlercountypa.gov/DocumentCenter/View/14552/Election-Summary-PDF 
+16:31:43 | D64 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.cameroncountypa.com/robots.txt 
+16:31:43 | D64 PA TERMS www.cameroncountypa.com | no robots.txt (HTTP 404) | proceed 
+16:31:43 | D64 PA Cameron County results file (the county page's own link: Unofficial Results 2026 General Election) | OK | status 200 | bytes 25301 | type application/pdf | server cloudflare | Last-Modified Wed, 04 Nov 2026 03:34:37 GMT  | https://www.cameroncountypa.com/CAMERON_ENR%20REPORT.pdf?t=202611032234420 
+16:31:43 | D64 PA Cameron stored PA_Cameron_summary.pdf 25301 bytes | sha256 0e5c96ca5341fdcb2baf946ff8b1ab6a08e8bffee75ca3a7515e848055c7425b 
+16:31:44 | D65 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.carboncountypa.gov/robots.txt 
+16:31:44 | D65 PA TERMS www.carboncountypa.gov | no robots.txt (HTTP 404) | proceed 
+16:31:44 | D65 PA Carbon County results file (the county page's own link: View Here) | OK | status 200 | bytes 176060 | type application/pdf | server cloudflare | Last-Modified Wed, 04 Nov 2026 03:42:22 GMT  | https://www.carboncountypa.gov/Document%20Center/Service/Elections%20Voter%20Registration/2026%20General%20ELection%20Nov/ElectionSummaryReportRPT.pdf?t=202611032219040 
+16:31:44 | D65 PA Carbon stored PA_Carbon_summary.pdf 176060 bytes | sha256 342a3ba77d58248af19cfe68299ee0fb894483d88acb1371a56818562eab8100 
+16:31:45 | D66 PA terms: robots.txt | FAILED | status 404 | bytes 1699 | type text/html | server Apache  |  File Not Found body { background-color: #eee; } body, h1, p { font-family: "Helvetica Neue", "Segoe UI", Segoe, Helvetica, Arial, "Lucida Grande", sans-serif;  | http://www.columbiapa.org/robots.txt 
+16:31:45 | D66 PA TERMS www.columbiapa.org | no robots.txt (HTTP 404) | proceed 
+16:31:46 | D66 PA Columbia County results file (the county page's own link: 2026 General Election Unofficial Results) | OK | status 200 | bytes 77278 | type application/pdf | server Apache | Last-Modified Wed, 04 Nov 2026 03:35:52 GMT  | http://www.columbiapa.org/voter/2026/1132026.pdf 
+16:31:46 | D66 PA Columbia stored PA_Columbia_summary.pdf 77278 bytes | sha256 e7d73daff66f282eebe5359bc6bba25e2b176cb2be5d33c06c4c0a11b7756b12 
+16:31:48 | D67 PA terms: robots.txt | OK | status 200 | bytes 175 | type text/plain; charset=utf-8 | server nginx/1.29.8   | https://countyofelkpa.gov/robots.txt 
+16:31:48 | D67 PA TERMS countyofelkpa.gov | robots.txt read (175 bytes, 1 groups): for every client nothing is disallowed | proceed 
+16:31:48 | D67 PA Elk County results file (the county page's own link: Official General Election Results (Media Report): November 3) | OK | status 200 | bytes 34780 | type application/pdf | server Apache | Last-Modified Fri, 06 Nov 2026 16:37:11 GMT  | https://countyofelkpa.gov/wp-content/uploads/2026M_Media.pdf 
+16:31:48 | D67 PA Elk stored PA_Elk_summary.pdf 34780 bytes | sha256 704819e3741168f0df18ef1c6237004308dbba6541f58222a37481ccefd62b4c 
+16:31:49 | D68 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.co.forest.pa.us/robots.txt 
+16:31:49 | D68 PA TERMS www.co.forest.pa.us | no robots.txt (HTTP 404) | proceed 
+16:31:49 | D68 PA Forest County results file (the county page's own link: 2026 November Summary report) | OK | status 200 | bytes 33595 | type application/pdf | server cloudflare | Last-Modified Fri, 06 Nov 2026 17:33:38 GMT  | https://www.co.forest.pa.us/departments/docs/NEW%20DOS%20SUMMARY.pdf?t=202611061233410 
+16:31:49 | D68 PA Forest stored PA_Forest_summary.pdf 33595 bytes | sha256 9fd267b9e3557d29745f01a9b7dacc37197d4bd837bc00be22c787708b83d679 
+16:31:50 | D69 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lawrencecountypa.gov/robots.txt 
+16:31:50 | D69 PA TERMS lawrencecountypa.gov | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+16:31:50 | D69 PA Lawrence County results file (the county page's own link: 2026 General Election Unofficial Results) | OK | status 200 | bytes 40858 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 02:32:18 GMT  | https://lawrencecountypa.gov/getmedia/4e14f6c4-9bae-435d-af0b-a7fb38adec3c/2026-General-Election-Unofficial-First-Drop.pdf 
+16:31:50 | D69 PA Lawrence stored PA_Lawrence_summary.pdf 40858 bytes | sha256 297c129003670334b40df85e5c6e846559803ed2f3edd00f5d1c0ea079692699 
+16:31:51 | D70 PA terms: robots.txt | OK | status 200 | bytes 52 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lebanoncountypa.gov/robots.txt 
+16:31:51 | D70 PA TERMS lebanoncountypa.gov | robots.txt read (52 bytes, 0 groups): for every client nothing is disallowed | proceed 
+16:31:52 | D70 PA Lebanon County results file (the county page's own link: General County Summary Results Report) | OK | status 200 | bytes 24110 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 05 Nov 2026 16:51:26 GMT  | https://lebanoncountypa.gov/getmedia/5b982a5b-faae-4cf5-bb06-d39f5aef102c/SUMMARY-WITH-WRITE-INS.pdf 
+16:31:52 | D70 PA Lebanon stored PA_Lebanon_summary.pdf 24110 bytes | sha256 90805818f97075c2771786fbe291a9c5fe52fbad1ee1c6ffeec1ecf7698c5e41 
+16:31:52 | D71 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.mercercountypa.gov/robots.txt 
+16:31:52 | D71 PA TERMS www.mercercountypa.gov | no robots.txt (HTTP 404) | proceed 
+16:31:53 | D71 PA Mercer County results file (the county page's own link: here) | OK | status 200 | bytes 23614 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 05 Nov 2026 16:06:34 GMT  | https://www.mercercountypa.gov/election/Election.Results/2026/GENERAL/SUMMARY.pdf 
+16:31:53 | D71 PA Mercer stored PA_Mercer_summary.pdf 23614 bytes | sha256 62dd7982282aa5f47a499851064742e83aa59e7c2f8ef30ff3720b40932d9d22 
+16:31:53 | D72 PA terms: robots.txt | OK | status 200 | bytes 54 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.montourcounty.gov/robots.txt 
+16:31:53 | D72 PA TERMS www.montourcounty.gov | robots.txt read (54 bytes, 0 groups): for every client nothing is disallowed | proceed 
+16:31:54 | D72 PA Montour County results file (the county page's own link: Unofficial Election Summary (opens in a new window)) | OK | status 200 | bytes 10600 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Fri, 06 Nov 2026 16:14:02 GMT  | https://www.montourcounty.gov/getmedia/8fab59c7-7dc9-4879-8e3c-adb2c26d07dd/Unofficial-Election-Summary.pdf 
+16:31:54 | D72 PA Montour stored PA_Montour_summary.pdf 10600 bytes | sha256 7ae227959b8a5e3c22b8693ab70fd68d8dfa335754a9457034f012ec6175dc21 
+16:31:54 | D73 PA terms: robots.txt | FAILED | status 404 | bytes 41827 | type text/html; charset=UTF-8 | server NA  |  &quot;404. The requested page/URL wasn't found on this site.&quot; var defaultCalendarColor = "#3788d8"; var ImportCals = []; var calendarProps = {'1' : { 'col | https://pottercountypa.gov/robots.txt 
+16:31:54 | D73 PA TERMS pottercountypa.gov | no robots.txt (HTTP 404) | proceed 
+16:31:55 | D73 PA Potter County results file (the county page's own link: CLICK HERE TO ACCESS) | OK | status 200 | bytes 23533 | type application/pdf | server NA | Last-Modified Fri, 06 Nov 2026 19:24:42 GMT  | https://pottercountypa.gov/Documents/Departments/Voter%20Registration%20and%20Elections/2026/Results/Summary_Results7_11032026.pdf?t=202611061424330 
+16:31:55 | D73 PA Potter stored PA_Potter_summary.pdf 23533 bytes | sha256 84e5559dbfad90a8c8afe27553a211a6f9663ea97c74d4dc5921789ec37f9de1 
+16:31:57 | D74 PA terms: robots.txt | OK | status 200 | bytes 244 | type text/plain | server nginx/1.29.8 | Last-Modified Thu, 21 Jan 2021 23:15:05 GMT  | https://www.snydercounty.org/robots.txt 
+16:31:57 | D74 PA TERMS www.snydercounty.org | robots.txt read (244 bytes, 1 groups): for every client Disallow /wp-content/plugins/ , /wp-admin/ , /readme.html , /refer/; Allow /wp-content/uploads/ | proceed 
+16:31:57 | D74 PA Snyder County results file (the county page's own link: Unofficial Elections Summary) | OK | status 200 | bytes 19966 | type application/pdf | server Apache | Last-Modified Fri, 06 Nov 2026 19:38:28 GMT  | https://www.snydercounty.org/wp-content/uploads/Elections/Election-Summary.pdf 
+16:31:57 | D74 PA Snyder stored PA_Snyder_summary.pdf 19966 bytes | sha256 5d455bf14329991b4f60536443e40c40a595abc9dbb1e4c525c7e03fcfd0aab6 
+16:31:57 | D75 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.tiogacountypa.us/robots.txt 
+16:31:57 | D75 PA TERMS www.tiogacountypa.us | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+16:31:58 | D75 PA Tioga County results file (the county page's own link: Unofficial General Nov 3 2026 (opens in a new window)) | OK | status 200 | bytes 365378 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 03:15:35 GMT  | https://www.tiogacountypa.us/getmedia/89deb223-31ad-4a42-a464-e27b6b77eef0/Unofficial-General-Nov-3-2026.pdf 
+16:31:58 | D75 PA Tioga stored PA_Tioga_summary.pdf 365378 bytes | sha256 3d5a971c20610c6a7b94a32cccb4e7880a30854e2a0c8a294f71df0fba2379ec 
+16:31:58 | D76 PA TERMS warrencountypa.gov | (read earlier today) robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:31:59 | D76 PA Warren County results file (the county page's own link: UNOFFICIAL RESULTS 2026 GENERAL ELECTION Post Adjudication) | OK | status 200 | bytes 193227 | type application/pdf | server NA   | https://warrencountypa.gov/DocumentCenter/View/4040/UNOFFICIAL-RESULTS-2026-GENERAL-ELECTION-Post-Adjudication 
+16:31:59 | D76 PA Warren stored PA_Warren_summary.pdf 193227 bytes | sha256 426beb543ebf3682c9e3cb292c3e1956d26f46817249531f974f68e95d29e162 
+16:32:01 | D77 PA terms: robots.txt | OK | status 200 | bytes 333 | type text/plain; charset=utf-8 | server Apache   | https://wyomingcountypa.gov/robots.txt 
+16:32:01 | D77 PA TERMS wyomingcountypa.gov | robots.txt read (333 bytes, 2 groups): for every client Disallow /wp-content/uploads/wpforms/ | proceed 
+16:32:01 | D77 PA Wyoming County results file (the county page's own link: Wyoming-County-PA-Unofficial-General-Election-Results Novemb) | OK | status 200 | bytes 257897 | type application/pdf | server Apache | Last-Modified Fri, 06 Nov 2026 17:24:39 GMT  | https://wyomingcountypa.gov/wp-content/uploads/Wyoming-County-PA-Unofficial-General-Election-Results-November-3-2026.pdf 
+16:32:01 | D77 PA Wyoming stored PA_Wyoming_summary.pdf 257897 bytes | sha256 37a98318288b3f264c3354cff9798cb7baf3dc3e897a86d0d4f6968cb0721c1c 
+16:32:01 | ROUND6 requests of this run: 35 | made 34 | refused 1 | withheld 1 | hosts stopped: www.butlercountypa.gov 
+16:32:01 | done (R6_ONLY) in 0.6 minutes 

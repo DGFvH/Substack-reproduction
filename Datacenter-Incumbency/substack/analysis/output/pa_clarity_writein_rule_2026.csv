@@ -1,0 +1,8 @@
+county,office_lines,dropped_by_name,dropped_itemised_writeins,kept_without_party,party_coded_lines_named_as_writein,contests_items_exceed_writein_line,largest_dropped,largest_dropped_votes
+Delaware,37,14,0,0,0,0,Unassigned write-ins,1073
+Erie,828,6,812,0,0,0,Write-in,518
+Fayette,891,4,881,0,0,0,Write-in,635
+Luzerne,49,30,0,0,0,0,SCATTER,160
+Pike,12,4,0,0,0,0,Write-in (Total),77
+Washington,24,8,0,0,0,0,Write-in,462
+York,595,20,555,0,0,0,Write-in (Total),271

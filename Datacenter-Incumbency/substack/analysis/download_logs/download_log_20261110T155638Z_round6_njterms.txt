@@ -1,0 +1,37 @@
+run 20261110T155638Z | started 2026-11-10 15:56:38 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: njterms 
+15:56:38 | D10 NJ county clerk sites from the Division of Elections list: 12 of 12 
+        county
+ 1:   Atlantic
+ 2: Burlington
+ 3:   Cape May
+ 4: Cumberland
+ 5: Gloucester
+ 6:     Mercer
+ 7:   Monmouth
+ 8:     Morris
+ 9:      Ocean
+10:      Salem
+11:   Somerset
+12:      Union
+                                                                      site
+ 1:                                   https://www.atlanticcountyclerk.org/
+ 2:                       https://www.co.burlington.nj.us/192/County-Clerk
+ 3:                            http://capemaycountynj.gov/189/County-Clerk
+ 4:                                                  http://ccclerknj.com/
+ 5:                   https://gloucestercountynj.gov/400/Election-Division
+ 6:                    http://www.mercercounty.org/government/county-clerk
+ 7:                                    http://www.monmouthcountyvotes.com/
+ 8:                                      http://www.morriscountyclerk.org/
+ 9:                                       http://www.oceancountyclerk.com/
+10:                                          https://salemcountyclerk.org/
+11: http://www.co.somerset.nj.us/government/elected-officials/county-clerk
+12:                                          http://ucnj.org/county-clerk/
+15:56:39 | D10 NJ terms: robots.txt | FAILED | status 200 | bytes 0 | type text/plain | server Apache | Last-Modified Mon, 11 Dec 2017 16:08:53 GMT |   | https://www.atlanticcountyclerk.org/robots.txt 
+15:56:39 | D10 NJ TERMS www.atlanticcountyclerk.org | no robots.txt (HTTP 200) | proceed 
+15:56:40 | D10 NJ Atlantic County Clerk site page (read for its results link and its terms or policy link) | OK | status 200 | bytes 62924 | type text/html; charset=UTF-8 | server Apache   | https://www.atlanticcountyclerk.org/ 
+15:56:41 | D10 NJ Atlantic County Clerk terms or policy page: Privacy Policy | OK | status 200 | bytes 40118 | type text/html; charset=UTF-8 | server Apache   | https://www.atlanticcountyclerk.org/privacy/ 
+15:56:52 | D10 NJ terms: robots.txt | REFUSED: no response (connection error) (no further request to www.co.burlington.nj.us in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://www.co.burlington.nj.us/robots.txt 
+15:56:52 | D10 NJ TERMS www.co.burlington.nj.us | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+15:56:52 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 62 sites | 9 with a passage that matches the search 
+15:56:52 | ROUND6 requests of this run: 4 | made 4 | refused 1 | withheld 0 | hosts stopped: www.co.burlington.nj.us 
+15:56:52 | done (R6_ONLY) in 0.2 minutes 

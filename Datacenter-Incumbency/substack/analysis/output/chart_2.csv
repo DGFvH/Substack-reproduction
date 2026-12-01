@@ -1,0 +1,6 @@
+cell,party,split,n_treated,estimate_pct,ci95_low,ci95_high,interval_level,descriptive_only,row_label,value_label,ids
+"Both parties, all",pooled,all,75,0.0890127245233944,-0.295141764634819,0.473167213681608,95,FALSE,All seats,+0.1 (75 seats),ci16_pre_all
+"Both parties, contested",pooled,contested,40,0.108663332514993,-0.426856502824869,0.644183167854854,95,FALSE,Contested projects,+0.1 (40 seats),ci16_pre_contested
+"Both parties, quiet",pooled,quiet,35,0.0665548868187107,-0.513398042923565,0.646507816560986,95,FALSE,Quiet projects,+0.1 (35 seats),ci16_pre_quiet
+"Democratic incumbents, all",DEMOCRAT,all,22,0.409478127699996,-0.481723667703971,1.30067992310396,95,FALSE,Democrats,+0.4 (22 seats),ci16_pre_democrat
+"Republican incumbents, all",REPUBLICAN,all,52,-0.00770511736235107,-0.425070969017708,0.409660734293006,95,FALSE,Republicans,0.0 (52 seats),ci16_pre_republican

@@ -1,0 +1,7 @@
+run 20261110T154612Z | started 2026-11-10 15:46:12 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map 
+15:46:13 | R20 PA counties needed: 64 | in the state list with a site: 64 | not in the list:  
+15:46:16 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:46:16 GMT  | https://www.juniataco.org/robots.txt 
+15:46:16 | R20 PA TERMS www.juniataco.org | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:46:25 | R20 PA Juniata County election office page (depth 0; read for its results source) | FAILED | status 404 | bytes 72677 | type text/html; charset=utf-8 | server cloudflare  |  (function(w,d,s,l,i){w.GAMeasurementID='G-4VVZ4YK6JF';w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName( | https://www.juniataco.org/departments/voter-registration 
+15:46:26 | R20 PA terms: robots.txt | OK | status 200 | bytes 210 | type text/plain | server cloudflare | Last-Modified Mon, 07 Feb 2022 13:18:59 GMT  | https://schuylkillcountypa.gov/robots.txt 
+15:46:26 | R20 PA TERMS schuylkillcountypa.gov | robots.txt read (210 bytes, 6 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 

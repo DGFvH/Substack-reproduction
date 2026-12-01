@@ -1,0 +1,7 @@
+NOTES_2026-11-28_addendum.txt - NON-OFFICIAL compiled data for blocked state OK (OpenElections, saved unchanged). Times UTC.
+file | page address | downloaded (UTC) | status
+OK_openelections_20261103_general_county_2026-11-28.csv | https://github.com/openelections/openelections-data-ok/blob/master/2026/20261103__ok__general__county.csv | 2026-11-28T12:23:10Z | OpenElections volunteer compilation, not official. Last commit 08b3524d4f, 2026-11-22T21:26:05Z, message begins "Fix duplicate ENR races in 2026 results" (built from Oklahoma's election-night reporting export). Columns: county,office,district,candidate,party,absentee_mail,early_voting,election_day,votes. Whether figures are certified is not stated.
+OK_openelections_20261103_general_precinct_2026-11-28.csv | https://github.com/openelections/openelections-data-ok/blob/master/2026/20261103__ok__general__precinct.csv | 2026-11-28T12:23:11Z | Same source and commit. Precinct level; includes U.S. House, State Senate, State House. 7.4 MB - zip before upload.
+RETRY | https://www.electionreturns.pa.gov/ReportCenter/Reports | 2026-11-28T12:22:23Z | Still BLOCKED: "Access denied - Error 16" (Imperva), shows the user's own IP.
+RETRY | https://results.okelections.us/OKER/?elecDate=20261103 | 2026-11-28T12:22Z | Still BLOCKED: "403 Forbidden".
+NOT FOUND | https://github.com/openelections/openelections-data-pa/tree/master/2026 | 2026-11-28T12:23Z | No 20261103 general election files yet (statewide or county folder).

@@ -1,0 +1,88 @@
+run 20261112T155650Z | started 2026-11-12 15:56:50 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: njterms 
+15:56:50 | R27 the round 6 record of the second limit is frozen as substack/analysis/output/second_limit_round6_record.csv 
+15:56:51 | R27 hosts whose robots.txt names Claude-User, Claude-Web or anthropic-ai: 9 | closed for every path: www.montgomerycountypa.gov | closed for some paths: www.sullivancountypa.gov | open (training list only): ccclerknj.com, cumberlandcountyclerknj.gov, data.capitol.texas.gov, electionarchive.washtenaw.org, goelect.txelections.civixapps.com, www.salemcountynj.gov, www.washingtoncopa.gov 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): page_NJ_Cumberland_County_Clerk.html | http://ccclerknj.com/ 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): terms_NJ_Cumberland_County_Clerk.html | https://cumberlandcountyclerknj.gov/legal-notices-advertisements/ 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): terms_NJ_Salem_County_Clerk.html | https://www.salemcountynj.gov/legal-statement/ 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): map_PA_Sullivan_0.html | https://www.sullivancountypa.gov/offices/election-bureau 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): map_PA_Washington_0.html | https://www.washingtoncopa.gov/elections 
+15:56:51 | R27 cached page moved back (its address is not closed under the settled limit): terms_map_PA_Washington.html | https://www.washingtoncopa.gov/privacy-policy 
+15:56:52 | R27 county reconnaissance rows rebuilt from the cached pages (the county site is not closed under the settled limit): PA Sullivan; PA Washington 
+15:56:52 | R20 PA counties needed: 2 | in the state list with a site: 2 | not in the list:  
+15:56:53 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 77 counties 
+    state                                           kind  N
+ 1:    MI           county site not served to the script  1
+ 2:    MI no results source recognised on the pages read  1
+ 3:    PA            another results application or page  9
+ 4:    PA         results file linked on the county page 15
+ 5:    PA no results source recognised on the pages read 14
+ 6:    PA           LiveVoterTurnout results application  3
+ 7:    PA           county site not served to the script 14
+ 8:    PA                    Clarity results application  8
+ 9:    PA                  closed under the second limit  1
+10:    WI no results source recognised on the pages read  2
+11:    WI           county site not served to the script  5
+12:    WI            another results application or page  1
+13:    WI         results file linked on the county page  3
+15:56:53 | R27 Montgomery county file PA_Montgomery_summary.pdf returned to the code's sources: its own address https://webapp07.montcopa.org/election/2026UnofficialGeneralElectionSummaryReport.pdf is not closed under the settled limit 
+15:56:54 | R27 terms scan rows resting on an address closed under the settled limit: 1 | PA Montgomery County 
+15:56:54 | R27 record written: output/second_limit_2026.csv | 9 hosts | cached pages set aside: 0 | moved back: 6 | county files set aside: 0 | returned: 1 
+                                host             agents_named
+1:                     ccclerknj.com                         
+2:       cumberlandcountyclerknj.gov                         
+3:            data.capitol.texas.gov                         
+4:     electionarchive.washtenaw.org                         
+5: goelect.txelections.civixapps.com                         
+6:        www.montgomerycountypa.gov anthropic-ai, claude-web
+7:             www.salemcountynj.gov                         
+8:          www.sullivancountypa.gov             anthropic-ai
+9:            www.washingtoncopa.gov                         
+    agents_in_training_list
+1: anthropic-ai, claude-web
+2: anthropic-ai, claude-web
+3: anthropic-ai, claude-web
+4:             anthropic-ai
+5: anthropic-ai, claude-web
+6:                         
+7: anthropic-ai, claude-web
+8:                         
+9: anthropic-ai, claude-web
+                                                              status
+1: open: named only in a list the file presents as training crawlers
+2: open: named only in a list the file presents as training crawlers
+3: open: named only in a list the file presents as training crawlers
+4: open: named only in a list the file presents as training crawlers
+5: open: named only in a list the file presents as training crawlers
+6:                                             closed for every path
+7: open: named only in a list the file presents as training crawlers
+8:                           closed for the paths its list disallows
+9: open: named only in a list the file presents as training crawlers
+15:56:54 | D10 NJ county clerk sites from the Division of Elections list: 12 of 12 
+        county
+ 1:   Atlantic
+ 2: Burlington
+ 3:   Cape May
+ 4: Cumberland
+ 5: Gloucester
+ 6:     Mercer
+ 7:   Monmouth
+ 8:     Morris
+ 9:      Ocean
+10:      Salem
+11:   Somerset
+12:      Union
+                                                                      site
+ 1:                                   https://www.atlanticcountyclerk.org/
+ 2:                       https://www.co.burlington.nj.us/192/County-Clerk
+ 3:                            http://capemaycountynj.gov/189/County-Clerk
+ 4:                                                  http://ccclerknj.com/
+ 5:                   https://gloucestercountynj.gov/400/Election-Division
+ 6:                    http://www.mercercounty.org/government/county-clerk
+ 7:                                    http://www.monmouthcountyvotes.com/
+ 8:                                      http://www.morriscountyclerk.org/
+ 9:                                       http://www.oceancountyclerk.com/
+10:                                          https://salemcountyclerk.org/
+11: http://www.co.somerset.nj.us/government/elected-officials/county-clerk
+12:                                          http://ucnj.org/county-clerk/
+15:56:55 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 69 sites | 10 with a passage that matches the search 
+15:56:55 | done (R6_ONLY) in 0.1 minutes 

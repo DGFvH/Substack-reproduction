@@ -1,0 +1,13 @@
+contested_unit,unit_id,incumbent,party,projects,max_it_mw,max_size_bn,site_date
+contested,WI:upper:21,VAN H WANGGAARD,REPUBLICAN,Microsoft Fairwater Wisconsin,2263,85.726966,2023-07-14
+contested,NM:ushouse:2,GABE VASQUEZ,DEMOCRAT,Project Jupiter (Stargate New Mexico); Meta Los Lunas,1750,165,2024-07-24
+contested,NM:lower:34,Ray Lara,DEMOCRAT,Project Jupiter (Stargate New Mexico),1750,165,2025-09-19
+contested,TN:upper:29,RAUMESH AKBARI,DEMOCRAT,xAI Colossus 2; xAI Colossus 1,1531,57.997342,2024-04-24
+contested,TN:lower:85,JESSE CHISM,DEMOCRAT,xAI Colossus 2,1531,57.997342,2025-02-28
+contested,IA:ushouse:2,ASHLEY HINSON,REPUBLICAN,QTS Cedar Rapids (Fairfax); Google Cedar Rapids,1133,42.920306,2024-06-14
+quiet,TX:lower:68,SPILLER,REPUBLICAN,OpenAI Stargate Shackelford (Vantage Frontier),1400,53.0348,2025-08-01
+quiet,TX:upper:31,Kevin Sparks,REPUBLICAN,Anthropic Barber Lake (Cipher); Goodnight,1006,38.109292,2025-05-19
+quiet,TX:lower:86,SMITHEE,REPUBLICAN,Goodnight,1006,38.109292,2025-05-19
+quiet,TX:lower:17,GERDES,REPUBLICAN,OpenAI Stargate Milam,857,32.464874,2025-09-27
+quiet,TX:upper:5,SCHWERTNER,REPUBLICAN,OpenAI Stargate Milam,857,32.464874,2025-09-27
+quiet,TX:upper:28,Charles Perry,REPUBLICAN,OpenAI Stargate Abilene; Crusoe Abilene Expansion; CoreWeave Helios,824,31.214768,2024-05-31

@@ -1,0 +1,134 @@
+unit_id,needed,treated,chamber,dist,n_expected,n_present,missing,outside_tiger,all_counties_present,units_reporting,units_total,all_finite,all_reporting,complete,detail
+PA:lower:3,TRUE,FALSE,lower,3,1,1,"","",TRUE,30,30,TRUE,TRUE,TRUE,Erie 30 of 30
+PA:lower:8,TRUE,FALSE,lower,8,2,1,Butler,"",FALSE,0,74,TRUE,FALSE,FALSE,Lawrence 0 of 74
+PA:lower:52,TRUE,FALSE,lower,52,1,1,"","",TRUE,38,38,TRUE,TRUE,TRUE,Fayette 38 of 38
+PA:lower:95,TRUE,FALSE,lower,95,1,1,"","",TRUE,25,25,TRUE,TRUE,TRUE,York 25 of 25
+PA:lower:96,TRUE,TRUE,lower,96,1,1,"","",TRUE,39,39,TRUE,TRUE,TRUE,Lancaster 39 of 39
+PA:lower:117,TRUE,TRUE,lower,117,1,1,"","",TRUE,40,40,TRUE,TRUE,TRUE,Luzerne 40 of 40
+PA:lower:126,TRUE,FALSE,lower,126,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:140,TRUE,TRUE,lower,140,1,1,"","",TRUE,33,33,TRUE,TRUE,TRUE,Bucks 33 of 33
+PA:lower:144,TRUE,FALSE,lower,144,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Bucks 28 of 28
+PA:lower:165,TRUE,FALSE,lower,165,1,1,"","",TRUE,45,45,TRUE,TRUE,TRUE,Delaware 45 of 45
+PA:upper:10,TRUE,TRUE,upper,10,1,1,"","",TRUE,131,131,TRUE,TRUE,TRUE,Bucks 131 of 131
+PA:upper:22,TRUE,FALSE,upper,22,2,1,Lackawanna,"",FALSE,54,54,TRUE,TRUE,FALSE,Luzerne 54 of 54
+PA:upper:44,TRUE,FALSE,upper,44,3,3,"","",TRUE,100,100,FALSE,FALSE,FALSE,Berks no reporting line; Chester 83 of 83; Montgomery 17 of 17
+PA:ushouse:1,TRUE,TRUE,ushouse,1,2,2,"","",TRUE,359,359,TRUE,TRUE,TRUE,Bucks 304 of 304; Montgomery 55 of 55
+PA:ushouse:7,TRUE,FALSE,ushouse,7,4,2,Lehigh; Northampton,"",FALSE,54,54,TRUE,TRUE,FALSE,Carbon 51 of 51; Monroe 3 of 3
+PA:ushouse:8,TRUE,FALSE,ushouse,8,5,3,Lackawanna; Wayne,"",FALSE,228,228,TRUE,TRUE,FALSE,Luzerne 159 of 159; Monroe 52 of 52; Pike 17 of 17
+PA:ushouse:9,TRUE,TRUE,ushouse,9,12,4,Bradford; Columbia; Lycoming; Northumberland; Schuylkill; Sullivan; Susquehanna; Wyoming,"",FALSE,43,103,FALSE,FALSE,FALSE,Berks no reporting line; Lebanon 0 of 60; Luzerne 28 of 28; Montour 15 of 15
+PA:ushouse:10,TRUE,FALSE,ushouse,10,3,1,Cumberland; Dauphin,"",FALSE,75,75,TRUE,TRUE,FALSE,York 75 of 75
+PA:ushouse:11,TRUE,TRUE,ushouse,11,2,2,"","",TRUE,328,328,TRUE,TRUE,TRUE,Lancaster 241 of 241; York 87 of 87
+PA:ushouse:13,TRUE,FALSE,ushouse,13,12,1,Bedford; Blair; Cambria; Cumberland; Franklin; Fulton; Huntingdon; Juniata; Mifflin; Perry; Somerset,"",FALSE,0,53,TRUE,FALSE,FALSE,Adams 0 of 53
+PA:ushouse:14,TRUE,FALSE,ushouse,14,6,2,Greene; Indiana; Somerset; Westmoreland,"",FALSE,222,222,TRUE,TRUE,FALSE,Fayette 66 of 66; Washington 156 of 156
+PA:ushouse:15,TRUE,FALSE,ushouse,15,18,8,Centre; Clarion; Clearfield; Clinton; Indiana; Jefferson; Lycoming; McKean; Union; Venango,"",FALSE,0,146,FALSE,FALSE,FALSE,Armstrong no reporting line; Cameron 0 of 10; Elk 0 of 29; Forest 0 of 9; Potter 0 of 32; Snyder 0 of 25; Tioga 0 of 41; Warren no reporting line
+PA:ushouse:16,TRUE,FALSE,ushouse,16,6,3,Butler; Crawford; Venango,"",FALSE,149,313,TRUE,FALSE,FALSE,Erie 149 of 149; Lawrence 0 of 74; Mercer 0 of 90
+PA:lower:1,FALSE,,lower,1,1,1,"","",TRUE,45,45,TRUE,TRUE,TRUE,Erie 45 of 45
+PA:lower:2,FALSE,,lower,2,1,1,"","",TRUE,34,34,TRUE,TRUE,TRUE,Erie 34 of 34
+PA:lower:4,FALSE,,lower,4,1,1,"","",TRUE,35,35,TRUE,TRUE,TRUE,Erie 35 of 35
+PA:lower:5,FALSE,,lower,5,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:6,FALSE,,lower,6,2,1,Crawford,"",FALSE,5,5,TRUE,TRUE,FALSE,Erie 5 of 5
+PA:lower:7,FALSE,,lower,7,1,1,"","",TRUE,0,90,TRUE,FALSE,FALSE,Mercer 0 of 90
+PA:lower:9,FALSE,,lower,9,1,1,"","",TRUE,0,74,TRUE,FALSE,FALSE,Lawrence 0 of 74
+PA:lower:13,FALSE,,lower,13,1,1,"","",TRUE,20,20,TRUE,TRUE,TRUE,Chester 20 of 20
+PA:lower:15,FALSE,,lower,15,2,1,Beaver,"",FALSE,22,22,TRUE,TRUE,FALSE,Washington 22 of 22
+PA:lower:17,FALSE,,lower,17,2,1,Butler,"",FALSE,0,90,TRUE,FALSE,FALSE,Mercer 0 of 90
+PA:lower:18,FALSE,,lower,18,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Bucks 28 of 28
+PA:lower:26,FALSE,,lower,26,1,1,"","",TRUE,35,35,TRUE,TRUE,TRUE,Chester 35 of 35
+PA:lower:29,FALSE,,lower,29,1,1,"","",TRUE,29,29,TRUE,TRUE,TRUE,Bucks 29 of 29
+PA:lower:31,FALSE,,lower,31,1,1,"","",TRUE,30,30,TRUE,TRUE,TRUE,Bucks 30 of 30
+PA:lower:37,FALSE,,lower,37,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Lancaster 28 of 28
+PA:lower:39,FALSE,,lower,39,2,1,Allegheny,"",FALSE,13,13,TRUE,TRUE,FALSE,Washington 13 of 13
+PA:lower:40,FALSE,,lower,40,2,1,Allegheny,"",FALSE,12,12,TRUE,TRUE,FALSE,Washington 12 of 12
+PA:lower:41,FALSE,,lower,41,1,1,"","",TRUE,32,32,TRUE,TRUE,TRUE,Lancaster 32 of 32
+PA:lower:43,FALSE,,lower,43,1,1,"","",TRUE,21,21,TRUE,TRUE,TRUE,Lancaster 21 of 21
+PA:lower:46,FALSE,,lower,46,2,1,Allegheny,"",FALSE,28,28,TRUE,TRUE,FALSE,Washington 28 of 28
+PA:lower:47,FALSE,,lower,47,1,1,"","",TRUE,21,21,TRUE,TRUE,TRUE,York 21 of 21
+PA:lower:48,FALSE,,lower,48,1,1,"","",TRUE,44,44,TRUE,TRUE,TRUE,Washington 44 of 44
+PA:lower:49,FALSE,,lower,49,1,1,"","",TRUE,36,36,TRUE,TRUE,TRUE,Lancaster 36 of 36
+PA:lower:50,FALSE,,lower,50,2,1,Greene,"",FALSE,37,37,TRUE,TRUE,FALSE,Washington 37 of 37
+PA:lower:51,FALSE,,lower,51,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Fayette 28 of 28
+PA:lower:53,FALSE,,lower,53,1,1,"","",TRUE,30,30,TRUE,TRUE,TRUE,Montgomery 30 of 30
+PA:lower:54,FALSE,,lower,54,1,1,"","",TRUE,29,29,TRUE,TRUE,TRUE,Montgomery 29 of 29
+PA:lower:61,FALSE,,lower,61,1,1,"","",TRUE,33,33,TRUE,TRUE,TRUE,Montgomery 33 of 33
+PA:lower:63,FALSE,,lower,63,2,1,Clarion,"",FALSE,0,0,FALSE,FALSE,FALSE,Armstrong no reporting line
+PA:lower:65,FALSE,,lower,65,3,1,Crawford; Warren,"",FALSE,0,9,TRUE,FALSE,FALSE,Forest 0 of 9
+PA:lower:67,FALSE,,lower,67,3,2,McKean,"",FALSE,0,42,TRUE,FALSE,FALSE,Cameron 0 of 10; Potter 0 of 32
+PA:lower:70,FALSE,,lower,70,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Montgomery 28 of 28
+PA:lower:74,FALSE,,lower,74,1,1,"","",TRUE,26,26,TRUE,TRUE,TRUE,Chester 26 of 26
+PA:lower:91,FALSE,,lower,91,1,1,"","",TRUE,0,53,TRUE,FALSE,FALSE,Adams 0 of 53
+PA:lower:92,FALSE,,lower,92,1,1,"","",TRUE,19,19,TRUE,TRUE,TRUE,York 19 of 19
+PA:lower:93,FALSE,,lower,93,1,1,"","",TRUE,30,30,TRUE,TRUE,TRUE,York 30 of 30
+PA:lower:94,FALSE,,lower,94,1,1,"","",TRUE,26,26,TRUE,TRUE,TRUE,York 26 of 26
+PA:lower:97,FALSE,,lower,97,1,1,"","",TRUE,28,28,TRUE,TRUE,TRUE,Lancaster 28 of 28
+PA:lower:98,FALSE,,lower,98,2,2,"","",TRUE,22,82,TRUE,FALSE,FALSE,Lancaster 22 of 22; Lebanon 0 of 60
+PA:lower:99,FALSE,,lower,99,2,2,"","",TRUE,15,15,FALSE,FALSE,FALSE,Berks no reporting line; Lancaster 15 of 15
+PA:lower:100,FALSE,,lower,100,1,1,"","",TRUE,20,20,TRUE,TRUE,TRUE,Lancaster 20 of 20
+PA:lower:101,FALSE,,lower,101,1,1,"","",TRUE,0,60,TRUE,FALSE,FALSE,Lebanon 0 of 60
+PA:lower:102,FALSE,,lower,102,1,1,"","",TRUE,0,60,TRUE,FALSE,FALSE,Lebanon 0 of 60
+PA:lower:108,FALSE,,lower,108,2,1,Northumberland,"",FALSE,15,15,TRUE,TRUE,FALSE,Montour 15 of 15
+PA:lower:115,FALSE,,lower,115,1,1,"","",TRUE,18,18,TRUE,TRUE,TRUE,Monroe 18 of 18
+PA:lower:116,FALSE,,lower,116,2,1,Schuylkill,"",FALSE,18,18,TRUE,TRUE,FALSE,Luzerne 18 of 18
+PA:lower:118,FALSE,,lower,118,2,1,Lackawanna,"",FALSE,23,23,TRUE,TRUE,FALSE,Luzerne 23 of 23
+PA:lower:119,FALSE,,lower,119,1,1,"","",TRUE,35,35,TRUE,TRUE,TRUE,Luzerne 35 of 35
+PA:lower:120,FALSE,,lower,120,1,1,"","",TRUE,37,37,TRUE,TRUE,TRUE,Luzerne 37 of 37
+PA:lower:121,FALSE,,lower,121,1,1,"","",TRUE,33,33,TRUE,TRUE,TRUE,Luzerne 33 of 33
+PA:lower:122,FALSE,,lower,122,1,1,"","",TRUE,51,51,TRUE,TRUE,TRUE,Carbon 51 of 51
+PA:lower:124,FALSE,,lower,124,2,1,Schuylkill,"",FALSE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:127,FALSE,,lower,127,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:128,FALSE,,lower,128,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:129,FALSE,,lower,129,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:130,FALSE,,lower,130,1,1,"","",TRUE,0,0,FALSE,FALSE,FALSE,Berks no reporting line
+PA:lower:131,FALSE,,lower,131,3,1,Lehigh; Northampton,"",FALSE,9,9,TRUE,TRUE,FALSE,Montgomery 9 of 9
+PA:lower:139,FALSE,,lower,139,2,1,Wayne,"",FALSE,12,12,TRUE,TRUE,FALSE,Pike 12 of 12
+PA:lower:141,FALSE,,lower,141,1,1,"","",TRUE,39,39,TRUE,TRUE,TRUE,Bucks 39 of 39
+PA:lower:142,FALSE,,lower,142,1,1,"","",TRUE,30,30,TRUE,TRUE,TRUE,Bucks 30 of 30
+PA:lower:143,FALSE,,lower,143,1,1,"","",TRUE,27,27,TRUE,TRUE,TRUE,Bucks 27 of 27
+PA:lower:145,FALSE,,lower,145,1,1,"","",TRUE,29,29,TRUE,TRUE,TRUE,Bucks 29 of 29
+PA:lower:146,FALSE,,lower,146,1,1,"","",TRUE,23,23,TRUE,TRUE,TRUE,Montgomery 23 of 23
+PA:lower:147,FALSE,,lower,147,1,1,"","",TRUE,23,23,TRUE,TRUE,TRUE,Montgomery 23 of 23
+PA:lower:148,FALSE,,lower,148,1,1,"","",TRUE,39,39,TRUE,TRUE,TRUE,Montgomery 39 of 39
+PA:lower:149,FALSE,,lower,149,1,1,"","",TRUE,36,36,TRUE,TRUE,TRUE,Montgomery 36 of 36
+PA:lower:150,FALSE,,lower,150,1,1,"","",TRUE,21,21,TRUE,TRUE,TRUE,Montgomery 21 of 21
+PA:lower:151,FALSE,,lower,151,1,1,"","",TRUE,37,37,TRUE,TRUE,TRUE,Montgomery 37 of 37
+PA:lower:152,FALSE,,lower,152,1,1,"","",TRUE,33,33,TRUE,TRUE,TRUE,Montgomery 33 of 33
+PA:lower:153,FALSE,,lower,153,1,1,"","",TRUE,43,43,TRUE,TRUE,TRUE,Montgomery 43 of 43
+PA:lower:154,FALSE,,lower,154,1,1,"","",TRUE,45,45,TRUE,TRUE,TRUE,Montgomery 45 of 45
+PA:lower:155,FALSE,,lower,155,1,1,"","",TRUE,24,24,TRUE,TRUE,TRUE,Chester 24 of 24
+PA:lower:156,FALSE,,lower,156,1,1,"","",TRUE,29,29,TRUE,TRUE,TRUE,Chester 29 of 29
+PA:lower:157,FALSE,,lower,157,1,1,"","",TRUE,37,37,TRUE,TRUE,TRUE,Chester 37 of 37
+PA:lower:158,FALSE,,lower,158,1,1,"","",TRUE,24,24,TRUE,TRUE,TRUE,Chester 24 of 24
+PA:lower:159,FALSE,,lower,159,1,1,"","",TRUE,47,47,TRUE,TRUE,TRUE,Delaware 47 of 47
+PA:lower:160,FALSE,,lower,160,2,2,"","",TRUE,38,38,TRUE,TRUE,TRUE,Chester 13 of 13; Delaware 25 of 25
+PA:lower:161,FALSE,,lower,161,1,1,"","",TRUE,42,42,TRUE,TRUE,TRUE,Delaware 42 of 42
+PA:lower:162,FALSE,,lower,162,1,1,"","",TRUE,39,39,TRUE,TRUE,TRUE,Delaware 39 of 39
+PA:lower:163,FALSE,,lower,163,1,1,"","",TRUE,40,40,TRUE,TRUE,TRUE,Delaware 40 of 40
+PA:lower:164,FALSE,,lower,164,1,1,"","",TRUE,44,44,TRUE,TRUE,TRUE,Delaware 44 of 44
+PA:lower:166,FALSE,,lower,166,1,1,"","",TRUE,47,47,TRUE,TRUE,TRUE,Delaware 47 of 47
+PA:lower:167,FALSE,,lower,167,1,1,"","",TRUE,22,22,TRUE,TRUE,TRUE,Chester 22 of 22
+PA:lower:168,FALSE,,lower,168,1,1,"","",TRUE,32,32,TRUE,TRUE,TRUE,Delaware 32 of 32
+PA:lower:169,FALSE,,lower,169,1,1,"","",TRUE,22,22,TRUE,TRUE,TRUE,York 22 of 22
+PA:lower:176,FALSE,,lower,176,1,1,"","",TRUE,16,16,TRUE,TRUE,TRUE,Monroe 16 of 16
+PA:lower:178,FALSE,,lower,178,1,1,"","",TRUE,31,31,TRUE,TRUE,TRUE,Bucks 31 of 31
+PA:lower:185,FALSE,,lower,185,2,1,Philadelphia,"",FALSE,7,7,TRUE,TRUE,FALSE,Delaware 7 of 7
+PA:lower:189,FALSE,,lower,189,2,2,"","",TRUE,26,26,TRUE,TRUE,TRUE,Monroe 21 of 21; Pike 5 of 5
+PA:lower:191,FALSE,,lower,191,2,1,Philadelphia,"",FALSE,15,15,TRUE,TRUE,FALSE,Delaware 15 of 15
+PA:lower:193,FALSE,,lower,193,2,1,Cumberland,"",FALSE,0,53,TRUE,FALSE,FALSE,Adams 0 of 53
+PA:lower:196,FALSE,,lower,196,1,1,"","",TRUE,19,19,TRUE,TRUE,TRUE,York 19 of 19
+PA:upper:4,FALSE,,upper,4,2,1,Philadelphia,"",FALSE,84,84,TRUE,TRUE,FALSE,Montgomery 84 of 84
+PA:upper:6,FALSE,,upper,6,1,1,"","",TRUE,125,125,TRUE,TRUE,TRUE,Bucks 125 of 125
+PA:upper:8,FALSE,,upper,8,2,1,Philadelphia,"",FALSE,43,43,TRUE,TRUE,FALSE,Delaware 43 of 43
+PA:upper:12,FALSE,,upper,12,1,1,"","",TRUE,141,141,TRUE,TRUE,TRUE,Montgomery 141 of 141
+PA:upper:16,FALSE,,upper,16,2,1,Lehigh,"",FALSE,48,48,TRUE,TRUE,FALSE,Bucks 48 of 48
+PA:upper:20,FALSE,,upper,20,5,2,Susquehanna; Wayne; Wyoming,"",FALSE,89,89,TRUE,TRUE,FALSE,Luzerne 72 of 72; Pike 17 of 17
+PA:upper:24,FALSE,,upper,24,2,2,"","",TRUE,76,76,FALSE,FALSE,FALSE,Berks no reporting line; Montgomery 76 of 76
+PA:upper:26,FALSE,,upper,26,1,1,"","",TRUE,173,173,TRUE,TRUE,TRUE,Delaware 173 of 173
+PA:upper:28,FALSE,,upper,28,1,1,"","",TRUE,103,103,TRUE,TRUE,TRUE,York 103 of 103
+PA:upper:32,FALSE,,upper,32,3,1,Bedford; Somerset,"",FALSE,66,66,TRUE,TRUE,FALSE,Fayette 66 of 66
+PA:upper:36,FALSE,,upper,36,1,1,"","",TRUE,120,120,TRUE,TRUE,TRUE,Lancaster 120 of 120
+PA:upper:40,FALSE,,upper,40,3,1,Lackawanna; Wayne,"",FALSE,55,55,TRUE,TRUE,FALSE,Monroe 55 of 55
+PA:upper:46,FALSE,,upper,46,3,1,Beaver; Greene,"",FALSE,156,156,TRUE,TRUE,FALSE,Washington 156 of 156
+PA:upper:48,FALSE,,upper,48,3,3,"","",TRUE,12,72,FALSE,FALSE,FALSE,Berks no reporting line; Lancaster 12 of 12; Lebanon 0 of 60
+PA:upper:50,FALSE,,upper,50,3,2,Crawford,"",FALSE,0,164,TRUE,FALSE,FALSE,Lawrence 0 of 74; Mercer 0 of 90
+PA:ushouse:4,FALSE,,ushouse,4,2,2,"","",TRUE,316,316,FALSE,FALSE,FALSE,Berks no reporting line; Montgomery 316 of 316
+PA:ushouse:5,FALSE,,ushouse,5,3,2,Philadelphia,"",FALSE,442,442,TRUE,TRUE,FALSE,Delaware 383 of 383; Montgomery 59 of 59
+PA:ushouse:6,FALSE,,ushouse,6,2,2,"","",TRUE,230,230,FALSE,FALSE,FALSE,Berks no reporting line; Chester 230 of 230

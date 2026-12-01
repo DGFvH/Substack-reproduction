@@ -1,0 +1,26 @@
+run 20261110T165553Z | started 2026-11-10 16:55:53 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: limit2 
+16:55:54 | R24 hosts whose robots.txt closes them to the code under the second limit: 9 | ccclerknj.com, cumberlandcountyclerknj.gov, data.capitol.texas.gov, electionarchive.washtenaw.org, goelect.txelections.civixapps.com, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:55:54 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:55:54 | R24 record written: output/second_limit_2026.csv | 9 hosts | page requests sent before the limit was built in: 13 | robots.txt requests: 11 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                                host             agents_named
+1:                     ccclerknj.com anthropic-ai, claude-web
+2:       cumberlandcountyclerknj.gov anthropic-ai, claude-web
+3:            data.capitol.texas.gov anthropic-ai, claude-web
+4:     electionarchive.washtenaw.org             anthropic-ai
+5: goelect.txelections.civixapps.com anthropic-ai, claude-web
+6:        www.montgomerycountypa.gov anthropic-ai, claude-web
+7:             www.salemcountynj.gov anthropic-ai, claude-web
+8:          www.sullivancountypa.gov             anthropic-ai
+9:            www.washingtoncopa.gov anthropic-ai, claude-web
+   robots_requests_sent page_requests_sent requests_withheld
+1:                    1                  1                 0
+2:                    1                  1                 0
+3:                    1                  3                 1
+4:                    1                  0                 0
+5:                    1                  1                 1
+6:                    3                  3                 2
+7:                    1                  1                 0
+8:                    1                  1                 0
+9:                    1                  2                 0
+16:55:54 | ROUND6 requests of this run: 0 | made 0 | refused 0 | withheld 0 | hosts stopped:  
+16:55:54 | done (R6_ONLY) in 0 minutes 

@@ -1,0 +1,157 @@
+run 20261110T130946Z | started 2026-11-10 13:09:46 UTC | client string: open-data-research/1.0 (R; open-data research) | R5_ONLY steps: nj,pa,hosts 
+13:09:46 | R15 NJ: the county exports by code (the eleven Clarity sites share one host: one request per second across them) 
+13:09:47 | D41-D54 NJ terms: robots.txt | FAILED | status 404 | bytes 2616 | type text/html; charset=utf-8 | server CloudFront  |  Election Night Reporting #navTop { margin: 0; background:#FFFFFF; height:24px; text-align:right; color:#690949; } #navTop h1 { font-family: Arial, Helvetica, s | https://results.enr.clarityelections.com/robots.txt 
+13:09:47 | D41-D54 NJ TERMS results.enr.clarityelections.com | no robots.txt (HTTP 404) | proceed 
+13:09:47 | D41 NJ Atlantic current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Wed, 04 Nov 2026 04:14:37 GMT  | https://results.enr.clarityelections.com/NJ/Atlantic/127487/current_ver.txt 
+13:09:48 | D41 NJ Atlantic Summary CSV export reports/summary.zip (election 127487, version 385042) | OK | status 200 | bytes 4418 | type application/zip | server CloudFront | Last-Modified Wed, 04 Nov 2026 04:14:09 GMT  | https://results.enr.clarityelections.com/NJ/Atlantic/127487/385042/reports/summary.zip 
+13:09:49 | D41 NJ Atlantic stored NJ_Atlantic_summary.zip 4418 bytes | version 385042 | sha256 fc244daf85039cea5b80186536f0c4c01885b0c616d7bf82963b179616614e52 
+13:09:49 | D42 NJ Burlington current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Mon, 09 Nov 2026 21:18:11 GMT  | https://results.enr.clarityelections.com/NJ/Burlington/127582/current_ver.txt 
+13:09:50 | D42 NJ Burlington Summary CSV export reports/summary.zip (election 127582, version 386302) | OK | status 200 | bytes 79721 | type application/zip | server CloudFront | Last-Modified Mon, 09 Nov 2026 21:17:01 GMT  | https://results.enr.clarityelections.com/NJ/Burlington/127582/386302/reports/summary.zip 
+13:09:50 | D42 NJ Burlington stored NJ_Burlington_summary.zip 79721 bytes | version 386302 | sha256 d1dc4a3163ffe485dfd8a7b8b47a2b67c686d2e592ced795d883c88c595a5374 
+13:09:51 | D43 NJ Cape_May current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Wed, 04 Nov 2026 03:47:56 GMT  | https://results.enr.clarityelections.com/NJ/Cape_May/127585/current_ver.txt 
+13:09:52 | D43 NJ Cape_May Summary CSV export reports/summary.zip (election 127585, version 384905) | OK | status 200 | bytes 3315 | type application/zip | server CloudFront | Last-Modified Wed, 04 Nov 2026 03:46:55 GMT  | https://results.enr.clarityelections.com/NJ/Cape_May/127585/384905/reports/summary.zip 
+13:09:52 | D43 NJ Cape_May stored NJ_Cape_May_summary.zip 3315 bytes | version 384905 | sha256 bb6f00df93a89f9bbb4d0adad90c71cad6c7f127998079ae9f3b5ea7ae449fb4 
+13:09:53 | D44 NJ Cumberland current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 06 Nov 2026 16:06:03 GMT  | https://results.enr.clarityelections.com/NJ/Cumberland/127562/current_ver.txt 
+13:09:54 | D44 NJ Cumberland Summary CSV export reports/summary.zip (election 127562, version 385873) | OK | status 200 | bytes 11201 | type application/zip | server CloudFront | Last-Modified Fri, 06 Nov 2026 15:54:41 GMT  | https://results.enr.clarityelections.com/NJ/Cumberland/127562/385873/reports/summary.zip 
+13:09:54 | D44 NJ Cumberland stored NJ_Cumberland_summary.zip 11201 bytes | version 385873 | sha256 9f0c79620e59ceb32f644dc0c7ee84444c348f7743fc599047219845b245558b 
+13:09:55 | D45 NJ Gloucester current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 06 Nov 2026 15:23:15 GMT  | https://results.enr.clarityelections.com/NJ/Gloucester/127298/current_ver.txt 
+13:09:56 | D45 NJ Gloucester Summary CSV export reports/summary.zip (election 127298, version 385861) | OK | status 200 | bytes 6536 | type application/zip | server CloudFront | Last-Modified Fri, 06 Nov 2026 15:22:10 GMT  | https://results.enr.clarityelections.com/NJ/Gloucester/127298/385861/reports/summary.zip 
+13:09:56 | D45 NJ Gloucester stored NJ_Gloucester_summary.zip 6536 bytes | version 385861 | sha256 28ea5a04dde9c8da2019b1eaeb877c7c7a17419ceab6cf4f7a1cb79dedf3fc70 
+13:09:57 | D47 NJ Mercer current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Tue, 10 Nov 2026 01:51:41 GMT  | https://results.enr.clarityelections.com/NJ/Mercer/127554/current_ver.txt 
+13:09:58 | D47 NJ Mercer Summary CSV export reports/summary.zip (election 127554, version 386470) | OK | status 200 | bytes 4326 | type application/zip | server CloudFront | Last-Modified Tue, 10 Nov 2026 01:50:49 GMT  | https://results.enr.clarityelections.com/NJ/Mercer/127554/386470/reports/summary.zip 
+13:09:58 | D47 NJ Mercer stored NJ_Mercer_summary.zip 4326 bytes | version 386470 | sha256 4952813e93ed111584b60d96cfeca9ad48c3a297da4d469d05b3ebda0054174b 
+13:09:59 | D48 NJ Monmouth current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Mon, 09 Nov 2026 22:40:12 GMT  | https://results.enr.clarityelections.com/NJ/Monmouth/127586/current_ver.txt 
+13:10:00 | D48 NJ Monmouth Summary CSV export reports/summary.zip (election 127586, version 386411) | OK | status 200 | bytes 11987 | type application/zip | server CloudFront | Last-Modified Mon, 09 Nov 2026 22:38:58 GMT  | https://results.enr.clarityelections.com/NJ/Monmouth/127586/386411/reports/summary.zip 
+13:10:00 | D48 NJ Monmouth stored NJ_Monmouth_summary.zip 11987 bytes | version 386411 | sha256 a2568f9e1eb56a0250bc00cb200bc547ae985a14227c787e969d5df739430f34 
+13:10:01 | D49 NJ Morris current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Thu, 05 Nov 2026 17:24:53 GMT  | https://results.enr.clarityelections.com/NJ/Morris/127576/current_ver.txt 
+13:10:02 | D49 NJ Morris Summary CSV export reports/summary.zip (election 127576, version 385735) | OK | status 200 | bytes 8921 | type application/zip | server CloudFront | Last-Modified Thu, 05 Nov 2026 17:21:48 GMT  | https://results.enr.clarityelections.com/NJ/Morris/127576/385735/reports/summary.zip 
+13:10:02 | D49 NJ Morris stored NJ_Morris_summary.zip 8921 bytes | version 385735 | sha256 3ed11412db8a95760189435819a4ff2e984e7514e4b26e21e08f40f502bfbd15 
+13:10:03 | D50 NJ Ocean current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Fri, 06 Nov 2026 20:27:56 GMT  | https://results.enr.clarityelections.com/NJ/Ocean/127556/current_ver.txt 
+13:10:04 | D50 NJ Ocean Summary CSV export reports/summary.zip (election 127556, version 385980) | OK | status 200 | bytes 7226 | type application/zip | server CloudFront | Last-Modified Fri, 06 Nov 2026 20:27:11 GMT  | https://results.enr.clarityelections.com/NJ/Ocean/127556/385980/reports/summary.zip 
+13:10:04 | D50 NJ Ocean stored NJ_Ocean_summary.zip 7226 bytes | version 385980 | sha256 59ef29d37f4fc6c19b707e87aab0103c891ef6a1a46a76f2eb34a6830fc6c63e 
+13:10:05 | D52 NJ Somerset current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Sat, 07 Nov 2026 15:10:01 GMT  | https://results.enr.clarityelections.com/NJ/Somerset/127569/current_ver.txt 
+13:10:06 | D52 NJ Somerset Summary CSV export reports/summary.zip (election 127569, version 386046) | OK | status 200 | bytes 5721 | type application/zip | server CloudFront | Last-Modified Sat, 07 Nov 2026 15:08:57 GMT  | https://results.enr.clarityelections.com/NJ/Somerset/127569/386046/reports/summary.zip 
+13:10:06 | D52 NJ Somerset stored NJ_Somerset_summary.zip 5721 bytes | version 386046 | sha256 d3f8401a949d454af538adb6083b2e98dbaf5da78f9d5b506d6d19c1d9154348 
+13:10:07 | D54 NJ Union current_ver.txt (export version) | OK | status 200 | bytes 6 | type text/plain; charset=utf-8 | server CloudFront | Last-Modified Mon, 09 Nov 2026 20:35:01 GMT  | https://results.enr.clarityelections.com/NJ/Union/127567/current_ver.txt 
+13:10:08 | D54 NJ Union Summary CSV export reports/summary.zip (election 127567, version 386243) | OK | status 200 | bytes 6512 | type application/zip | server CloudFront | Last-Modified Mon, 09 Nov 2026 20:34:26 GMT  | https://results.enr.clarityelections.com/NJ/Union/127567/386243/reports/summary.zip 
+13:10:08 | D54 NJ Union stored NJ_Union_summary.zip 6512 bytes | version 386243 | sha256 7bd1a1c783defa0af7b8851c97c2fe89a0a5d45cc1eb2a7d106d96762ba01d95 
+13:10:09 | D51 NJ terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt 
+13:10:09 | D51 NJ TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+13:10:09 | D51 NJ Salem results page (read for its file link) | OK | status 200 | bytes 1416829 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:21:38 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html 
+13:10:10 | R15 NJ Salem page anchors: 466 | candidates naming 2026, general, result or summary: 2 
+                        text
+1: Customize Viewing Results
+2:  VIEW RESULTS BY DISTRICT
+                                                      href
+1: https://www.livevoterturnout.com/ENR/salemnjenr/13/en/#
+2: https://www.livevoterturnout.com/ENR/salemnjenr/13/en/#
+13:10:10 | D51 NJ Salem no 2026 general results file link recognised on the page; 466 anchors 
+13:10:10 | D46 NJ terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/robots.txt 
+13:10:10 | D46 NJ TERMS www.co.hunterdon.nj.us | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+13:10:20 | D46 NJ Hunterdon results page (read for its file link) | OK | status 200 | bytes 167536 | type text/html; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/236/County-Clerk 
+13:10:20 | R15 NJ Hunterdon page anchors: 93 | candidates naming 2026, general, result or summary: 11 
+                                                                             text
+ 1: HUNTERDON COUNTY SURROGATE<U+2019>S OFFICE WILL BE CLOSED MONDAY, NOVEMBER 23
+ 2:                                                                              
+ 3:                                                2026 General Ballot Candidates
+ 4:                                                        2026 Voter Information
+ 5:                                                        2026 VOTER INFORMATION
+ 6:                                 2026 UNOFFICAL GENERAL ELECTION RESULTS (PDF)
+ 7:                 2026 UNOFFICAL GENERAL ELECTION RESULTS BY MUNICIPALITY (PDF)
+ 8:                                         2026 GENERAL ELECTION PERIODIC REPORT
+ 9:                    2026 LOCAL &amp; VOCAL- School Board Candidate Information
+10:                         <U+200B>4th Quarter 2026 Passport Hours (PDF)<U+200B>
+11:                                            Voter History 2000 through Present
+                                                                                               href
+ 1: https://www.co.hunterdon.nj.us/AlertCenter.aspx?AID=HUNTERDON-COUNTY-SURROGATES-OFFICE-WILL--84
+ 2:                                                   https://www.co.hunterdon.nj.us/Search/Results
+ 3:                              https://www.co.hunterdon.nj.us/2949/2026-General-Ballot-Candidates
+ 4:                                   https://www.co.hunterdon.nj.us/970/Election-Voter-Information
+ 5:                                      https://www.co.hunterdon.nj.us/1409/2025-Voter-Information
+ 6:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21158
+ 7:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21159
+ 8:                                        https://www.co.hunterdon.nj.us/DocumentCenter/Index/1339
+ 9:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20837
+10:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20659
+11:                                     https://www.co.hunterdon.nj.us/994/Election-History-Results
+13:10:20 | D46 NJ Hunterdon no 2026 general results file link recognised on the page; 93 anchors 
+13:10:21 | D53 NJ terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:10:21 GMT  | https://www.sussexcountyclerk.org/robots.txt 
+13:10:21 | D53 NJ TERMS www.sussexcountyclerk.org | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+13:10:31 | D53 NJ Sussex results page (read for its file link) | OK | status 200 | bytes 84269 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:10:31 GMT  | https://www.sussexcountyclerk.org/939/General-Election 
+13:10:31 | R15 NJ Sussex page anchors: 52 | candidates naming 2026, general, result or summary: 11 
+                                                text
+ 1:                                                 
+ 2:                                 General Election
+ 3:                                 Election Results
+ 4:                            2026 Election Results
+ 5:                               UNOFFICIAL Results
+ 6:             UNOFFICIAL Results - District Report
+ 7: Preliminary / UNOFFICIAL Write-In Results Report
+ 8:                   Periodic Report for November 4
+ 9:                   Periodic Report for November 5
+10:                   Periodic Report for November 6
+11:                     EARLY VOTING TURNOUT SUMMARY
+                                                                                                    href
+ 1:                                                     https://www.sussexcountyclerk.org/Search/Results
+ 2:                                               https://www.sussexcountyclerk.org/939/General-Election
+ 3:                                               https://www.sussexcountyclerk.org/222/Election-Results
+ 4:                                          https://www.sussexcountyclerk.org/930/2026-Election-Results
+ 5: https://www.sussexcountyclerk.org/DocumentCenter/View/4825/NOV-3-2026-GE---Summary-Rpt-of-11-06-2026
+ 6:       https://www.sussexcountyclerk.org/DocumentCenter/View/4829/UNOFF-District-Rpt---run-date-11-09
+ 7:       https://www.sussexcountyclerk.org/DocumentCenter/View/4822/2026-GE-write-in-names-rpt-of-11-05
+ 8:          https://www.sussexcountyclerk.org/DocumentCenter/View/4815/Periodice-Report-November-4-2026
+ 9:       https://www.sussexcountyclerk.org/DocumentCenter/View/4820/Sussex---Periodic-Report-11-05-2026
+10:       https://www.sussexcountyclerk.org/DocumentCenter/View/4826/Sussex---Periodic-Report-11-06-2026
+11:        https://www.sussexcountyclerk.org/DocumentCenter/View/4801/EV-history-summary-GE-2026---FINAL
+13:10:31 | D53 NJ Sussex no 2026 general results file link recognised on the page; 52 anchors 
+13:10:31 | D55 NJ terms: robots.txt | OK | status 200 | bytes 6641 | type text/plain | server NA | Last-Modified Mon, 12 Apr 2021 20:19:15 GMT  | https://www.warrencountyvotes.com/robots.txt 
+13:10:31 | D55 NJ TERMS www.warrencountyvotes.com | robots.txt read (6641 bytes, 4 groups): for every client Disallow /scripts , /Scripts , /sCripts , /SCripts , /scRipts , /ScRipts , /sCRipts , /SCRipts , /scrIpts , /ScrIpts , /sCrIpts , /SCrIpts (and 164 more) | proceed 
+13:10:32 | D55 NJ Warren results page (read for its file link) | REFUSED: HTTP 403 refusal (no further request to www.warrencountyvotes.com in this run) | status 403 | bytes 458 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;warrencountyvotes&#46;com&#47;&#36;&#40;SERVE&#95;403&#41;&#47;elec | https://www.warrencountyvotes.com/elections/past-election-results 
+13:10:32 | R15 NJ code fetches on disk: 11 of 15 counties 
+        county  id version             fetched_utc
+ 1:   Atlantic D41  385042 2026-11-10 13:09:48 UTC
+ 2: Burlington D42  386302 2026-11-10 13:09:50 UTC
+ 3:   Cape May D43  384905 2026-11-10 13:09:52 UTC
+ 4: Cumberland D44  385873 2026-11-10 13:09:54 UTC
+ 5: Gloucester D45  385861 2026-11-10 13:09:56 UTC
+ 6:     Mercer D47  386470 2026-11-10 13:09:58 UTC
+ 7:   Monmouth D48  386411 2026-11-10 13:10:00 UTC
+ 8:     Morris D49  385735 2026-11-10 13:10:02 UTC
+ 9:      Ocean D50  385980 2026-11-10 13:10:04 UTC
+10:   Somerset D52  386046 2026-11-10 13:10:06 UTC
+11:      Union D54  386243 2026-11-10 13:10:08 UTC
+                    last_modified bytes
+ 1: Wed, 04 Nov 2026 04:14:09 GMT  4418
+ 2: Mon, 09 Nov 2026 21:17:01 GMT 79721
+ 3: Wed, 04 Nov 2026 03:46:55 GMT  3315
+ 4: Fri, 06 Nov 2026 15:54:41 GMT 11201
+ 5: Fri, 06 Nov 2026 15:22:10 GMT  6536
+ 6: Tue, 10 Nov 2026 01:50:49 GMT  4326
+ 7: Mon, 09 Nov 2026 22:38:58 GMT 11987
+ 8: Thu, 05 Nov 2026 17:21:48 GMT  8921
+ 9: Fri, 06 Nov 2026 20:27:11 GMT  7226
+10: Sat, 07 Nov 2026 15:08:57 GMT  5721
+11: Mon, 09 Nov 2026 20:34:26 GMT  6512
+13:10:32 | R16 PA: the Report Center with the plain client string; an incident page or a refusal ends the attempt for the run 
+13:10:32 | D57 PA terms: robots.txt | REFUSED: Imperva incident page (no further request to www.electionreturns.pa.gov in this run) | status 403 | bytes 967 | type text/html | server NA  |  Request unsuccessful. Incapsula incident ID: 1018000131510118082-541495939009479526  | https://www.electionreturns.pa.gov/robots.txt 
+13:10:32 | D57 PA TERMS www.electionreturns.pa.gov | the host answered the robots.txt request with a refusal: Imperva incident page | STOP 
+13:10:32 | R16 one logged test of each other host: robots.txt first (the terms), then the results address, with the plain client string 
+13:10:33 | R16 OK terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to results.okelections.gov in this run) | status 403 | bytes 118 | type text/html | server awselb/2.0  |  403 Forbidden 403 Forbidden  | https://results.okelections.gov/robots.txt 
+13:10:33 | R16 OK TERMS results.okelections.gov | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+13:10:33 | R16 OK terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to results.okelections.us in this run) | status 403 | bytes 118 | type text/html | server awselb/2.0  |  403 Forbidden 403 Forbidden  | https://results.okelections.us/robots.txt 
+13:10:33 | R16 OK TERMS results.okelections.us | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+13:10:33 | R16 MI terms: robots.txt | REFUSED: Cloudflare challenge (header cf-mitigated: challenge) (no further request to mvic.sos.state.mi.us in this run) | status 403 | bytes 5472 | type text/html; charset=UTF-8 | server cloudflare  |  Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst | https://mvic.sos.state.mi.us/robots.txt 
+13:10:33 | R16 MI TERMS mvic.sos.state.mi.us | the host answered the robots.txt request with a refusal: Cloudflare challenge (header cf-mitigated: challenge) | STOP 
+13:10:43 | R16 MI terms: robots.txt | REFUSED: no response (connection error) (no further request to mielections.us in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://mielections.us/robots.txt 
+13:10:43 | R16 MI TERMS mielections.us | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+13:10:44 | R16 NY terms: robots.txt | REFUSED: Cloudflare challenge (header cf-mitigated: challenge) (no further request to nyenr.elections.ny.gov in this run) | status 403 | bytes 5453 | type text/html; charset=UTF-8 | server cloudflare  |  Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst | https://nyenr.elections.ny.gov/robots.txt 
+13:10:44 | R16 NY TERMS nyenr.elections.ny.gov | the host answered the robots.txt request with a refusal: Cloudflare challenge (header cf-mitigated: challenge) | STOP 
+13:10:45 | R16 OH terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to liveresults.ohiosos.gov in this run) | status 403 | bytes 1252697 | type text/html; charset=UTF-8 | server cloudflare  |  Ohio Secretary of State's Office Website Maintenance /* cyrillic-ext */ @font-face { font-family: 'Roboto Condensed'; font-style: normal; font-weight: 400; src | https://liveresults.ohiosos.gov/robots.txt 
+13:10:45 | R16 OH TERMS liveresults.ohiosos.gov | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+13:10:45 | R16 WI terms: robots.txt | OK | status 200 | bytes 2005 | type text/plain | server cloudflare | Last-Modified Fri, 24 Jul 2026 02:44:01 GMT  | https://elections.wi.gov/robots.txt 
+13:10:45 | R16 WI TERMS elections.wi.gov | robots.txt read (2005 bytes, 1 groups): for every client Disallow /core/ , /profiles/ , /README.md , /composer/Metapackage/README.txt , /composer/Plugin/ProjectMessage/README.md , /composer/Plugin/Scaffold/README.md , /composer/Plugin/VendorHardening/README.txt , /composer/Template/README.txt , /modules/README.txt , /sites/README.txt , /themes/README.txt , /admin/ (and 21 more); Allow /core/*.css$ , /core/*.css? , /core/*.js$ , /core/*.js? , /core/*.gif , /core/*.jpg | proceed 
+13:10:46 | R16 WI WEC election results page | REFUSED: Cloudflare challenge (header cf-mitigated: challenge) (no further request to elections.wi.gov in this run) | status 403 | bytes 5537 | type text/html; charset=UTF-8 | server cloudflare  |  Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst | https://elections.wi.gov/elections/election-results 
+13:10:46 | R16 TN terms: robots.txt | REFUSED: HTTP 403 refusal (no further request to sos.tn.gov in this run) | status 403 | bytes 919 | type text/html | server CloudFront  |  ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We can't connect to the server for this app or website | https://sos.tn.gov/robots.txt 
+13:10:46 | R16 TN TERMS sos.tn.gov | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+13:10:46 | ROUND5 requests of this run: 41 | made 41 | refused 0 | withheld 0 | hosts stopped: www.warrencountyvotes.com, www.electionreturns.pa.gov, results.okelections.gov, results.okelections.us, mvic.sos.state.mi.us, mielections.us, nyenr.elections.ny.gov, liveresults.ohiosos.gov, elections.wi.gov, sos.tn.gov 
+13:10:46 | done (R5_ONLY) in 1 minutes 

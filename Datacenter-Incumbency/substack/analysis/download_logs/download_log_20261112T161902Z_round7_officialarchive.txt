@@ -1,0 +1,91 @@
+run 20261112T161902Z | started 2026-11-12 16:19:02 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+16:19:02 | R29 OK TERMS oklahoma.gov | (read earlier today) robots.txt read (64 bytes, 1 groups): for every client nothing is disallowed; Allow / | proceed 
+16:19:03 | R29 OK official page, looked at again: State Election Board, election results index | OK | status 200 | bytes 138127 | type text/html;charset=utf-8 | server Apache | Last-Modified Thu, 12 Nov 2026 15:49:51 GMT  | https://oklahoma.gov/elections/elections-results/election-results.html  
+16:19:03 | R29 OK State Election Board, election results index | anchors 120 | links that speak of 2026 results, a canvass or a certification, or name a data file: 1 | the page text says 'certif': FALSE | 'official results': FALSE 
+   text
+1: 2026
+                                                                                           href
+1: https://oklahoma.gov/elections/elections-results/election-results/2026-election-results.html
+16:19:03 | R29 OK official page, looked at again: State Election Board, November 3 2026 general election page | OK | status 200 | bytes 129960 | type text/html;charset=utf-8 | server Apache | Last-Modified Thu, 12 Nov 2026 15:28:29 GMT  | https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html  
+16:19:03 | R29 OK State Election Board, November 3 2026 general election page | anchors 96 | links that speak of 2026 results, a canvass or a certification, or name a data file: 4 | the page text says 'certif': FALSE | 'official results': TRUE 
+                       text
+1:     Skip to main content
+2:    2026 Election Results
+3: OK ELECTION RESULTS PAGE
+4:              Back to top
+                                                                                            href
+1: https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/#main
+2:  https://oklahoma.gov/elections/elections-results/election-results/2026-election-results.html
+3:                                        https://results.okelections.us/OKER/?elecDate=20261103
+4:     https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/#
+16:19:03 | R29 PA TERMS www.pa.gov | (read earlier today) robots.txt read (1208 bytes, 1 groups): for every client Disallow /form/ksca-form/ksca.html , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/directives-and-guidance/archived/ , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/ | proceed 
+16:19:04 | R29 PA official page, looked at again: Department of State, elections data page | OK | status 200 | bytes 231365 | type text/html;charset=utf-8 | server NA | Last-Modified Thu, 12 Nov 2026 16:19:04 GMT  | https://www.pa.gov/agencies/vote/elections/elections-data  
+16:19:04 | R29 PA Department of State, elections data page | anchors 172 | links that speak of 2026 results, a canvass or a certification, or name a data file: 4 | the page text says 'certif': TRUE | 'official results': TRUE 
+                                        text
+1: 2026 Supplemental Election Returns Report
+2:                  Daily Mail Ballot Report
+3:             2026 County Certified Parties
+4:                   Get a Birth Certificate
+                                                                                                                         href
+1:                  https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf
+2:                                    https://www.pavoterservices.pa.gov/2026%20General%20Daily%20Mail%20Ballot%20Report.xlsx
+3: https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/2026%20county%20certified%20parties.pdf
+4:                                               https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates
+16:19:05 | R29 PA official page, looked at again: Department of State, election results page | OK | status 200 | bytes 220149 | type text/html;charset=utf-8 | server NA | Last-Modified Thu, 12 Nov 2026 16:19:05 GMT  | https://www.pa.gov/agencies/vote/elections/election-results  
+16:19:05 | R29 PA Department of State, election results page | anchors 165 | links that speak of 2026 results, a canvass or a certification, or name a data file: 1 | the page text says 'certif': TRUE | 'official results': FALSE 
+                      text
+1: Get a Birth Certificate
+                                                                           href
+1: https://www.pa.gov/agencies/health/programs/vital-records/birth-certificates
+16:19:05 | R29 MI TERMS www.michigan.gov | (read earlier today) robots.txt read (6962 bytes, 12 groups): for every client Disallow /rss/ , /podcast/ , /emichigan/ , /minewswire/ | proceed 
+16:19:06 | R29 MI official page, looked at again: Department of State, election results and data page | OK | status 200 | bytes 424504 | type text/html; charset=utf-8 | server NA   | https://www.michigan.gov/sos/elections/election-results-and-data  
+16:19:06 | R29 MI Department of State, election results and data page | anchors 432 | links that speak of 2026 results, a canvass or a certification, or name a data file: 16 | the page text says 'certif': FALSE | 'official results': FALSE 
+                                       text
+ 1:               Board of State Canvassers
+ 2:         Go to Board of State Canvassers
+ 3: Preregistration and registration totals
+ 4: Preregistration and registration totals
+ 5: Preregistration and registration totals
+ 6: Preregistration and registration totals
+ 7: Preregistration and registration totals
+ 8: Preregistration and registration totals
+ 9: Preregistration and registration totals
+10: Preregistration and registration totals
+11: Preregistration and registration totals
+12:                        Election results
+13:                        Election results
+14:                        Election results
+15:                        Election results
+16:                        Election results
+                                                                                                                                  href
+ 1:                                                                                         https://www.michigan.gov/sos/elections/bsc
+ 2:                                                                                         https://www.michigan.gov/sos/elections/bsc
+ 3: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 4: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 5: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 6: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 7: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 8: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+ 9: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+10: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+11: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Election-Results-and-Statistics/AVR-AVP-Counts/2026/Automatic-Voter-Regi
+12:                                                       https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026
+13:                                                       https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2020
+14:                                                        https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+15:                                                        https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=5-5-2026
+16:                                                        https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=2-3-2026
+16:19:06 | R29 written: output/official_pages_2026.csv 
+16:19:06 | R29  TERMS archive.org | (read earlier today) robots.txt read (238 bytes, 1 groups): for every client Disallow /control/ , /report/ | proceed 
+16:19:16 | R29  terms: robots.txt | REFUSED: no response (connection error) (no further request to web.archive.org in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://web.archive.org/robots.txt  
+16:19:16 | R29  TERMS web.archive.org | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+16:19:16 | R29 Internet Archive Terms of Use: 2046 bytes | passages matching the search for automated access ( robot|automat|scrap|crawl|spider|\bbots?\b|harvest|data[- ]mining ): 0 
+16:19:16 | R29 Terms of Use page: text characters 196 | a JavaScript application shell: the terms' text is NOT readable by the code 
+16:19:16 | R29 availability queries answered earlier today, not asked again: 10 
+16:19:23 | R29 NY Wayback availability query: State Board of Elections 2026 results page | OK | status 200 | bytes 111 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Felections.ny.gov%2F2026ElectionResults.html&timestamp=20261112  
+16:19:23 | R29 NY State Board of Elections 2026 results page | availability query status 200 | closest capture: none 
+16:19:26 | R29 NY Wayback availability query: State Board of Elections election night results application | OK | status 200 | bytes 255 | type application/json | server nginx/1.26.3   | https://archive.org/wayback/available?url=https%3A%2F%2Fnyenr.elections.ny.gov%2F&timestamp=20261112  
+16:19:26 | R29 NY State Board of Elections election night results application | availability query status 200 | closest capture: 20261104015622 HTTP 200 
+16:19:26 | R29 written: output/archive_availability_2026.csv | 12 addresses 
+16:19:26 | R29 web.archive.org (the CDX interface and the captures themselves) is not asked in this run: the host answered the robots.txt request with a refusal: no response (connection error) 
+16:19:26 | ROUND7 requests of this run: 8 | made 8 | refused 1 | withheld 0 | hosts stopped: web.archive.org 
+16:19:26 | done (R7_ONLY) in 0.4 minutes 

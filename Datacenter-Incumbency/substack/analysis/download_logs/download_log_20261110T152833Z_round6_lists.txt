@@ -1,0 +1,11 @@
+run 20261110T152833Z | started 2026-11-10 15:28:33 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+15:28:33 | R20 NJ terms: robots.txt | OK | status 200 | bytes 377 | type text/plain | server NA | Last-Modified Wed, 17 Jun 2026 16:23:26 GMT  | https://www.nj.gov/robots.txt 
+15:28:33 | R20 NJ TERMS www.nj.gov | robots.txt read (377 bytes, 1 groups): for every client Disallow /cgi-bin/homelandsecurity/ , /cgi-bin/dobi/licenseesearch/ , /cgi-bin/consumeraffairs/search/ , /cgi-bin/state/ , /Support/ , /treasury/treasdocuments/ , /highereducation/higheddocs/ , /oag/secure-pdf/; Allow /Support/agriculture/ , /Support/agriculture , /Support/nj/ , /Support/nj | proceed 
+15:28:34 | R20 NJ the state's list of county election offices | OK | status 200 | bytes 79399 | type text/html | server NA   | https://www.nj.gov/state/elections/vote-county-election-officials.shtml 
+15:28:34 | R20 NJ list page: 79399 bytes | 229 anchors 
+15:28:34 | R20 PA terms: robots.txt | OK | status 200 | bytes 1208 | type text/plain; charset=ISO-8859-1 | server NA | Last-Modified Fri, 02 Oct 2026 14:49:43 GMT  | https://www.pa.gov/robots.txt 
+15:28:34 | R20 PA TERMS www.pa.gov | robots.txt read (1208 bytes, 1 groups): for every client Disallow /form/ksca-form/ksca.html , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/directives-and-guidance/archived/ , /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/ | proceed 
+15:28:35 | R20 PA the state's list of county election offices | OK | status 200 | bytes 409473 | type text/html;charset=utf-8 | server NA | Last-Modified Tue, 10 Nov 2026 15:26:10 GMT  | https://www.pa.gov/agencies/vote/contact-us/contact-your-election-officials 
+15:28:35 | R20 PA list page: 409473 bytes | 277 anchors 
+15:28:35 | ROUND6 requests of this run: 4 | made 4 | refused 0 | withheld 0 | hosts stopped:  
+15:28:35 | done (R6_ONLY) in 0 minutes 

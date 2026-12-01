@@ -1,0 +1,28 @@
+run 20261110T154520Z | started 2026-11-10 15:45:20 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: pa 
+15:45:20 | D57 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt 
+15:45:20 | D57 PA TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+15:45:21 | D57 PA Bucks LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 4416170 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:17:00 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/en/cyu3o_Index_24.html 
+15:45:21 | D57 PA Bucks LiveVoterTurnout page: 4416170 bytes | terms or policy links on the page: 0  
+15:45:22 | D57 PA Bucks page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261104161509 
+15:45:23 | D57 PA Bucks LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4899 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:17:00 GMT  | https://www.livevoterturnout.com/ENR/buckspaenr/24/summary_24.csv 
+15:45:23 | D57 PA Bucks stored PA_Bucks_summary.csv 4899 bytes | sha256 1186461c12f25fe1ae5bf5f1601876e64531490f601b009a6d45e6882d942603 
+15:45:24 | D58 PA Chester LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 2985029 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Mon, 09 Nov 2026 21:58:04 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/en/Index_4.html 
+15:45:24 | D58 PA Chester LiveVoterTurnout page: 2985029 bytes | terms or policy links on the page: 0  
+15:45:25 | D58 PA Chester page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261109165743 
+15:45:26 | D58 PA Chester LiveVoterTurnout summary CSV (the address the page's own DownloadReport function builds) | OK | status 200 | bytes 4745 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Mon, 09 Nov 2026 21:58:04 GMT  | https://www.livevoterturnout.com/ENR/chesterpaenr/4/summary_4.csv 
+15:45:26 | D58 PA Chester stored PA_Chester_summary.csv 4745 bytes | sha256 a6ee7ebe5b7bc204c278898133c9388909665d0f45996decabcb218de284ef55 
+15:45:26 | R21 PA terms: robots.txt | NOT REQUESTED: the host refused in two runs today (last 13:37:07 UTC); the one later attempt is used | https://results.enr.clarityelections.com/robots.txt 
+15:45:26 | R21 PA TERMS results.enr.clarityelections.com | robots.txt not requested: the host refused in two runs today (last 13:37:07 UTC); the one later attempt is used | STOP 
+15:45:27 | D59 PA Northampton LiveVoterTurnout results page (read for its summary CSV button) | OK | status 200 | bytes 2096599 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 20:29:55 GMT  | https://www.livevoterturnout.com/ENR/northamptonpaenr/12/en/Index_12.html 
+15:45:27 | D59 PA Northampton LiveVoterTurnout page: 2096599 bytes | terms or policy links on the page: 0  
+15:45:27 | D59 PA Northampton no summary CSV button on the page 
+15:45:27 | R21 PA Susquehanna skipped: the county site's terms forbid automated access (output/terms_scan_2026.csv) 
+15:45:27 | R21 PA county files on disk: 2 
+    county  id                         kind             fetched_utc
+1:   Bucks D57 LiveVoterTurnout summary CSV 2026-11-10 15:45:23 UTC
+2: Chester D58 LiveVoterTurnout summary CSV 2026-11-10 15:45:26 UTC
+                   last_modified bytes
+1: Wed, 04 Nov 2026 21:17:00 GMT  4899
+2: Mon, 09 Nov 2026 21:58:04 GMT  4745
+15:45:27 | ROUND6 requests of this run: 9 | made 8 | refused 0 | withheld 1 | hosts stopped:  
+15:45:27 | done (R6_ONLY) in 0.1 minutes 

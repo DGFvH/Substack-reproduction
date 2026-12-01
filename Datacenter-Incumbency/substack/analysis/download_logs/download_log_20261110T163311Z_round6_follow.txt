@@ -1,0 +1,26 @@
+run 20261110T163311Z | started 2026-11-10 16:33:11 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: follow 
+16:33:11 | R24 hosts whose robots.txt closes them to the code under the second limit: 6 | ccclerknj.com, cumberlandcountyclerknj.gov, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:33:11 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:33:11 | R24 record written: output/second_limit_2026.csv | 6 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 8 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                          host             agents_named robots_requests_sent
+1:               ccclerknj.com anthropic-ai, claude-web                    1
+2: cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3:  www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+4:       www.salemcountynj.gov anthropic-ai, claude-web                    1
+5:    www.sullivancountypa.gov             anthropic-ai                    1
+6:      www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  3                 2
+4:                  1                 0
+5:                  1                 0
+6:                  2                 0
+16:33:11 | R25 PA Lancaster follow http://vr.lancastercountypa.gov/ElectionReturns/current.html | in the cache 555 bytes 
+16:33:11 | R25 PA York follow https://yorkcountypa.gov/963/Election-Results | not served: the host refused the script in an earlier run; not asked again 
+16:33:12 | R25 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server cloudflare   | https://www.lancastercountypa.gov/robots.txt 
+16:33:12 | R25 PA TERMS www.lancastercountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:33:22 | R25 PA Lancaster County results page (the county page's own link: ) | OK | status 200 | bytes 112644 | type text/html; charset=utf-8 | server cloudflare   | https://www.lancastercountypa.gov/1022/Current-Election-Results 
+16:33:22 | R25 PA Lancaster follow https://www.lancastercountypa.gov/1022/Current-Election-Results | served 112644 bytes 
+16:33:22 | ROUND6 requests of this run: 2 | made 2 | refused 0 | withheld 0 | hosts stopped:  
+16:33:22 | done (R6_ONLY) in 0.2 minutes 

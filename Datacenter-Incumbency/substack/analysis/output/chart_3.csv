@@ -1,0 +1,7 @@
+party,group,pct,n_defeated,n,label,party_lab
+pooled,Near a new datacenter,7.69230769230769,4,52,4 of 52,Both parties
+DEMOCRAT,Near a new datacenter,0,0,19,0 of 19,Democrats
+REPUBLICAN,Near a new datacenter,12.1212121212121,4,33,4 of 33,Republicans
+pooled,Matched controls,5.12820512820513,6,117,6 of 117,Both parties
+DEMOCRAT,Matched controls,2.04081632653061,1,49,1 of 49,Democrats
+REPUBLICAN,Matched controls,7.14285714285714,5,70,5 of 70,Republicans

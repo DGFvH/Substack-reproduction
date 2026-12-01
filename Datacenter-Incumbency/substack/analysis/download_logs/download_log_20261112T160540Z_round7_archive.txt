@@ -1,0 +1,8 @@
+run 20261112T160540Z | started 2026-11-12 16:05:40 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+16:05:51 | R29  terms: robots.txt | REFUSED: no response (connection error) (no further request to web.archive.org in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://web.archive.org/robots.txt  
+16:05:51 | R29  TERMS web.archive.org | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+16:05:52 | R29  terms: robots.txt | OK | status 200 | bytes 238 | type text/plain; charset=utf-8 | server nginx/1.26.3 | Last-Modified Tue, 08 Sep 2026 22:00:32 GMT  | https://archive.org/robots.txt  
+16:05:52 | R29  TERMS archive.org | robots.txt read (238 bytes, 1 groups): for every client Disallow /control/ , /report/ | proceed 
+16:05:52 | R29 the archive's robots.txt reading says stop; no query is sent 
+16:05:52 | ROUND7 requests of this run: 2 | made 2 | refused 1 | withheld 0 | hosts stopped: web.archive.org 
+16:05:52 | done (R7_ONLY) in 0.2 minutes 

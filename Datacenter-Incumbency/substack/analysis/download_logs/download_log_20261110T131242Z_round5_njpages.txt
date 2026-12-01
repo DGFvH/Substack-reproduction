@@ -1,0 +1,103 @@
+run 20261110T131242Z | started 2026-11-10 13:12:42 UTC | client string: open-data-research/1.0 (R; open-data research) | R5_ONLY steps: njpages 
+13:12:42 | D51 NJ terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt 
+13:12:42 | D51 NJ TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+13:12:43 | D51 NJ Salem results page (read for its file link) | OK | status 200 | bytes 1416829 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:21:38 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html 
+13:12:44 | D51 NJ Salem page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261104162001 
+13:12:44 | D51 NJ Salem DownloadReport as the page's script defines it: function DownloadReport(report, format) { if (typeof format === 'undefined') { format = 'csv'; } var iframe = $('#ifrmDownloadReport'); var electionID = $('#electid').val(); var url = ''; switch (report) { case 'contest': url = '../contests_' + electionID + '.' + format; break; case 'precinct': url = '../' + pluralPrecinctLabel +'_' + electionID + '.' + format; break; case 'contestbydistrict': url = '../contestbydistrict_' + electionID + '.' + format; break; case 'contestbyprecinct': url = '../contestby' + precinctLabel + '_' + electionID + '.' + format; break; case 'precinct_detail': url = '../' + precinctLabel + '_detail_' + electionID + '.' + format; break; case 'contestant':  
+13:12:44 | D51 NJ Salem no 2026 general results file link recognised on the page; 466 anchors 
+13:12:45 | D46 NJ terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/robots.txt 
+13:12:45 | D46 NJ TERMS www.co.hunterdon.nj.us | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+13:12:54 | D46 NJ Hunterdon results page (read for its file link) | OK | status 200 | bytes 167536 | type text/html; charset=utf-8 | server NA   | https://www.co.hunterdon.nj.us/236/County-Clerk 
+13:12:54 | R15 NJ Hunterdon page anchors: 93 | candidates naming 2026, general, result or summary: 11 
+                                                                             text
+ 1: HUNTERDON COUNTY SURROGATE<U+2019>S OFFICE WILL BE CLOSED MONDAY, NOVEMBER 23
+ 2:                                                                              
+ 3:                                                2026 General Ballot Candidates
+ 4:                                                        2026 Voter Information
+ 5:                                                        2026 VOTER INFORMATION
+ 6:                                 2026 UNOFFICAL GENERAL ELECTION RESULTS (PDF)
+ 7:                 2026 UNOFFICAL GENERAL ELECTION RESULTS BY MUNICIPALITY (PDF)
+ 8:                                         2026 GENERAL ELECTION PERIODIC REPORT
+ 9:                    2026 LOCAL &amp; VOCAL- School Board Candidate Information
+10:                         <U+200B>4th Quarter 2026 Passport Hours (PDF)<U+200B>
+11:                                            Voter History 2000 through Present
+                                                                                               href
+ 1: https://www.co.hunterdon.nj.us/AlertCenter.aspx?AID=HUNTERDON-COUNTY-SURROGATES-OFFICE-WILL--84
+ 2:                                                   https://www.co.hunterdon.nj.us/Search/Results
+ 3:                              https://www.co.hunterdon.nj.us/2949/2026-General-Ballot-Candidates
+ 4:                                   https://www.co.hunterdon.nj.us/970/Election-Voter-Information
+ 5:                                      https://www.co.hunterdon.nj.us/1409/2025-Voter-Information
+ 6:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21158
+ 7:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/21159
+ 8:                                        https://www.co.hunterdon.nj.us/DocumentCenter/Index/1339
+ 9:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20837
+10:                                        https://www.co.hunterdon.nj.us/DocumentCenter/View/20659
+11:                                     https://www.co.hunterdon.nj.us/994/Election-History-Results
+13:12:55 | D46 NJ Hunterdon file link chosen: https://www.co.hunterdon.nj.us/DocumentCenter/View/21158 | link text: 2026 UNOFFICAL GENERAL ELECTION RESULTS (PDF) | rule: link text '2026 ... GENERAL ELECTION RESULTS' that is not the by-municipality report; the official one when both are listed, else the highest document number 
+13:13:04 | D46 NJ Hunterdon county PDF (the page's file link) | OK | status 200 | bytes 80303 | type application/pdf | server NA   | https://www.co.hunterdon.nj.us/DocumentCenter/View/21158 
+13:13:04 | D46 NJ Hunterdon stored NJ_Hunterdon_unofficial_results.pdf 80303 bytes | sha256 67ec1190bb882d905e083ce6f29e058272141167f78f8afb366760e0e741940f 
+13:13:05 | D53 NJ terms: robots.txt | OK | status 200 | bytes 2901 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:10:21 GMT  | https://www.sussexcountyclerk.org/robots.txt 
+13:13:05 | D53 NJ TERMS www.sussexcountyclerk.org | robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+13:13:14 | D53 NJ Sussex results page (read for its file link) | OK | status 200 | bytes 84269 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:10:31 GMT  | https://www.sussexcountyclerk.org/939/General-Election 
+13:13:14 | R15 NJ Sussex page anchors: 52 | candidates naming 2026, general, result or summary: 11 
+                                                text
+ 1:                                                 
+ 2:                                 General Election
+ 3:                                 Election Results
+ 4:                            2026 Election Results
+ 5:                               UNOFFICIAL Results
+ 6:             UNOFFICIAL Results - District Report
+ 7: Preliminary / UNOFFICIAL Write-In Results Report
+ 8:                   Periodic Report for November 4
+ 9:                   Periodic Report for November 5
+10:                   Periodic Report for November 6
+11:                     EARLY VOTING TURNOUT SUMMARY
+                                                                                                    href
+ 1:                                                     https://www.sussexcountyclerk.org/Search/Results
+ 2:                                               https://www.sussexcountyclerk.org/939/General-Election
+ 3:                                               https://www.sussexcountyclerk.org/222/Election-Results
+ 4:                                          https://www.sussexcountyclerk.org/930/2026-Election-Results
+ 5: https://www.sussexcountyclerk.org/DocumentCenter/View/4825/NOV-3-2026-GE---Summary-Rpt-of-11-06-2026
+ 6:       https://www.sussexcountyclerk.org/DocumentCenter/View/4829/UNOFF-District-Rpt---run-date-11-09
+ 7:       https://www.sussexcountyclerk.org/DocumentCenter/View/4822/2026-GE-write-in-names-rpt-of-11-05
+ 8:          https://www.sussexcountyclerk.org/DocumentCenter/View/4815/Periodice-Report-November-4-2026
+ 9:       https://www.sussexcountyclerk.org/DocumentCenter/View/4820/Sussex---Periodic-Report-11-05-2026
+10:       https://www.sussexcountyclerk.org/DocumentCenter/View/4826/Sussex---Periodic-Report-11-06-2026
+11:        https://www.sussexcountyclerk.org/DocumentCenter/View/4801/EV-history-summary-GE-2026---FINAL
+13:13:14 | D53 NJ Sussex file link chosen: https://www.sussexcountyclerk.org/DocumentCenter/View/4825/NOV-3-2026-GE---Summary-Rpt-of-11-06-2026 | link text: UNOFFICIAL Results | rule: link text 'UNOFFICIAL Results' or 'OFFICIAL Results' (the countywide summary report, not the district, write-in or periodic reports); the official one when both are listed, else the highest document number 
+13:13:25 | D53 NJ Sussex county PDF (the page's file link) | OK | status 200 | bytes 426639 | type application/pdf | server cloudflare | Last-Modified Tue, 10 Nov 2026 13:11:04 GMT  | https://www.sussexcountyclerk.org/DocumentCenter/View/4825/NOV-3-2026-GE---Summary-Rpt-of-11-06-2026 
+13:13:25 | D53 NJ Sussex stored NJ_Sussex_countywide_summary.pdf 426639 bytes | sha256 9b96c57864022c18697b9ae1aee4a120b8862c4e051788a8fa96b6908112bc5b 
+13:13:25 | D55 NJ terms: robots.txt | OK | status 200 | bytes 6641 | type text/plain | server NA | Last-Modified Mon, 12 Apr 2021 20:19:15 GMT  | https://www.warrencountyvotes.com/robots.txt 
+13:13:25 | D55 NJ TERMS www.warrencountyvotes.com | robots.txt read (6641 bytes, 4 groups): for every client Disallow /scripts , /Scripts , /sCripts , /SCripts , /scRipts , /ScRipts , /sCRipts , /SCRipts , /scrIpts , /ScrIpts , /sCrIpts , /SCrIpts (and 164 more) | proceed 
+13:13:26 | D55 NJ Warren results page (read for its file link) | REFUSED: HTTP 403 refusal (no further request to www.warrencountyvotes.com in this run) | status 403 | bytes 460 | type text/html | server AkamaiGHost  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;www&#46;warrencountyvotes&#46;com&#47;&#36;&#40;SERVE&#95;403&#41;&#47;elec | https://www.warrencountyvotes.com/elections/past-election-results 
+13:13:26 | R15 NJ code fetches on disk: 13 of 15 counties 
+        county  id                                  version
+ 1:   Atlantic D41                                   385042
+ 2: Burlington D42                                   386302
+ 3:   Cape May D43                                   384905
+ 4: Cumberland D44                                   385873
+ 5: Gloucester D45                                   385861
+ 6:  Hunterdon D46 2026 UNOFFICAL GENERAL ELECTION RESULTS 
+ 7:     Mercer D47                                   386470
+ 8:   Monmouth D48                                   386411
+ 9:     Morris D49                                   385735
+10:      Ocean D50                                   385980
+11:   Somerset D52                                   386046
+12:     Sussex D53                       UNOFFICIAL Results
+13:      Union D54                                   386243
+                fetched_utc                 last_modified  bytes
+ 1: 2026-11-10 13:09:48 UTC Wed, 04 Nov 2026 04:14:09 GMT   4418
+ 2: 2026-11-10 13:09:50 UTC Mon, 09 Nov 2026 21:17:01 GMT  79721
+ 3: 2026-11-10 13:09:52 UTC Wed, 04 Nov 2026 03:46:55 GMT   3315
+ 4: 2026-11-10 13:09:54 UTC Fri, 06 Nov 2026 15:54:41 GMT  11201
+ 5: 2026-11-10 13:09:56 UTC Fri, 06 Nov 2026 15:22:10 GMT   6536
+ 6: 2026-11-10 13:13:04 UTC                                80303
+ 7: 2026-11-10 13:09:58 UTC Tue, 10 Nov 2026 01:50:49 GMT   4326
+ 8: 2026-11-10 13:10:00 UTC Mon, 09 Nov 2026 22:38:58 GMT  11987
+ 9: 2026-11-10 13:10:02 UTC Thu, 05 Nov 2026 17:21:48 GMT   8921
+10: 2026-11-10 13:10:04 UTC Fri, 06 Nov 2026 20:27:11 GMT   7226
+11: 2026-11-10 13:10:06 UTC Sat, 07 Nov 2026 15:08:57 GMT   5721
+12: 2026-11-10 13:13:25 UTC Tue, 10 Nov 2026 13:11:04 GMT 426639
+13: 2026-11-10 13:10:08 UTC Mon, 09 Nov 2026 20:34:26 GMT   6512
+13:13:26 | ROUND5 requests of this run: 11 | made 11 | refused 0 | withheld 0 | hosts stopped: www.warrencountyvotes.com 
+13:13:26 | done (R5_ONLY) in 0.7 minutes 

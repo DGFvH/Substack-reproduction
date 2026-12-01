@@ -1,0 +1,122 @@
+run 20261121T100843Z | started 2026-11-21 10:08:43 UTC | client string: open-data-research/1.0 (R; open-data research) | full run 
+10:08:43 | D28 MI Washtenaw County's archive page (the cached copy, 530943 bytes; no request): anchors 34 | links that speak of 2026 or of 3 November: 0 
+10:08:44 | D28 MI Washtenaw archive page: years the page source names: 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2098 | '2026' occurs 5 times 
+10:08:44 | D28 PA Adams county page read earlier today ( 10:03:53 UTC ): taken from the cache of the round, no request 
+10:08:44 | D28 PA Adams county watch | https://adamscountypa.gov/departments/electionsandvoterregistration/electionresults | bytes 76233 | anchors 130 (cached copies: 132 ) | links that speak of the 2026 general results: 4 | of those, not on the cached copies: 0 
+10:08:45 | D28 PA Armstrong county page read earlier today ( 10:03:54 UTC ): taken from the cache of the round, no request 
+10:08:45 | D28 PA Armstrong county watch | https://www.co.armstrong.pa.us/index.php/resourses-m/election-results-unofficial-m | bytes 174271 | anchors 218 (cached copies: 209 ) | links that speak of the 2026 general results: 0 | of those, not on the cached copies: 0 
+10:08:47 | D28 PA Butler County results page, read again for links posted since the cached copy | NOT REQUESTED: the host's last answer (2026-11-10 16:42:49 UTC) was a refusal or a challenge; a new UTC day does not reopen it and neither a ruling nor the dispatch names it | https://www.butlercountypa.gov/812/Current-Election-Returns 
+10:08:48 | D28 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.cameroncountypa.com/robots.txt -> https://cms8.revize.com/revize/cameronpa/robots.txt | another host: guarded before it is asked 
+10:08:48 | D28 PA TERMS cms8.revize.com | (read earlier today) robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+10:08:48 | D28 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | https://cms8.revize.com/revize/cameronpa/robots.txt 
+10:08:48 | D28 PA TERMS www.cameroncountypa.com | robots.txt not requested: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | STOP 
+10:08:48 | D28 PA Cameron County results page, read again for links posted since the cached copy | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms8.revize.com/revize/cameronpa/robots.txt, which is not requested: robots.txt of cms8.revize.com disallows this path for every client | https://www.cameroncountypa.com/resident/elections/unofficial__results.php 
+10:08:49 | D28 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.carboncountypa.gov/robots.txt -> https://cms5.revize.com/revize/carboncounty/robots.txt | another host: guarded before it is asked 
+10:08:49 | D28 PA TERMS cms5.revize.com | (read earlier today) robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+10:08:49 | D28 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | https://cms5.revize.com/revize/carboncounty/robots.txt 
+10:08:49 | D28 PA TERMS www.carboncountypa.gov | robots.txt not requested: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | STOP 
+10:08:49 | D28 PA Carbon County results page, read again for links posted since the cached copy | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms5.revize.com/revize/carboncounty/robots.txt, which is not requested: robots.txt of cms5.revize.com disallows this path for every client | https://www.carboncountypa.gov/services/elections_voter_registration/results/index.php 
+10:08:49 | D28 PA Columbia county page read earlier today ( 10:03:56 UTC ): taken from the cache of the round, no request 
+10:08:49 | D28 PA Columbia county watch | http://www.columbiapa.org/voter/ | bytes 10694 | anchors 64 (cached copies: 61 ) | links that speak of the 2026 general results: 3 | of those, not on the cached copies: 1 
+                                      text
+1: 2026 General Election Certified Results
+                                                                   href
+1: http://www.columbiapa.org/voter/2026/2026GeneralCertifiedResults.pdf
+10:08:51 | D28 PA Elk county page read earlier today ( 10:04:01 UTC ): taken from the cache of the round, no request 
+10:08:52 | D28 PA Elk county watch | https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/ | bytes 522504 | anchors 234 (cached copies: 238 ) | links that speak of the 2026 general results: 2 | of those, not on the cached copies: 0 
+10:08:53 | D28 PA terms: robots.txt | REDIRECT: HTTP 302 | https://www.co.forest.pa.us/robots.txt -> https://cms6.revize.com/revize/forestcounty/robots.txt | another host: guarded before it is asked 
+10:08:53 | D28 PA TERMS cms6.revize.com | (read earlier today) robots.txt read (312 bytes, 6 groups): for every client Disallow /; Allow /*.pdf$ , /*.DOC$ , /*.DOCX$ , /*.PPT$ , /*.PPTX$ | proceed 
+10:08:53 | D28 PA terms: robots.txt | NOT REQUESTED: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | https://cms6.revize.com/revize/forestcounty/robots.txt 
+10:08:53 | D28 PA TERMS www.co.forest.pa.us | robots.txt not requested: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | STOP 
+10:08:53 | D28 PA Forest County results page, read again for links posted since the cached copy | NOT REQUESTED: the reading of the host's robots.txt says stop: robots.txt not requested: the address asked redirects to https://cms6.revize.com/revize/forestcounty/robots.txt, which is not requested: robots.txt of cms6.revize.com disallows this path for every client | https://www.co.forest.pa.us/departments/elections_and_voter_regisration.php 
+10:08:53 | D28 PA Lawrence county page read earlier today ( 10:04:02 UTC ): taken from the cache of the round, no request 
+10:08:53 | D28 PA Lawrence county watch | https://lawrencecountypa.gov/departments/voter-elections/election-results | bytes 74159 | anchors 124 (cached copies: 122 ) | links that speak of the 2026 general results: 3 | of those, not on the cached copies: 0 
+10:08:54 | D28 PA Lebanon county page read earlier today ( 10:04:04 UTC ): taken from the cache of the round, no request 
+10:08:54 | D28 PA Lebanon county watch | https://lebanoncountypa.gov/departments/voter-registration/election-results | bytes 102171 | anchors 194 (cached copies: 194 ) | links that speak of the 2026 general results: 2 | of those, not on the cached copies: 2 
+                                                   text
+1: General County Summary Results Report WITH WRITE INS
+2: General Precinct Level Summary Report WITH WRITE INS
+                                                                                                                                 href
+1:          https://lebanoncountypa.gov/getmedia/2a56972e-bbaf-49da-9fad-136d6aaa97e7/2026-General-FINAL-SUMMARY-WITH-WRITE-INS_2.pdf
+2: https://lebanoncountypa.gov/getmedia/2814004b-ba3a-4a28-b8de-b08595f5059e/2026-General-FINAL-PRECINCT-SUMMARY-WITH-WRITE-INS_2.pdf
+10:08:54 | D28 PA Mercer county page read earlier today ( 10:04:05 UTC ): taken from the cache of the round, no request 
+10:08:54 | D28 PA Mercer county watch | https://www.mercercountypa.gov/election | bytes 93899 | anchors 175 (cached copies: 285 ) | links that speak of the 2026 general results: 3 | of those, not on the cached copies: 0 
+10:08:54 | D28 PA Montour county page read earlier today ( 10:04:06 UTC ): taken from the cache of the round, no request 
+10:08:54 | D28 PA Montour county watch | https://www.montourcounty.gov/departments/elections/results | bytes 109355 | anchors 174 (cached copies: 205 ) | links that speak of the 2026 general results: 3 | of those, not on the cached copies: 3 
+                                                      text
+1:     Unofficial Election Summary (opens in a new window)
+2:     Unofficial Precinct Summary (opens in a new window)
+3: Unofficial Results Table Format (opens in a new window)
+                                                                                                              href
+1:     https://www.montourcounty.gov/getmedia/67c9b18a-52a7-46e2-8065-db31cecf8f7c/Unofficial-Election-Summary.pdf
+2:     https://www.montourcounty.gov/getmedia/b62ac62c-031e-45ac-8f4b-7a81998ea292/Unofficial-Precinct-Summary.pdf
+3: https://www.montourcounty.gov/getmedia/64aad887-3c7a-4837-8f58-40547c487dc1/Unofficial-Results-Table-Format.pdf
+10:08:54 | D28 PA TERMS www.montourcounty.gov | (read earlier today) robots.txt read (54 bytes, 0 groups): for every client nothing is disallowed | proceed 
+10:08:54 | D28 PA Montour County results file (the page's own link today: Unofficial Election Summary (opens in a new window)) | OK | status 200 | bytes 10598 | type application/pdf | server Microsoft-IIS/10.0 | Last-Modified Thu, 12 Nov 2026 15:00:33 GMT  | https://www.montourcounty.gov/getmedia/67c9b18a-52a7-46e2-8065-db31cecf8f7c/Unofficial-Election-Summary.pdf  
+10:08:54 | D28 PA Montour stored substack/data/cache/feeds_2026/round9/d28_PA_Montour.pdf 10598 bytes | Last-Modified Thu, 12 Nov 2026 15:00:33 GMT | https://www.montourcounty.gov/getmedia/67c9b18a-52a7-46e2-8065-db31cecf8f7c/Unofficial-Election-Summary.pdf 
+10:08:54 | D28 PA Potter county page read earlier today ( 10:04:07 UTC ): taken from the cache of the round, no request 
+10:08:54 | D28 PA Potter county watch | https://pottercountypa.gov/departments/voter_registration_and_elections.php | bytes 95753 | anchors 200 (cached copies: 117 ) | links that speak of the 2026 general results: 2 | of those, not on the cached copies: 2 
+                   text
+1: CLICK HERE TO ACCESS
+2: CLICK HERE TO ACCESS
+                                                                                                                                                   href
+1:  https://pottercountypa.gov/Documents/Departments/Voter Registration and Elections/2026/Results/Potter_OfficialResults_Summary.pdf?t=202611171456010
+2: https://pottercountypa.gov/Documents/Departments/Voter Registration and Elections/2026/Results/Potter_OfficialResults_Precinct.pdf?t=202611171456210
+10:08:55 | D28 PA Snyder county page read earlier today ( 10:04:08 UTC ): taken from the cache of the round, no request 
+10:08:55 | D28 PA Snyder county watch | https://www.snydercounty.org/departments/elections/ | bytes 177333 | anchors 39 (cached copies: 38 ) | links that speak of the 2026 general results: 0 | of those, not on the cached copies: 0 
+10:08:55 | D28 PA TERMS www.tiogacountypa.us | (read earlier today) robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+10:08:55 | D28 PA Tioga County results page, read again for links posted since the cached copy | OK | status 200 | bytes 40946 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.tiogacountypa.us/departments/voter-registration/election-results  
+10:08:55 | D28 PA Tioga county watch | https://www.tiogacountypa.us/departments/voter-registration/election-results | bytes 40946 | anchors 61 (cached copies: 69 ) | links that speak of the 2026 general results: 1 | of those, not on the cached copies: 0 
+10:08:56 | D28 PA TERMS warrencountypa.gov | (read earlier today) robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+10:08:56 | D28 PA Warren County results page, read again for links posted since the cached copy | OK | status 200 | bytes 84401 | type text/html; charset=utf-8 | server NA   | https://warrencountypa.gov/1192/Elections-Voter-Registration  
+10:08:56 | D28 PA Warren county watch | https://warrencountypa.gov/1192/Elections-Voter-Registration | bytes 84401 | anchors 52 (cached copies: 84 ) | links that speak of the 2026 general results: 2 | of those, not on the cached copies: 2 
+                                           text
+1:       Official Results 2026 General Election
+2: Precinct Level Results 2026 General Election
+                                                                                               href
+1:       https://warrencountypa.gov/DocumentCenter/View/4047/Official-Results-2026-General-Election
+2: https://warrencountypa.gov/DocumentCenter/View/4048/Precinct-Level-Results-2026-General-Election
+10:08:58 | D28 PA TERMS wyomingcountypa.gov | (read earlier today) robots.txt read (333 bytes, 2 groups): for every client Disallow /wp-content/uploads/wpforms/ | proceed 
+10:08:59 | D28 PA Wyoming County results page, read again for links posted since the cached copy | OK | status 200 | bytes 422359 | type text/html; charset=UTF-8 | server Apache   | https://wyomingcountypa.gov/elections/results/  
+10:09:00 | D28 PA Wyoming county watch | https://wyomingcountypa.gov/elections/results/ | bytes 422359 | anchors 218 (cached copies: 199 ) | links that speak of the 2026 general results: 1 | of those, not on the cached copies: 0 
+10:09:00 | D28 WI TERMS www.co.ozaukee.wi.us | (read earlier today) robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+10:09:00 | D28 WI Ozaukee County results page, read again for links posted since the cached copy | REDIRECT: HTTP 301 | https://www.co.ozaukee.wi.us/162/Election-Information -> http://www.ozaukeecounty.gov/162/Election-Information | another host: guarded before it is asked 
+10:09:00 | D28 WI TERMS www.ozaukeecounty.gov | (read earlier today) robots.txt read (2901 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+10:09:00 | D28 WI Ozaukee County results page, read again for links posted since the cached copy | REDIRECT: HTTP 302 | http://www.ozaukeecounty.gov/162/Election-Information -> https://www.ozaukeecounty.gov/162/Election-Information  
+10:09:11 | D28 WI Ozaukee County results page, read again for links posted since the cached copy | OK | status 200 | bytes 110640 | type text/html; charset=utf-8 | server NA   | https://www.ozaukeecounty.gov/162/Election-Information | asked as https://www.co.ozaukee.wi.us/162/Election-Information 
+10:09:11 | D28 WI Ozaukee county watch | https://www.co.ozaukee.wi.us/162/Election-Information | bytes 110640 | anchors 77 (cached copies: 69 ) | links that speak of the 2026 general results: 1 | of those, not on the cached copies: 0 
+10:09:11 | D28 WI TERMS www.washcowisco.gov | (read earlier today) robots.txt read (339 bytes, 1 groups): for every client Disallow /Search/ , /WebApi/ , /WebServices/ , /portal/svc/ , /Common/controls/StaffDirectory/ws/StaffDirectoryWS.asmx/ , /Common/controls/WorkspaceCalendar/ws/WorkspaceCalendarWS.asmx/ , /common/controls/General/CalendarPicker/CalendarPickerWS.asmx/ | proceed 
+10:09:12 | D28 WI Washington County results page, read again for links posted since the cached copy | REDIRECT: HTTP 302 | https://www.washcowisco.gov/election_results -> https://www.washcowisco.gov/cms/one.aspx?pageId=17298071  
+10:09:13 | D28 WI Washington County results page, read again for links posted since the cached copy | OK | status 200 | bytes 322338 | type text/html; charset=utf-8 | server cloudflare   | https://www.washcowisco.gov/cms/one.aspx?pageId=17298071 | asked as https://www.washcowisco.gov/election_results 
+10:09:13 | D28 WI Washington county watch | https://www.washcowisco.gov/election_results | bytes 322338 | anchors 307 (cached copies: 293 ) | links that speak of the 2026 general results: 3 | of those, not on the cached copies: 0 
+10:09:14 | D28 PA terms: robots.txt | OK | status 200 | bytes 1515 | type text/plain;charset=utf-8 | server Squarespace   | https://www.sullivancountypa.gov/robots.txt  
+10:09:14 | D28 PA TERMS www.sullivancountypa.gov | robots.txt read (1515 bytes, 1 groups): for every client Disallow /config , /search , /account$ , /account/ , /commerce/digital-download/ , /api/ , /static/ , /*?author=* , /*&author=* , /*?tag=* , /*&tag=* , /*?month=* (and 15 more); Allow /api/ui-extensions/ | the second limit: a group names anthropic-ai outside a training list (heading: "Squarespace Robots Txt"): Disallow /config , /search , /account$ , /account/ , /commerce/digital-download/ , /api/ , /static/ , /*?author=* | closed for those paths only | proceed 
+10:09:15 | D28 PA Sullivan County results page, read again for links posted since the cached copy | OK | status 200 | bytes 284028 | type text/html;charset=utf-8 | server Squarespace   | https://www.sullivancountypa.gov/offices/election-bureau  
+10:09:15 | D28 PA Sullivan county watch | https://www.sullivancountypa.gov/offices/election-bureau | bytes 284028 | anchors 172 (cached copies: 166 ) | links that speak of the 2026 general results: 16 | of those, not on the cached copies: 2 
+                    text
+1: SULLIVAN COUNTY TOTAL
+2:        FORKS TOWNSHIP
+                                                                               href
+1:         https://www.sullivancountypa.gov/s/UNOFFICIAL-Results-General-111326.pdf
+2: https://www.sullivancountypa.gov/s/UNOFFICIAL-Forks-Results-General-11132026.pdf
+10:09:16 | D28 PA Sullivan County results file (the page's own link today: SULLIVAN COUNTY TOTAL) | REDIRECT: HTTP 302 | https://www.sullivancountypa.gov/s/UNOFFICIAL-Results-General-111326.pdf -> https://static1.squarespace.com/static/59492851f5e231b1ec7b4bc4/t/6af7384a8b36f97125414313/1794586698898/UNOFFICIAL+Results+General+11.13.26.pdf | another host: guarded before it is asked 
+10:09:16 | D28 PA terms: robots.txt | FAILED | status 404 | bytes 3282 | type text/html;charset=utf-8 | server Squarespace  |  Squarespace - No Such Website No such website The website you requested does not exist. &nbsp; Static = {}; Static.SQUARESPACE_CONTEXT = {"noSuchWebsiteDescrip | https://static1.squarespace.com/robots.txt  
+10:09:16 | D28 PA TERMS static1.squarespace.com | no robots.txt (HTTP 404) | proceed 
+10:09:17 | D28 PA Sullivan County results file (the page's own link today: SULLIVAN COUNTY TOTAL) | OK | status 200 | bytes 40217 | type application/pdf | server Squarespace   | https://static1.squarespace.com/static/59492851f5e231b1ec7b4bc4/t/6af7384a8b36f97125414313/1794586698898/UNOFFICIAL+Results+General+11.13.26.pdf | asked as https://www.sullivancountypa.gov/s/UNOFFICIAL-Results-General-111326.pdf 
+10:09:17 | D28 PA Sullivan stored substack/data/cache/feeds_2026/round9/d28_PA_Sullivan.pdf 40217 bytes | Last-Modified NA | https://www.sullivancountypa.gov/s/UNOFFICIAL-Results-General-111326.pdf 
+10:09:17 | D28 written: output/county_watch_round9_2026.csv 
+10:09:17 | D27 VA the one later attempt for the feed host (the guard's standing rule), at 2026-11-21 10:09:17 UTC 
+10:09:17 | D27 VA jurisdiction feed (election list) present, skipped 122523 bytes  
+10:09:17 | D27 VA election of 2026-11-03 in the jurisdiction feed: 2026-November-General | 2026 November General | elections listed: 32 
+10:09:17 | D27  terms: robots.txt | REFUSED: HTTP 403 refusal  (no further request to enr.elections.virginia.gov in this run) | status 403 | bytes 398 | type text/html | server NA  |  Access Denied Access Denied You don't have permission to access "http&#58;&#47;&#47;enr&#46;elections&#46;virginia&#46;gov&#47;robots&#46;txt" on this server.  | https://enr.elections.virginia.gov/robots.txt  
+10:09:17 | D27  TERMS enr.elections.virginia.gov | the host answered the robots.txt request with a refusal: HTTP 403 refusal | STOP 
+10:09:17 | D27  VA election feed (status, report list) | NOT REQUESTED: the host refused or challenged an earlier request of this run | https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General 
+10:09:17 | D27 VA election feed (status, report list) FAILED status 403 bytes 0 | not requested: the host refused or challenged an earlier request of this run 
+10:09:17 | D27 VA election feed lastUpdated of the cached copy: 2026-11-16T14:45:08.2432939Z | now: 2026-11-16T14:45:08.2432939Z | unchanged: data feed and report files kept 
+10:09:17 | D27 VA data feed (ballot items with summary results) present, skipped 1959533 bytes  
+10:09:17 | D27 VA election feed: isOfficialResults FALSE | asOf 2026-11-16T14:45:20.1887437Z | lastUpdated 2026-11-16T14:45:08.2432939Z | ballotItemCount 1 
+10:09:17 | D27 VA report listed but not a results file, not fetched: EnrAbsenteeRawCSV EnrAbsenteeRawCSV_2aa48b3d-dbae-4c04-ace2-710611b9cf8c.csv 
+10:09:17 | D27 VA report listed but not a results file, not fetched: Election Turnout Election Turnout_0909aaec-bfc2-403f-b3f3-369a7265be22.csv 
+10:09:17 | D27 VA report file listed by the election feed: Election Results | uploadedAt NA present, skipped 12194750 bytes  
+10:09:17 | ROUND9 requests of this run: 26 | made 18 | refused 1 | withheld 8 | to a Wikimedia host: 0 | hosts stopped: enr.elections.virginia.gov 
+10:09:17 | done (R9_ONLY) in 0.6 minutes 

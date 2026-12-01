@@ -1,0 +1,46 @@
+run 20261110T164243Z | started 2026-11-10 16:42:43 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: follow,files 
+16:42:44 | R24 hosts whose robots.txt closes them to the code under the second limit: 7 | ccclerknj.com, cumberlandcountyclerknj.gov, electionarchive.washtenaw.org, www.montgomerycountypa.gov, www.salemcountynj.gov, www.sullivancountypa.gov, www.washingtoncopa.gov 
+16:42:44 | R24 terms scan rows resting on a closed host: 5 | NJ Cumberland County Clerk; NJ Salem County Clerk; PA Montgomery County; PA Sullivan County; PA Washington County 
+16:42:44 | R24 record written: output/second_limit_2026.csv | 7 hosts | page requests sent before the limit was built in: 9 | robots.txt requests: 9 | cached pages set aside in this run: 0 | county files set aside in this run: 0 
+                            host             agents_named robots_requests_sent
+1:                 ccclerknj.com anthropic-ai, claude-web                    1
+2:   cumberlandcountyclerknj.gov anthropic-ai, claude-web                    1
+3: electionarchive.washtenaw.org             anthropic-ai                    1
+4:    www.montgomerycountypa.gov anthropic-ai, claude-web                    3
+5:         www.salemcountynj.gov anthropic-ai, claude-web                    1
+6:      www.sullivancountypa.gov             anthropic-ai                    1
+7:        www.washingtoncopa.gov anthropic-ai, claude-web                    1
+   page_requests_sent requests_withheld
+1:                  1                 0
+2:                  1                 0
+3:                  0                 0
+4:                  3                 2
+5:                  1                 0
+6:                  1                 0
+7:                  2                 0
+16:42:44 | R25 PA Lancaster follow http://vr.lancastercountypa.gov/ElectionReturns/current.html | in the cache 555 bytes 
+16:42:44 | R25 PA TERMS yorkcountypa.gov | robots.txt was asked for at 2026-11-10 15:41:23 UTC (HTTP 200 ): the earlier answer is used, no request 
+16:42:44 | R25 PA TERMS yorkcountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+16:42:48 | R25 PA York County results page (the county page's own link: Election Results) | OK | status 200 | bytes 105495 | type text/html; charset=utf-8 | server NA   | https://yorkcountypa.gov/963/Election-Results 
+16:42:48 | R25 PA York follow https://yorkcountypa.gov/963/Election-Results | served 105495 bytes 
+16:42:48 | R25 PA Lancaster follow https://www.lancastercountypa.gov/1022/Current-Election-Results | in the cache 112644 bytes 
+16:42:48 | D61 PA Adams county file fetched 2026-11-10 16:31:29 UTC : kept, no request 
+16:42:48 | D62 PA Armstrong county file fetched 2026-11-10 16:31:31 UTC : kept, no request 
+16:42:49 | D63 PA TERMS www.butlercountypa.gov | (read earlier today) the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+16:43:00 | D63 PA Butler County results file (the county page's own link: Election Summary (PDF)) | REFUSED: no response (connection error) (no further request to www.butlercountypa.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://www.butlercountypa.gov/DocumentCenter/View/14552/Election-Summary-PDF 
+16:43:00 | D64 PA Cameron county file fetched 2026-11-10 16:31:43 UTC : kept, no request 
+16:43:00 | D65 PA Carbon county file fetched 2026-11-10 16:31:44 UTC : kept, no request 
+16:43:00 | D66 PA Columbia county file fetched 2026-11-10 16:31:46 UTC : kept, no request 
+16:43:00 | D67 PA Elk county file fetched 2026-11-10 16:31:48 UTC : kept, no request 
+16:43:00 | D68 PA Forest county file fetched 2026-11-10 16:31:49 UTC : kept, no request 
+16:43:00 | D69 PA Lawrence county file fetched 2026-11-10 16:31:50 UTC : kept, no request 
+16:43:00 | D70 PA Lebanon county file fetched 2026-11-10 16:31:52 UTC : kept, no request 
+16:43:00 | D71 PA Mercer county file fetched 2026-11-10 16:31:53 UTC : kept, no request 
+16:43:00 | D72 PA Montour county file fetched 2026-11-10 16:31:54 UTC : kept, no request 
+16:43:00 | D73 PA Potter county file fetched 2026-11-10 16:31:55 UTC : kept, no request 
+16:43:00 | D74 PA Snyder county file fetched 2026-11-10 16:31:57 UTC : kept, no request 
+16:43:00 | D75 PA Tioga county file fetched 2026-11-10 16:31:58 UTC : kept, no request 
+16:43:00 | D76 PA Warren county file fetched 2026-11-10 16:31:59 UTC : kept, no request 
+16:43:00 | D77 PA Wyoming county file fetched 2026-11-10 16:32:01 UTC : kept, no request 
+16:43:00 | ROUND6 requests of this run: 2 | made 2 | refused 1 | withheld 0 | hosts stopped: www.butlercountypa.gov 
+16:43:00 | done (R6_ONLY) in 0.3 minutes 

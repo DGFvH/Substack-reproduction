@@ -1,0 +1,92 @@
+run 20261110T154656Z | started 2026-11-10 15:46:56 UTC | client string: open-data-research/1.0 (R; open-data research) | R6_ONLY steps: map 
+15:46:57 | R20 PA counties needed: 64 | in the state list with a site: 64 | not in the list:  
+15:47:00 | R20 PA terms: robots.txt | OK | status 200 | bytes 210 | type text/plain | server cloudflare | Last-Modified Mon, 07 Feb 2022 13:18:59 GMT  | https://schuylkillcountypa.gov/robots.txt 
+15:47:00 | R20 PA TERMS schuylkillcountypa.gov | robots.txt read (210 bytes, 6 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 
+15:47:00 | R20 PA terms: robots.txt | OK | status 200 | bytes 177 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Fri, 30 Aug 2024 11:35:10 GMT  | http://www.co.somerset.pa.us/robots.txt 
+15:47:00 | R20 PA TERMS www.co.somerset.pa.us | robots.txt read (177 bytes, 5 groups): for every client Disallow / | EVERY path is disallowed: the site is skipped | STOP 
+15:47:02 | R20 PA terms: robots.txt | OK | status 200 | bytes 50 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/robots.txt 
+15:47:02 | R20 PA TERMS adamscountypa.gov | robots.txt read (50 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:02 | R20 PA Adams County election office page (depth 1; read for its results source) | OK | status 200 | bytes 76233 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://adamscountypa.gov/departments/electionsandvoterregistration/electionresults 
+15:47:03 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 3619 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:47:03 GMT |  404 - Page not found $.noConflict(); .ttr_vmenu_items li.ttr_vmenu_items_parent {display:inline;} .ttr_menu_items {height:auto !important;} An error has occurr | https://www.co.armstrong.pa.us/robots.txt 
+15:47:03 | R20 PA TERMS www.co.armstrong.pa.us | no robots.txt (HTTP 404) | proceed 
+15:47:03 | R20 PA Armstrong County election office page (depth 1; read for its results source) | OK | status 200 | bytes 174397 | type text/html; charset=utf-8 | server LiteSpeed | Last-Modified Tue, 10 Nov 2026 15:47:03 GMT  | https://www.co.armstrong.pa.us/index.php/county-government-m/elections-voters-registration-m/election-results-m-evr/election-results-unofficial-depart-m 
+15:47:04 | R20 PA terms: robots.txt | OK | status 200 | bytes 48 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/robots.txt 
+15:47:04 | R20 PA TERMS www.berkspa.gov | robots.txt read (48 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:05 | R20 PA Berks County election office page (depth 1; read for its results source) | OK | status 200 | bytes 120245 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/departments/election-services/election-results 
+15:47:06 | R20 PA terms: robots.txt | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/robots.txt 
+15:47:06 | R20 PA TERMS www.blairco.org | no robots.txt (the address answers an HTML page) | proceed 
+15:47:07 | R20 PA Blair County election office page (depth 1; read for its results source) | OK | status 200 | bytes 55194 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.blairco.org/departments/elections-voter-registration/election-results 
+15:47:07 | R20 PA terms: robots.txt | OK | status 200 | bytes 2958 | type text/plain; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:47:07 GMT  | https://www.bradfordcountypa.gov/robots.txt 
+15:47:07 | R20 PA TERMS www.bradfordcountypa.gov | robots.txt read (2958 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:47:18 | R20 PA Bradford County election office page (depth 1; read for its results source) | OK | status 200 | bytes 87476 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:47:17 GMT  | https://www.bradfordcountypa.gov/AlertCenter.aspx 
+15:47:18 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://www.butlercountypa.gov/robots.txt 
+15:47:18 | R20 PA TERMS www.butlercountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:47:28 | R20 PA Butler County election office page (depth 1; read for its results source) | OK | status 200 | bytes 132575 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/812/Current-Election-Returns 
+15:47:29 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.cameroncountypa.com/robots.txt 
+15:47:29 | R20 PA TERMS www.cameroncountypa.com | no robots.txt (HTTP 404) | proceed 
+15:47:30 | R20 PA Cameron County election office page (depth 1; read for its results source) | OK | status 200 | bytes 138772 | type text/html; charset=UTF-8 | server NA   | https://www.cameroncountypa.com/resident/elections/unofficial__results.php 
+15:47:30 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.carboncountypa.gov/robots.txt 
+15:47:30 | R20 PA TERMS www.carboncountypa.gov | no robots.txt (HTTP 404) | proceed 
+15:47:31 | R20 PA Carbon County election office page (depth 1; read for its results source) | OK | status 200 | bytes 68829 | type text/html; charset=UTF-8 | server NA   | https://www.carboncountypa.gov/services/elections_voter_registration/results/index.php 
+15:47:31 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server NA  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.co.clarion.pa.us/robots.txt 
+15:47:31 | R20 PA TERMS www.co.clarion.pa.us | no robots.txt (HTTP 404) | proceed 
+15:47:32 | R20 PA Clarion County election office page (depth 1; read for its results source) | REFUSED: no response (connection error) (no further request to www.co.clarion.pa.us in this run) | status NA | bytes 0 | type NA | server NA  | URL rejected: Malformed input to a URL function  | https://www.co.clarion.pa.us/government/departments/elections__voter_registration/government/departments/elections__voter_registration/archived_election_results.php#outer-259  
+15:47:42 | R20 PA terms: robots.txt | REFUSED: no response (connection error) (no further request to clearfieldcountypa.gov in this run) | status NA | bytes 0 | type NA | server NA  | Recv failure: Connection reset by peer  | https://clearfieldcountypa.gov/robots.txt 
+15:47:42 | R20 PA TERMS clearfieldcountypa.gov | the host answered the robots.txt request with a refusal: no response (connection error) | STOP 
+15:47:43 | R20 PA terms: robots.txt | OK | status 200 | bytes 175 | type text/plain; charset=utf-8 | server nginx/1.29.8   | https://countyofelkpa.gov/robots.txt 
+15:47:43 | R20 PA TERMS countyofelkpa.gov | robots.txt read (175 bytes, 1 groups): for every client nothing is disallowed | proceed 
+15:47:45 | R20 PA Elk County election office page (depth 1; read for its results source) | OK | status 200 | bytes 522428 | type text/html; charset=UTF-8 | server nginx/1.29.8   | https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/ 
+15:47:47 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 0 | type NA | server cloudflare  |   | https://www.co.forest.pa.us/robots.txt 
+15:47:47 | R20 PA TERMS www.co.forest.pa.us | no robots.txt (HTTP 404) | proceed 
+15:47:47 | R20 PA Forest County election office page (depth 1; read for its results source) | OK | status 200 | bytes 390466 | type text/html; charset=UTF-8 | server NA   | https://www.co.forest.pa.us/departments/election_results.php 
+15:47:47 | R20 PA terms: robots.txt | OK | status 200 | bytes 351 | type text/plain | server Microsoft-IIS/10.0 | Last-Modified Mon, 24 Aug 2026 04:48:55 GMT  | https://greenecountypa.gov/robots.txt 
+15:47:47 | R20 PA TERMS greenecountypa.gov | robots.txt read (351 bytes, 1 groups): for every client Disallow /manager/ , /files/; Allow /files/admin/fonts/ , /files/*.css , /files/*.js , /files/*.jpg , /files/*.jpeg , /files/*.png | proceed 
+15:47:48 | R20 PA Greene County election office page (depth 1; read for its results source) | OK | status 200 | bytes 49028 | type text/html; Charset=utf-8 | server Microsoft-IIS/10.0   | https://greenecountypa.gov/events?search=1&search_category=4#results 
+15:47:49 | R20 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lawrencecountypa.gov/robots.txt 
+15:47:49 | R20 PA TERMS lawrencecountypa.gov | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:50 | R20 PA Lawrence County election office page (depth 1; read for its results source) | OK | status 200 | bytes 74159 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://lawrencecountypa.gov/departments/voter-elections/election-results 
+15:47:50 | R20 PA terms: robots.txt | OK | status 200 | bytes 52 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://lebanoncountypa.gov/robots.txt 
+15:47:50 | R20 PA TERMS lebanoncountypa.gov | robots.txt read (52 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:51 | R20 PA Lebanon County election office page (depth 1; read for its results source) | OK | status 200 | bytes 102047 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://lebanoncountypa.gov/departments/voter-registration/election-results 
+15:47:52 | R20 PA terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.mercercountypa.gov/robots.txt 
+15:47:52 | R20 PA TERMS www.mercercountypa.gov | no robots.txt (HTTP 404) | proceed 
+15:47:53 | R20 PA Mercer County election office page (depth 1; read for its results source) | OK | status 200 | bytes 122775 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Tue, 03 Nov 2026 22:31:32 GMT  | https://www.mercercountypa.gov/election/Election.Results/default.htm 
+15:47:53 | R20 PA terms: robots.txt | OK | status 200 | bytes 1469 | type text/plain; charset=UTF-8 | server NA | Last-Modified Mon, 09 Nov 2026 12:48:46 GMT  | https://www.montgomerycountypa.gov/robots.txt 
+15:47:53 | R20 PA TERMS www.montgomerycountypa.gov | robots.txt read (1469 bytes, 32 groups): for every client Disallow /events , /news , /search , /search/ , /admin , /admin/ , /wp-admin , /wp-admin/ , *.pdf , /sites/ , /user , /user/ (and 4 more) | proceed 
+15:47:54 | R20 PA Montgomery County election office page (depth 1; read for its results source) | OK | status 200 | bytes 28876 | type text/html; charset=utf-8 | server NA   | https://www.montgomerycountypa.gov/departments/voter-services/election-results 
+15:47:54 | R20 PA terms: robots.txt | OK | status 200 | bytes 54 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.montourcounty.gov/robots.txt 
+15:47:54 | R20 PA TERMS www.montourcounty.gov | robots.txt read (54 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:55 | R20 PA Montour County election office page (depth 1; read for its results source) | OK | status 200 | bytes 109355 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.montourcounty.gov/departments/elections/results 
+15:47:56 | R20 PA terms: robots.txt | OK | status 200 | bytes 47 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.susqco.com/robots.txt 
+15:47:56 | R20 PA TERMS www.susqco.com | robots.txt read (47 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:56 | R20 PA Susquehanna County election office page (depth 1; read for its results source) | OK | status 200 | bytes 52349 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.susqco.com/departments/voter-registration/election-results 
+15:47:57 | R20 PA terms: robots.txt | OK | status 200 | bytes 53 | type text/plain; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.tiogacountypa.us/robots.txt 
+15:47:57 | R20 PA TERMS www.tiogacountypa.us | robots.txt read (53 bytes, 0 groups): for every client nothing is disallowed | proceed 
+15:47:58 | R20 PA Tioga County election office page (depth 1; read for its results source) | OK | status 200 | bytes 40946 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.tiogacountypa.us/departments/voter-registration/election-results 
+15:47:58 | R20 PA terms: robots.txt | OK | status 200 | bytes 84 | type text/plain; charset=utf-8 | server ESF   | https://sites.google.com/robots.txt 
+15:47:58 | R20 PA TERMS sites.google.com | robots.txt read (84 bytes, 1 groups): for every client Disallow /feeds , /*/_/; Allow /*/_/rsrc/ , /_/atari/* | proceed 
+15:47:59 | R20 PA Union County election office page (depth 1; read for its results source) | OK | status 200 | bytes 220239 | type text/html; charset=utf-8 | server ESF   | https://sites.google.com/unionco.org/unioncoelections/election-information/election-results-by-precinct 
+15:47:59 | R20 PA terms: robots.txt | OK | status 200 | bytes 2643 | type text/plain; charset=utf-8 | server NA   | https://warrencountypa.gov/robots.txt 
+15:47:59 | R20 PA TERMS warrencountypa.gov | robots.txt read (2643 bytes, 7 groups): for every client Disallow /activedit , /admin , /common/admin/ , /OJA , /support , /currenteventsview.asp , /search.asp , /currenteventsview.aspx , /search.aspx , /currentevents.aspx , /Support , /CurrentEventsView.asp (and 19 more); Crawl-delay 10 (kept) | proceed 
+15:47:59 | R20 PA Warren County election office page (depth 1; read for its results source) | NOT REQUESTED: robots.txt of warrencountypa.gov disallows this path for every client | https://warrencountypa.gov/Search/Results 
+15:48:00 | R20 PA terms: robots.txt | OK | status 200 | bytes 333 | type text/plain; charset=utf-8 | server Apache   | https://wyomingcountypa.gov/robots.txt 
+15:48:00 | R20 PA TERMS wyomingcountypa.gov | robots.txt read (333 bytes, 2 groups): for every client Disallow /wp-content/uploads/wpforms/ | proceed 
+15:48:00 | R20 PA Wyoming County election office page (depth 1; read for its results source) | OK | status 200 | bytes 421559 | type text/html; charset=UTF-8 | server Apache | Last-Modified Tue, 10 Nov 2026 15:43:32 GMT  | https://wyomingcountypa.gov/elections/results/ 
+15:48:03 | R20 PA Berks County election office page (depth 2; read for its results source) | OK | status 200 | bytes 107074 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://www.berkspa.gov/departments/election-services/election-results/2024-general-primary-write-ins-7ba52d3353df3577294b5e04dd141583 
+15:48:04 | R20 PA Bradford County election office page (depth 2; read for its results source) | OK | status 200 | bytes 87485 | type text/html; charset=utf-8 | server cloudflare | Last-Modified Tue, 10 Nov 2026 15:48:04 GMT  | https://www.bradfordcountypa.gov/AlertCenter.aspx?CID=Election-Results-8 
+15:48:05 | R20 PA Butler County election office page (depth 2; read for its results source) | OK | status 200 | bytes 398658 | type text/html; charset=utf-8 | server NA   | https://www.butlercountypa.gov/683/Archived-Election-Returns-2021---2026 
+15:48:06 | R20 PA Carbon County election office page (depth 2; read for its results source) | OK | status 200 | bytes 68793 | type text/html; charset=UTF-8 | server NA   | https://www.carboncountypa.gov/services/elections_voter_registration/results/#main 
+15:48:09 | R20 PA Elk County election office page (depth 2; read for its results source) | OK | status 200 | bytes 522428 | type text/html; charset=UTF-8 | server nginx/1.29.8   | https://countyofelkpa.gov/elk-county-offices/elections-voter-registration/election-results/#content 
+15:48:11 | R20 PA Lebanon County election office page (depth 2; read for its results source) | OK | status 200 | bytes 86820 | type text/html; charset=utf-8 | server Microsoft-IIS/10.0   | https://lebanoncountypa.gov/departments/voter-registration/#collapseOne_b3c427fc-77ed-4794-8197-8ce79cf18db1-55daa2a8-b6c5-4a19-84e6-c74274966ec9 
+15:48:11 | R20 PA Mercer County election office page (depth 2; read for its results source) | OK | status 200 | bytes 5379 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Mon, 26 Nov 2018 14:18:44 GMT  | https://www.mercercountypa.gov/election/Election.Results/2018/GENERAL/SUMMARY.HTM 
+15:48:14 | R20 county reconnaissance written: substack/data/cache/feeds_2026/round6/county_recon.csv 64 counties 
+   state                                           kind  N
+1:    PA            another results application or page 10
+2:    PA         results file linked on the county page 17
+3:    PA no results source recognised on the pages read 14
+4:    PA           LiveVoterTurnout results application  3
+5:    PA           county site not served to the script 14
+6:    PA                    Clarity results application  6
+15:48:14 | ROUND6 terms scan written: substack/analysis/output/terms_scan_2026.csv | 59 sites | 8 with a passage that matches the search 
+15:48:14 | ROUND6 requests of this run: 54 | made 53 | refused 2 | withheld 1 | hosts stopped: www.co.clarion.pa.us, clearfieldcountypa.gov 
+15:48:14 | done (R6_ONLY) in 1.3 minutes 

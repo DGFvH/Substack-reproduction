@@ -1,0 +1,44 @@
+run 20261110T131416Z | started 2026-11-10 13:14:16 UTC | client string: open-data-research/1.0 (R; open-data research) | R5_ONLY steps: njpages 
+13:14:17 | D51 NJ terms: robots.txt | FAILED | status 404 | bytes 1245 | type text/html | server Microsoft-IIS/10.0  |  404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name chang | https://www.livevoterturnout.com/robots.txt 
+13:14:17 | D51 NJ TERMS www.livevoterturnout.com | no robots.txt (HTTP 404) | proceed 
+13:14:17 | D51 NJ Salem results page (read for its file link) | OK | status 200 | bytes 1416829 | type text/html | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:21:38 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html 
+13:14:18 | D51 NJ Salem page script (read for the address of the summary CSV button) | OK | status 200 | bytes 70442 | type application/javascript | server Microsoft-IIS/10.0 | Last-Modified Fri, 18 Sep 2026 21:05:13 GMT  | https://www.livevoterturnout.com/ENR/shared/scripts/LiveResultsScripts_v4.2.js?v=20261104162001 
+13:14:18 | D51 NJ Salem DownloadReport as the page's script defines it: function DownloadReport(report, format) { if (typeof format === 'undefined') { format = 'csv'; } var iframe = $('#ifrmDownloadReport'); var electionID = $('#electid').val(); var url = ''; switch (report) { case 'contest': url = '../contests_' + electionID + '.' + format; break; case 'precinct': url = '../' + pluralPrecinctLabel +'_' + electionID + '.' + format; break; case 'contestbydistrict': url = '../contestbydistrict_' + electionID + '.' + format; break; case 'contestbyprecinct': url = '../contestby' + precinctLabel + '_' + electionID + '.' + format; break; case 'precinct_detail': url = '../' + precinctLabel + '_detail_' + electionID + '.' + format; break; case 'contestant':  
+13:14:18 | D51 NJ Salem file link chosen: https://www.livevoterturnout.com/ENR/salemnjenr/13/summary_13.csv | link text: Download summary CSV (button; DownloadReport('summary', 'csv')) | rule: the address the page's own DownloadReport function builds for the summary CSV 
+13:14:19 | D51 NJ Salem LiveVoterTurnout summary CSV (the page's file link) | OK | status 200 | bytes 10445 | type application/octet-stream | server Microsoft-IIS/10.0 | Last-Modified Wed, 04 Nov 2026 21:21:38 GMT  | https://www.livevoterturnout.com/ENR/salemnjenr/13/summary_13.csv 
+13:14:19 | D51 NJ Salem stored NJ_Salem_summary.csv 10445 bytes | sha256 66a9b1d14f605e4233de8cba7f38bd58c312279c7ffdbb3b9ce8a2802b3f2635 
+13:14:19 | D55 NJ terms: robots.txt | NOT REQUESTED: the host refused in two runs today (last 13:13:26 UTC); the one later attempt is used | https://www.warrencountyvotes.com/robots.txt 
+13:14:19 | D55 NJ TERMS www.warrencountyvotes.com | robots.txt not requested: the host refused in two runs today (last 13:13:26 UTC); the one later attempt is used | STOP 
+13:14:19 | R15 NJ code fetches on disk: 14 of 15 counties 
+        county  id                                  version
+ 1:   Atlantic D41                                   385042
+ 2: Burlington D42                                   386302
+ 3:   Cape May D43                                   384905
+ 4: Cumberland D44                                   385873
+ 5: Gloucester D45                                   385861
+ 6:  Hunterdon D46 2026 UNOFFICAL GENERAL ELECTION RESULTS 
+ 7:     Mercer D47                                   386470
+ 8:   Monmouth D48                                   386411
+ 9:     Morris D49                                   385735
+10:      Ocean D50                                   385980
+11:      Salem D51 Download summary CSV (button; DownloadRe
+12:   Somerset D52                                   386046
+13:     Sussex D53                       UNOFFICIAL Results
+14:      Union D54                                   386243
+                fetched_utc                 last_modified  bytes
+ 1: 2026-11-10 13:09:48 UTC Wed, 04 Nov 2026 04:14:09 GMT   4418
+ 2: 2026-11-10 13:09:50 UTC Mon, 09 Nov 2026 21:17:01 GMT  79721
+ 3: 2026-11-10 13:09:52 UTC Wed, 04 Nov 2026 03:46:55 GMT   3315
+ 4: 2026-11-10 13:09:54 UTC Fri, 06 Nov 2026 15:54:41 GMT  11201
+ 5: 2026-11-10 13:09:56 UTC Fri, 06 Nov 2026 15:22:10 GMT   6536
+ 6: 2026-11-10 13:13:04 UTC                                80303
+ 7: 2026-11-10 13:09:58 UTC Tue, 10 Nov 2026 01:50:49 GMT   4326
+ 8: 2026-11-10 13:10:00 UTC Mon, 09 Nov 2026 22:38:58 GMT  11987
+ 9: 2026-11-10 13:10:02 UTC Thu, 05 Nov 2026 17:21:48 GMT   8921
+10: 2026-11-10 13:10:04 UTC Fri, 06 Nov 2026 20:27:11 GMT   7226
+11: 2026-11-10 13:14:19 UTC Wed, 04 Nov 2026 21:21:38 GMT  10445
+12: 2026-11-10 13:10:06 UTC Sat, 07 Nov 2026 15:08:57 GMT   5721
+13: 2026-11-10 13:13:25 UTC Tue, 10 Nov 2026 13:11:04 GMT 426639
+14: 2026-11-10 13:10:08 UTC Mon, 09 Nov 2026 20:34:26 GMT   6512
+13:14:19 | ROUND5 requests of this run: 5 | made 4 | refused 0 | withheld 1 | hosts stopped:  
+13:14:19 | done (R5_ONLY) in 0.1 minutes 
